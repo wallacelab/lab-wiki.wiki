@@ -4,7 +4,7 @@
   * [General](#General)
   * [Growing Maize](#Growing-Maize)
     * [Mature Maize](#Mature-Maize)
-    * [MiniMaize](#MiniMaize)
+    * [Mini Maize](#Mini-Maize)
   * [Soil and Pots](#Soil-and-Pots)
   * [Fertilizer Schemes](#Fertilizer-Schemes)
   * [Tall Fescue](#Tall-Fescue)
@@ -107,6 +107,21 @@ Pots, soil, and fertilizer:
 * Most of the time water without fertilizer, but every 3-4 weeks they water with Peter's 20-10-20 fertigation fertilizer dissolved at 100 ppm nitrogen.
   * Fertilizer example: https://icl-sf.com/us-en/products/ornamental_horticulture/peters-general-purpose-g99300/
 * Let soil dry between waterings. Don't want the fescue to have wet feet (leads to root rot).
+
+
+Environmental Conditions:
+* Better to keep rooms cooler than warmer. Theirs set to ~21 °C, and try to keep beweetn 19.5 and 22.5.
+  * Specifically, 21 C day / 19 C night, 12 h light starting at 0700 with 250 W/m2 supplemental lighting
+* Keep some shade over the plants to keep them from getting too hot, especially in the summer
+ * Best to keep out of direct sunlight to avoid overheating
+ 
+Maintenance
+* Cut back every 3-4 weeks to ~6" tall so they don't flower (causes lots of problems with thrips)
+  * Use Wildflower Seed & Tool Garden Scissors with ergonomic handles: https://wildflower-seed.com/collections/garden-tools/products/garden-scissors
+* Periodically (every 3-4 months) have to go through and dethatch to remove all old leaves and repot. Can go as far as stripping everything but 3-4 tilles and their roots and putting in a new pot.
+  * For cone-tainers, usually is just root trimming: pull out, cut bottom half of roots off, add fresh soil, and stick back on top.
+* Thrips and mealy bugs can be a problem, but usually not much else.
+
 
 
 ## Weekly Care
