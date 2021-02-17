@@ -30,6 +30,7 @@
 
 ## Mature Maize
 **Dr. Matt Johnson Method**
+
 Items Needed
 * Maize seed
 * Growth media (i have been using a peat moss mix)
@@ -74,8 +75,24 @@ What to do
 
 
 ## Propagation
+
+** - Procedure From David McSweeney at the Noble Research Institute - **
+
+Planting from seed:
+
+Materials needed:
+* A mix of germination soil, sand, and farm soil
+* 128 well flat
+* Seed
+* Hose
+
+Procedure:
+
+
+
+
 ## Weekly Care
-***
+
 
 
 # Shelling Maize
