@@ -77,7 +77,8 @@ Sources for transferring large data securely.
 
 # Statistics
 
-[Modern Statistics for Modern Biology](https://web.stanford.edu/class/bios221/book/) - _Susan Holmes, Wolfgang Huber_
+- [Modern Statistics for Modern Biology](https://web.stanford.edu/class/bios221/book/) - _Susan Holmes, Wolfgang Huber_
+- [Introduction to Statistical Analysis](https://bioinformatics-core-shared-training.github.io/IntroductionToStats/manual.pdf) - _Mark Dunning, Sarah Vowler_
 
 ***
 
