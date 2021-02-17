@@ -34,6 +34,10 @@
 
 # Data Management
 
+- [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf) by Hadley Wickham - To structure datasets in a way that minimize the time spent 
+cleaning.
+- [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525)
+- [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell
 
 ## Data Transfer
 ## Naming Files
