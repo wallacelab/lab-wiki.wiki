@@ -35,7 +35,7 @@ Here are the posted **Wet Lab Rules**:
 * Keep your space and the lab organized
 * Clean your dishes 
 * Do not leave frozen or refrigerated reagents out for extended periods of time.
-* Please limit crying in the wet lab when others are working
+* Please limit crying in the wet lab while others are working
 
 ***
 # Seed Sterilization
