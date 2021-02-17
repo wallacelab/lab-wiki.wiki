@@ -77,11 +77,16 @@ What to do
 # Fertilizer Schemes
 
 Dynagro 7-9-5
+* I have tested watering MiniMaize with Dynogrow at different ratios: 1:50, 1:100, 1:1000, and None.
+* 1:50 and 1:100 3 times a week is far too much, it burns and kills the minimaize. 
+* At the time of this writing, 1:1000 stresses out the maize, but they still tassel. 
+* No fertilizer leads to very colorful and stressed plants. So far they have not tasseled, but they have not been outright killed like the 1:50 maize. 
 
 Hoaglands
+* I am just now starting with testing 1/2 and 1/4 Hoaglands with MiniMaize planted in sand. 
 
 Osmocote
-
+* A slow release fertilizer great for growing maize to maturity. A scoop every few weeks does wonders. 
 
 # Tall Fescue
 
