@@ -66,9 +66,11 @@ What to do
 
 # Fertilizer Schemes
 
+Dynagro 7-9-5
 
+Hoaglands
 
-***
+Osmocote
 
 
 # Tall Fescue
