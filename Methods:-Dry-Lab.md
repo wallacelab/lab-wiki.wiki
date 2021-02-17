@@ -89,6 +89,7 @@ Sources for transferring large data securely.
 - [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
 - [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_
 - [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
+- [This Linux Notes for Professionals](https://drive.google.com/file/d/1oa6fWRjLKNf-rd8U9DRk99Z2QbU-VKfw/view?usp=sharing)
 
 
 ***
