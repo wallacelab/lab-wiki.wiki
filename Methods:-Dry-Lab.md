@@ -38,10 +38,11 @@ Below is the rules, principles for organizing and managing datasets.
 
 - [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf) by Hadley Wickham - To structure datasets in a way that minimize the time spent 
 cleaning.
-- [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525)
-- [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell
+- [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525), Michener WK (2015)
+- [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell.
 - [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
 - [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
+- [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), Yenni et al. (2018)
 
 ## Data Transfer
 ## Naming Files
