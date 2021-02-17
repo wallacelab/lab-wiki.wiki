@@ -45,6 +45,11 @@ cleaning.
 - [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), Yenni et al. (2018)
 
 ## Data Transfer
+
+- [SendFiles](https://sendfiles.uga.edu) - UGA source for securely sharing sensitive documents and large files online.
+- [UGA Google Drive](https://eits.uga.edu/hardware_and_software/software/g_suite_at_uga/) - UGA offers eligible students, faculty and staff access to several Google collaborative tools within the uga.edu domain.
+- The File Transfer nodes (xfer.gacrc.uga.edu) - https://wiki.gacrc.uga.edu/wiki/Transferring_Files
+
 ## Naming Files
 
 ***
