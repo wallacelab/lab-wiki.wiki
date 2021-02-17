@@ -18,7 +18,7 @@
 
 # General
 
-The wet lab is a fragile ecosystem that requires precision and thoroughness. Before working in the wet lab ensure you have completed all trainings. 
+The wet lab is a fragile ecosystem that requires precision and care. Before working in the wet lab ensure you have completed all trainings. 
 
 For a reminder about sterile technique please see:
 
