@@ -29,7 +29,7 @@ Here are the posted **Wet Lab Rules**:
 * No food, drink, or other consumables
 * Do not work in the wet lab alone (or at least let someone know you are there)
 * Put on gloves!
-* When working with dangerous or corrosive reagents where safety goggles and a lab coat
+* When working with dangerous or corrosive reagents wear safety goggles and a lab coat
 * Label everything you make with your initials and date
 * Put away anything you are not actively using 
 * Keep your space and the lab organized
