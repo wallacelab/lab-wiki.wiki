@@ -2,6 +2,7 @@
 
 ## Table of Contents
   * [MakerSpace](#MakerSpace)
+    *[3d Printer](#3d-Printer)
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
 
@@ -12,7 +13,10 @@
 
 # MakerSpace
 
-- [The UGA MakerSpace is a campus resource that students are able to use various machines. These machines include 3d printers, laser cutters and 3d scanners).
+- The UGA [MakerSpace](https://www.libs.uga.edu/science/makerspace) is a campus resource that students are able to use various machines. These machines include 3d printers, laser cutters and 3d scanners.
+
+## 3d Printer
+
 
 
 
@@ -31,10 +35,3 @@ cleaning.
 - [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), Yenni et al. (2018)
 
 ## Data Transfer
-
-Sources for transferring large data securely.
-
-- [SendFiles](https://sendfiles.uga.edu) - UGA source for securely sharing sensitive documents and large files online.
-- [UGA Google Drive](https://eits.uga.edu/hardware_and_software/software/g_suite_at_uga/) - UGA offers eligible students, faculty and staff access to several Google collaborative tools within the uga.edu domain.
-- The File Transfer nodes (xfer.gacrc.uga.edu) - https://wiki.gacrc.uga.edu/wiki/Transferring_Files
-
