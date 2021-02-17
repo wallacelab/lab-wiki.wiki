@@ -87,7 +87,17 @@ Materials needed:
 * Hose
 
 Procedure:
-
+1. Wet Flat with hose to prevent spilling of fine soil from the sides of the flat. 
+2. Place flat on a solid surface where excess soil will not spill onto the ground.
+3. Fill Flat with soil then water. Add more soil and water as needed until soil is around 5mm from the top.
+4. Make small indents around 5 mm in the soil. One per well.
+5. Place one seed in each indent.
+6. Cover seeds with around 5 mm of soil. 
+7. Water, being careful not to disrupt the seeds.
+8. Place orange stake in flat so that greenhouse staff does not water them for the first week or two of establishment.
+You'll want to water them once a day yourself during this time to ensure they receive gentle treatment. When they are better established, remove stake and let greenhouse staff water and fertilize them. They will receive 20-20-20 fertilizer once a week. 
+9. After a few weeks when roots are spread throughout and growing well, transplant to cone-tainer or pot.
+* Trim to 10-12 cm once a week when applicable. 
 
 
 
