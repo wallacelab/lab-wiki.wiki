@@ -1,1 +1,0 @@
-![](file:///home/drt83172/Downloads/How%20to%20design%20an%20award-winning%20conference%20poster.pdf)
