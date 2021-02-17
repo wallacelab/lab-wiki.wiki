@@ -80,8 +80,8 @@ Place in bin and move on to next bag.
 
 
 Things to record:
-Plot ID
-20 kernel weight
-Total weight
+#Plot ID
+#20 kernel weight
+#Total weight
 
 
