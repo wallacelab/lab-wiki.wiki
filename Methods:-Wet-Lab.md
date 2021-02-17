@@ -27,7 +27,7 @@
 
 
 ***
-# RT-qPCR
+# Real Time qPCR
 
 
 ***
