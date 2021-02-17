@@ -87,7 +87,8 @@ Sources for transferring large data securely.
 
 - [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) _by Heng Li_
 - [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
-- [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_ 
+- [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_
+- [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
 
 
 ***
