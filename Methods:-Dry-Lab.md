@@ -1,4 +1,4 @@
-# Computational/Bioinformatics Resources
+# Computational / Bioinformatics Resources
 
 ## Table of Contents
   * [General](#General)
