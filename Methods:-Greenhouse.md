@@ -76,7 +76,7 @@ What to do
 
 ## Propagation
 
-** - Procedure From David McSweeney at the Noble Research Institute - **
+**Procedure From David McSweeney at the Noble Research Institute**
 
 Planting from seed:
 
@@ -99,6 +99,14 @@ You'll want to water them once a day yourself during this time to ensure they re
 9. After a few weeks when roots are spread throughout and growing well, transplant to cone-tainer or pot.
 * Trim to 10-12 cm once a week when applicable. 
 
+Pots, soil, and fertilizer:
+* Can grow in cone-tainers, 4.5" pots, or up to 1 gallon pots. Carolyn also likes 4" square ones that are 10-12" deep, but require special holders (like cone-tainers)
+  * The cone-tainer racks make it a little harder to keep everything cut back.
+  * Be aware that cone-tainers can have watering issues because of long vertical depth but small surface area; hard to water from either the bottom or the top to get the entire thing wet.
+* Use MetroMix 360 to grow plants; some lots have bark a bit larger than should be, so just keep an eye out
+* Most of the time water without fertilizer, but every 3-4 weeks they water with Peter's 20-10-20 fertigation fertilizer dissolved at 100 ppm nitrogen.
+  * Fertilizer example: https://icl-sf.com/us-en/products/ornamental_horticulture/peters-general-purpose-g99300/
+* Let soil dry between waterings. Don't want the fescue to have wet feet (leads to root rot).
 
 
 ## Weekly Care
