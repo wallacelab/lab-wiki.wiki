@@ -1,0 +1,1 @@
+The list of courses helpful for bioinformatics work in this lab. 
