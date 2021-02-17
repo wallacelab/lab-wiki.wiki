@@ -1,0 +1,40 @@
+# Computational / Bioinformatics Resources
+
+## Table of Contents
+  * [General](#General)
+  * [Data Management](#Data-Management)
+    * [Data Transfer](#Data-Transfer)
+
+
+----------------------------------
+***
+
+
+# General
+
+- [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424), Noble WS (2009).
+
+
+
+***
+
+# Data Management
+
+Below is the rules, principles for organizing and managing datasets.
+
+- [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf) by Hadley Wickham - To structure datasets in a way that minimize the time spent 
+cleaning.
+- [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525), Michener WK (2015)
+- [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell.
+- [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
+- [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
+- [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), Yenni et al. (2018)
+
+## Data Transfer
+
+Sources for transferring large data securely.
+
+- [SendFiles](https://sendfiles.uga.edu) - UGA source for securely sharing sensitive documents and large files online.
+- [UGA Google Drive](https://eits.uga.edu/hardware_and_software/software/g_suite_at_uga/) - UGA offers eligible students, faculty and staff access to several Google collaborative tools within the uga.edu domain.
+- The File Transfer nodes (xfer.gacrc.uga.edu) - https://wiki.gacrc.uga.edu/wiki/Transferring_Files
+
