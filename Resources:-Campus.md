@@ -1,7 +1,7 @@
-# Computational / Bioinformatics Resources
+# Resources Found on Campus
 
 ## Table of Contents
-  * [General](#General)
+  * [MakerSpace](#MakerSpace)
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
 
@@ -10,9 +10,9 @@
 ***
 
 
-# General
+# MakerSpace
 
-- [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424), Noble WS (2009).
+- [The UGA MakerSpace is a campus resource that students are able to use various machines. These machines include 3d printers, laser cutters and 3d scanners).
 
 
 
