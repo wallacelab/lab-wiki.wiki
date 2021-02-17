@@ -9,6 +9,7 @@ I think we have to edit methods in here.
 
 **Growing Maize in the Greenhouse**
 Dr. Matt Johnson Methodology:
+
 Items Needed
 Maize seed
 Growth media (i have been using a peat moss mix)
