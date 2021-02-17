@@ -66,6 +66,12 @@ Sources for transferring large data securely.
 
 # Git and Version Control
 
+- [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668), Blischak et al. (2016)
+- [Ten Simple Rules for Taking Advantage of Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1004947), Perez-Riverol et al. (2016)
+- [Software Carpentry git Novice Lesson](http://swcarpentry.github.io/git-novice/)
+- [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+- [Git and GitHub with R](https://happygitwithr.com) by Chris Beams
+- [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) by Tim Green
 
 ***
 
