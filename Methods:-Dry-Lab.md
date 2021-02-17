@@ -55,6 +55,7 @@ Sources for transferring large data securely.
 ## Naming Files
 
 - [How to name your files](http://www2.stat.duke.edu/~rcs46/lectures_2015/01-markdown-git/slides/naming-slides/naming-slides.pdf) by Jenny Bryan.
+- [Best practices for file naming](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-naming) - Stanford Library
 - [brename](https://github.com/shenwei356/brename) -  A command-line tool for safely batch renaming files/directories via regular expression.
 
 ***
