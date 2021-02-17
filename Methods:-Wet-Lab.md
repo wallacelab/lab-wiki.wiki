@@ -85,4 +85,4 @@ Printing Labels is one of the most challenging tasks you will take upon yourself
 12. Paper = Manual Print
 13. Feed Label paper into printer
 
-[Label Guide](lifewire.com/make-labels-with-excel-4157653)
+[Label Guide](https://www.lifewire.com/make-labels-with-excel-4157653)
