@@ -1,1 +1,1 @@
-Welcome to the WallaceLabWiki wiki!
+Welcome to the WallaceLab Wiki!
