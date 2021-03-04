@@ -137,3 +137,13 @@ Sources for transferring large data securely.
 
 
 ***
+
+# Bioinformatics Tools
+
+## General Genomics
+* Bowtie
+* BCFtools
+
+## Microbiome & Metagenomics
+* Kraken2 - Classify sequences as belonging to likely species based off of k-mers
+  * Pro tip: Loading the database can take a long time. If doing a lot of different runs, it can be much faster to copy your database to /dev/shm (a virtual RAM disk; basically preloading it) and use the --memory-mapping option.
