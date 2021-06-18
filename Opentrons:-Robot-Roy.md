@@ -17,4 +17,4 @@ Robot Roy is an Opentrons machine the Wallace lab bought in 2020. It is a liquid
 # QPCR Protocols
 
 Currently there are two QPCR protocols. One will allow you to do a full 384 well plate quickly using the multichannel pipette and the other only uses a single channel pipette which is best used for small amounts of samples.
-![](https://i.etsystatic.com/22092691/r/il/48f51b/2963864204/il_1140xN.2963864204_ag6r.jpg) 
+![](https://user-images.githubusercontent.com/58040442/122611585-92463300-d04f-11eb-86de-de2297bf2692.png)
