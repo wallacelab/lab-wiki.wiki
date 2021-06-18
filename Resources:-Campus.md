@@ -16,6 +16,10 @@
 - The UGA [MakerSpace](https://www.libs.uga.edu/science/makerspace) is a campus resource that students are able to use various machines. These machines include 3d printers, laser cutters and 3d scanners.
 
 ## 3d Printer
+## Laser cutter
+## 3d Scanner
+## Sewing and E-Sewing
+## Micro-controllers 
 
 
 
