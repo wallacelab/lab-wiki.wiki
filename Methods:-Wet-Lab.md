@@ -7,6 +7,7 @@
   * [Real Time qPCR](#RealTime-qPCR)
   * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
   * [Printing Labels](#Printing-Labels) 
+  * [Plating bacteria](#Plating-Bacteria)
 
 
 
@@ -86,3 +87,7 @@ Printing Labels is one of the most challenging tasks you will take upon yourself
 13. Feed Label paper into printer
 
 [Label Guide](https://www.lifewire.com/make-labels-with-excel-4157653)
+
+# Plating Bacteria
+
+See this guide in the Journal of Visualized Experiments: [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
