@@ -1,24 +1,3 @@
-# Computational/Bioinformatics Resources
-
-## Table of Contents
-  * [General](#General)
-  * [Growing Maize](#Growing-Maize)
-    * [Mature Maize](#Mature-Maize)
-    * [Mini Maize](#Mini-Maize)
-  * [Soil and Pots](#Soil-and-Pots)
-  * [Fertilizer Schemes](#Fertilizer-Schemes)
-  * [Tall Fescue](#Tall-Fescue)
-    * [Propagation](#Propagation)
-    * [Weekly Care](#Weekly-Care)
-  * [Shelling Maize](#Shelling-Maize) 
-
-
-
-
-
-----------------------------------
-***
-
 
 # General
 
@@ -33,48 +12,20 @@ Please remember to be respectful of our neighbors. Only use Wallace lab tables a
 * Plan large experiments out with Lab Greenhouse Manager to ensure everyone has enough space. 
 
 
-***
 
-# Growing Maize
+## Maize
 
+- [Growing normal maize to maturity](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Growing-maize-to-maturity)
+- TODO: Growing minimaize in the greenhouse
 
-## Mature Maize
-**Dr. Matt Johnson Method**
+## Tall Fescue
 
-Items Needed
-* Maize seed
-* Growth media (i have been using a peat moss mix)
-* Vermiculite 
-* Broad Spectrum fertilizer (15-15-15)
-* Iron rich fertilizer (If growing full plants for longer than a few weeks)
-* Orange stakes (use this if you don’t want greenhouse crew to water your plants)
-* White stakes (or whatever you want besides orange) for labeling plants 
-  * If doing microbiome experiments might want to use something that won’t contaminate soil
+- [Propagation and care of tall fescue](https://github.com/wallacelab/lab-wiki/wiki/Propagation-and-care-of-Tall-Fescue)
+
+## Peanuts
 
 
-What to do
-* Mix growth media: i found 80:20 peat moss:vermiculite mix works well for maize 
-* Wet growth media until you see water drop through bottom of pot
-* Plant three seeds for pot (for plants that don't have germination issues, if they have germination issues plants 5 seeds per pot) equally spaced at about ¾ inch depth
-* Cover seeds with growth media 
-* Watering should not be done every (day if you watering instead of the greenhouse crew), and if you water consistently until you see water dripping out of the bottom you will  be leaching out nutrients 
-* Slow release fertilizer should be applied at planting, and some iron chelate if you are growing plants for more than a few weeks (not sure if fertilizer applications could contaminate microbiome experiments) 
-* Water enough to keep soil moist but not soaked (twice a week should work)
-* After seeds germinate rouge out all but one 
-  * If working with inbreds don’t rouge out the sick looking plants, rouge out the healthy plants (healthy plants could be hybrids and the sick looking ones are likely inbreds) 
- 
-
-## Mini Maize
-
-***
-
-
-# Soil and Pots
-
-
-***
-
-# Fertilizer Schemes
+## Fertilizer Schemes
 
 Dynagro 7-9-5
 * I have tested watering MiniMaize with Dynogrow at different ratios: 1:50, 1:100, 1:1000, and None.
@@ -88,64 +39,10 @@ Hoaglands
 Osmocote
 * A slow release fertilizer great for growing maize to maturity. A scoop every few weeks does wonders. 
 
-# Tall Fescue
-
-
-## Propagation
-
-**Procedure From David McSweeney at the Noble Research Institute**
-
-Planting from seed:
-
-Materials needed:
-* A mix of germination soil, sand, and farm soil
-* 128 well flat
-* Seed
-* Hose
-
-Procedure:
-1. Wet Flat with hose to prevent spilling of fine soil from the sides of the flat. 
-2. Place flat on a solid surface where excess soil will not spill onto the ground.
-3. Fill Flat with soil then water. Add more soil and water as needed until soil is around 5mm from the top.
-4. Make small indents around 5 mm in the soil. One per well.
-5. Place one seed in each indent.
-6. Cover seeds with around 5 mm of soil. 
-7. Water, being careful not to disrupt the seeds.
-8. Place orange stake in flat so that greenhouse staff does not water them for the first week or two of establishment.
-You'll want to water them once a day yourself during this time to ensure they receive gentle treatment. When they are better established, remove stake and let greenhouse staff water and fertilize them. They will receive 20-20-20 fertilizer once a week. 
-9. After a few weeks when roots are spread throughout and growing well, transplant to cone-tainer or pot.
-* Trim to 10-12 cm once a week when applicable. 
-
-Pots, soil, and fertilizer:
-* Can grow in cone-tainers, 4.5" pots, or up to 1 gallon pots. Carolyn also likes 4" square ones that are 10-12" deep, but require special holders (like cone-tainers)
-  * The cone-tainer racks make it a little harder to keep everything cut back.
-  * Be aware that cone-tainers can have watering issues because of long vertical depth but small surface area; hard to water from either the bottom or the top to get the entire thing wet.
-* Use MetroMix 360 to grow plants; some lots have bark a bit larger than should be, so just keep an eye out
-* Most of the time water without fertilizer, but every 3-4 weeks they water with Peter's 20-10-20 fertigation fertilizer dissolved at 100 ppm nitrogen.
-  * Fertilizer example: https://icl-sf.com/us-en/products/ornamental_horticulture/peters-general-purpose-g99300/
-* Let soil dry between waterings. Don't want the fescue to have wet feet (leads to root rot).
-
-
-Environmental Conditions:
-* Better to keep rooms cooler than warmer. Theirs set to ~21 °C, and try to keep beweetn 19.5 and 22.5.
-  * Specifically, 21 C day / 19 C night, 12 h light starting at 0700 with 250 W/m2 supplemental lighting
-* Keep some shade over the plants to keep them from getting too hot, especially in the summer
- * Best to keep out of direct sunlight to avoid overheating
- 
-Maintenance
-* Cut back every 3-4 weeks to ~6" tall so they don't flower (causes lots of problems with thrips)
-  * Use Wildflower Seed & Tool Garden Scissors with ergonomic handles: https://wildflower-seed.com/collections/garden-tools/products/garden-scissors
-* Periodically (every 3-4 months) have to go through and dethatch to remove all old leaves and repot. Can go as far as stripping everything but 3-4 tilles and their roots and putting in a new pot.
-  * For cone-tainers, usually is just root trimming: pull out, cut bottom half of roots off, add fresh soil, and stick back on top.
-* Thrips and mealy bugs can be a problem, but usually not much else.
 
 
 
-## Weekly Care
-
-
-
-# Shelling Maize
+# Shelling Maize - TODO: Move to its own page & about harvest
 
 Ear shelling 
 
