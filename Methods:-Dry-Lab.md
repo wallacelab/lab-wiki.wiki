@@ -2,6 +2,7 @@
 
 ## Table of Contents
   * [General](#General)
+  * [Reproducible Research](#Reproducible-Research)
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
     * [Naming Files](#Naming-Files)
@@ -16,17 +17,12 @@
     * [Snakemake](#Snakemake)
   * [Machine Learning](#Machine-Learning)
   * [Data Visualization](#Data-Visualization)
-  * [Reproducible Research](#Reproducible-Research)
   * [High Performance Computing (Sapelo2)](#High-Performance-Computing-(Sapelo2))
 
 
 ***
 
-# Reproducible Research
 
-- [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
-
-***
 
 # General
 
@@ -34,6 +30,12 @@
 - [Good enough practices in scientific computing](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510), _Wilson et al._ (2017)
 - [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424), _Noble WS_ (2009)
 
+
+***
+
+# Reproducible Research
+
+- [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
 
 ***
 
