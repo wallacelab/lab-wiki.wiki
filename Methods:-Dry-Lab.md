@@ -115,6 +115,8 @@ Sources for transferring large data securely.
 
 # Digital notebooks
 
+- [Using interactive digital notebooks for bioscience and informatics education](Using interactive digital notebooks for bioscience and informatics educationhttps://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008326) by _Davies_ et al
+
 ## Storytelling
 
 - [Jupyter: Thinking and Storytelling With Code and Data](https://ieeexplore.ieee.org/abstract/document/9387490) by _Granger & Perez_
