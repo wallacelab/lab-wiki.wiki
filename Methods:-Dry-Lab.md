@@ -94,6 +94,7 @@ Sources for transferring large data securely.
 ***
 
 # R
+[Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) - The SWC introductory lessons for learning R.
 
 ***
 
