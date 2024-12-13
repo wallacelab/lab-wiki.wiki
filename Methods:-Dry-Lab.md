@@ -22,6 +22,11 @@
 
 ***
 
+# Reproducible Research
+
+
+
+***
 
 # General
 
@@ -144,11 +149,6 @@ Sources for transferring large data securely.
 
 # Data Visualization
 
-
-
-***
-
-# Reproducible Research
 
 
 ***
