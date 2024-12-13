@@ -320,11 +320,10 @@ These analyses are intended to identify regions of the genome that are associate
 
 * **BCFtools:** BCFtools specifically the BCFtools Call function is used to convert the sorted, indexed bam files from samtools into a VCF format SNP file you can use in downstream analyses. The parameters you use are heavily dependent on your system so I recommend reading the manual to make your choices.
 
-**R:** This will be used to visualize and evaluate your phenotypes and genotype data. And can serve as the backbone of your analysis. There are tons of packages available in R that can be used to filter and evaluate genomic and phenotypic data.
-	- lme4: Contains functions for modeling data using linear regression. Useful to generate BLUPS for your phenotype data.
-	- rQTL2: A series of functions for running QTL analyses. It has some annoyingly specific file input requirements which are outlined in the manual. However, once these files are assembled and formatted correctly it is extremely simple to identify QTL.
-	- ggplot2: Use this to visualize literally anything and everything. Learn it and it will serve you well (see data carpentry module “Data Analysis and Visualisation in R for Ecologists”). You can use generative AI to help you fine-tune things on the plots.
-- [GGPLOT2 BASICS](https://datacarpentry.github.io/R-ecology-lesson/instructor/04-visualization-ggplot2.html)
+[**R:**](https://www.r-project.org/) This will be used to visualize and evaluate your phenotypes and genotype data. And can serve as the backbone of your analysis. There are tons of packages available in R that can be used to filter and evaluate genomic and phenotypic data.
+* **lme4:** Contains functions for modeling data using linear regression. Useful to generate BLUPS for your phenotype data.
+* **rQTL2:** A series of functions for running QTL analyses. It has some annoyingly specific file input requirements which are outlined in the manual. However, once these files are assembled and formatted correctly it is extremely simple to identify QTL.
+* **ggplot2:** Use this to visualize literally anything and everything. Learn it and it will serve you well (see data carpentry module “Data Analysis and Visualisation in R for Ecologists”). You can use generative AI to help you fine-tune things on the plots. [GGPLOT2 Basics](https://datacarpentry.github.io/R-ecology-lesson/instructor/04-visualization-ggplot2.html) - Data Carpentry lesson introducing GGPLOT2.
 
 ### Notes on Best Practices:
 
