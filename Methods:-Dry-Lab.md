@@ -314,9 +314,10 @@ These analyses are intended to identify regions of the genome that are associate
 
 **BWA:** Another simple short read mapper that is commonly used in the literature. It is also an older read alignment program but again it is relatively fast and reliable. It is a good alternative to Bowtie/Bowtie2.
 
-**Samtools:** This suite of tools contains various useful functions for the manipulation of sam/bam files which are the output of read mappers like Bowtie and Bwa. It is used to sort and index your bam files which will allow you to visualize them in something like IGV or Geneious (see the comparative genomics section for details on these programs).
+[**HTSlib:**](https://www.htslib.org/doc/)
+* **SAMtools:** This suite of tools contains various useful functions for the manipulation of sam/bam files which are the output of read mappers like Bowtie and Bwa. It is used to sort and index your bam files which will allow you to visualize them in something like IGV or Geneious (see the comparative genomics section for details on these programs).
 
-**Bcftools:** BCFtools specifically the BCFtools Call function is used to convert the sorted, indexed bam files from samtools into a VCF format SNP file you can use in downstream analyses. The parameters you use are heavily dependent on your system so I recommend reading the manual to make your choices.
+* **BCFtools:** BCFtools specifically the BCFtools Call function is used to convert the sorted, indexed bam files from samtools into a VCF format SNP file you can use in downstream analyses. The parameters you use are heavily dependent on your system so I recommend reading the manual to make your choices.
 
 **R:** This will be used to visualize and evaluate your phenotypes and genotype data. And can serve as the backbone of your analysis. There are tons of packages available in R that can be used to filter and evaluate genomic and phenotypic data.
 	- lme4: Contains functions for modeling data using linear regression. Useful to generate BLUPS for your phenotype data.
