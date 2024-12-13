@@ -1,3 +1,5 @@
+[Link to powerpoint](https://docs.google.com/presentation/d/1DBntQvwbUglHpqLvkZ7kuulGJ_JAwqNp/edit#slide=id.p1)
+
 Items needed:
 
  - Bleach
