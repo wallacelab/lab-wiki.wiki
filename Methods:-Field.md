@@ -12,4 +12,5 @@
 - [Descriptions of common phenotypes](https://github.com/wallacelab/lab-wiki/wiki/Descriptions-of-common-phenotypes)
 
 ## Contact information
-* John Gassett (Iron Horse Farm superintendant): gassett@uga.edu
+
+[Not included on this wiki for privacy reasons]
