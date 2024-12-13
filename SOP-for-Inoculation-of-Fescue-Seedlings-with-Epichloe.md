@@ -1,9 +1,13 @@
 Items needed:
 
  -Bleach
+
  -Sterile water
+
  -100mL bottle
+
  -Stir bar
+
  -Serological pipette (50mL)
  -Disposable pestle, toothpick, or other instrument that be sterilized and used to -mash up epichloe
  -Sterile 1.5mL conical tubes
