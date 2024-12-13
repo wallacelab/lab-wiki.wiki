@@ -80,6 +80,12 @@ Sources for transferring large data securely.
 
 ***
 
+# Environment Management
+
+- [Conda](https://anaconda.org/anaconda/conda)
+- [virtualenv (Python)](https://virtualenv.pypa.io/en/latest/)
+
+
 # Statistics
 
 - [Modern Statistics for Modern Biology](https://web.stanford.edu/class/bios221/book/) - _Susan Holmes, Wolfgang Huber_
