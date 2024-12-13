@@ -7,6 +7,7 @@
     * [Data Transfer](#Data-Transfer)
     * [Naming Files](#Naming-Files)
   * [Git and Version Control](#Git-and-Version-Control)
+  * [Environment Management](#Environment-Management)
   * [Statistics](#Statistics)
   * [Unix/Bash](#Unix/Bash)
   * [R](#R)
