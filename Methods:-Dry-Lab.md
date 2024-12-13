@@ -130,7 +130,8 @@ Sources for transferring large data securely.
 
 
 ## Snakemake
-
+* [Snakemake: General Use Tutorial](https://snakemake.readthedocs.io/en/stable/tutorial/tutorial.html) - A step-by-step general introduction to Snakemake.
+* [Snakemake: Basic Workflow Example/Tutorial](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html) - A step-by-step tutorial for making Snakemake workflows.
 
 ***
 
