@@ -178,6 +178,10 @@ ssh UGAMyID@sapelo2.gacrc.uga.edu
  - MyID and password.
  - Duo (2-factor) authentication.  
    Passcode or option (1-3):
+ 1. Duo Push to XXX-XXX-4304
+ 2. Phone call to XXX-XXX-4304
+ 3. SMS passcodes to XXX-XXX-4304
+
 
  **Note**: A VPN connection is required for off-campus login.
 
