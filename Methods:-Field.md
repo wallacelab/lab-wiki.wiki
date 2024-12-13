@@ -1,6 +1,6 @@
 ## General
 
-- [Timeline - Fieldwork over the course of the year] (https://github.com/wallacelab/lab-wiki/wiki/Fieldwork-timeline)
+- [Timeline - Fieldwork over the course of the year](https://github.com/wallacelab/lab-wiki/wiki/Fieldwork-timeline)
 
 ## Planting
 
