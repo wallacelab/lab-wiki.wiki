@@ -115,7 +115,7 @@ Sources for transferring large data securely.
 
 # Digital notebooks
 
-- [Using interactive digital notebooks for bioscience and informatics education](Using interactive digital notebooks for bioscience and informatics educationhttps://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008326) by _Davies_ et al
+- [Using interactive digital notebooks for bioscience and informatics education](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008326) by _Davies_ et al
 
 ## Storytelling
 
