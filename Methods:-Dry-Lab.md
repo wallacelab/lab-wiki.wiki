@@ -109,6 +109,17 @@ Sources for transferring large data securely.
 # Workflow Languages
 
 
+# Digital notebooks
+
+## Storytelling
+
+- [Granger & Perez, 2021](https://ieeexplore.ieee.org/abstract/document/9387490)
+
+## R Markdown
+
+## JuPyTer
+
+
 ## Reviews
 
 
