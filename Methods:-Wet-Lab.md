@@ -3,13 +3,13 @@
 ## Table of Contents
   * [General](#General)
   * [Seed Sterilization](#Seed-Sterilization)
-  * [rhAmp Genotyping](#rhAmp-Genotyping)
   * [Real Time qPCR](#RealTime-qPCR)
   * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
-  * [Printing Labels](#Printing-Labels) 
   * [Plating bacteria](#Plating-Bacteria)
+  * [Inoculating Fescue Seedlings with Epichloe]
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
-
+  * [rhAmp Genotyping](#rhAmp-Genotyping)
+  * [Printing Labels](#Printing-Labels) 
 
 
 
