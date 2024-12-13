@@ -1,5 +1,3 @@
-# Descriptions of common phenotypes 
-
 We take a bunch of phenotypes on plants. **Every experiment should have its own SOPs (standard operating procedures) explaining exactly how to measure its target phenotypes**. This page just gives a general overview to get familiar with what we tend to look at.
 
 ## General phenotypes
