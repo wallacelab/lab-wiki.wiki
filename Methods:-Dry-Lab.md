@@ -113,7 +113,7 @@ Sources for transferring large data securely.
 
 ## Storytelling
 
-- [Granger & Perez, 2021](https://ieeexplore.ieee.org/abstract/document/9387490)
+- [Jupyter: Thinking and Storytelling With Code and Data](https://ieeexplore.ieee.org/abstract/document/9387490) by _Granger & Perez_
 
 ## R Markdown
 
