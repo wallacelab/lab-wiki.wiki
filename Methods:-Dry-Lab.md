@@ -159,6 +159,7 @@ Sources for transferring large data securely.
 # Data Visualization
 
 - [Friends Dont Let Friends](https://github.com/cxli233/FriendsDontLetFriends) by _Chenxin Li_
+- [Quick Data Vis](https://github.com/cxli233/Quick_data_vis) by _Chenxin Li_
 
 ***
 
