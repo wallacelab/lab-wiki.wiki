@@ -151,23 +151,28 @@ Sources for transferring large data securely.
 ***
 
 # High Performance Computing (Sapelo2)
-##SAPELO2 HIGH PERFORMANCE COMPUTING BASICS
+## SAPELO2 HIGH PERFORMANCE COMPUTING BASICS
 If you’re planning on doing bioinformatic analyses, I STRONGLY recommend getting an account on the HPC. If used correctly, it can really speed up your analyses, and it is **WELL WORTH YOUR TIME** to learn how to use it efficiently. GACRC provides free initial training to get you started and explain the HPC structure and how to use the system Plus it’s free for students!
 
-##TOOLS
+## TOOLS
 **Bash:** You need to have some base knowledge of bash to interact with the HPC. It is entirely command line. If you need a primer Dr Wallace recommends the Software Carpentry module “The Unix Shell”. If you have a Unix-based machine (Mac or Linux) you can simply connect with ssh! 
 ```bash
 ssh UGAMyID@sapelo2.gacrc.uga.edu
 ```
 - [Bash Basics](https://swcarpentry.github.io/shell-novice/)
+
 **SLURM:** This is more a set of functions that allow you to submit HPC jobs and check on the status of what you are running on the HPC. The key functions are sbatch <JOB> to submit a script, squeue -u <USERNAME> to check on your jobs, and scancel <JOB#>  to cancel a job.
+
 **VSCODE:** An integrated development environment similar to Rstudio that allows you to connect to the HPC, and your file system, transfer files and write code all in one place. It has a bit of a learning curve but it is currently the most common way to interact with the HPC. Most folks in the lab use this method to interact with the HPC and I would recommend if you are just starting out. I personally don’t use this method because I think it is bloated and I don’t use a lot of the features.
+
 **PUTTY:** A truly barebones means by which to interact with the HPC. I like the simplicity of this method and I don’t really use a lot of the features of VSCODE so I actually use this method. I appreciate simple things!
+
 **WinSCP:** This tool is a Windows tool for transferring files between the HPC and your local machine. It has putty integrated into it. There are some advanced features but really I appreciate the simple drag-and-drop utility that lets you quickly transfer files. It also has simple built-in text editors that are convenient for adjusting small scripts or parameters. BE WARNED! This tool is inefficient with large files so if transferring anything larger than a couple of Gigabytes I recommend using a different tool like Globus or Cyberduck. NOTE: When connecting WinSCP (or VSCODE) to the HPC for the purpose of transferring files be sure to connect to the data transfer (xfer) nodes that are designed for this purpose.
+
 **RStudio:** This is an integrated development environment similar to VSCODE but is used specifically for interacting with R. Learn it. Dr Wallace and I recommend the Software Carpentry module “R for Reproducible Scientific Analysis” It is powerful for both analysis and data wrangling (basically anything numeric). HOWEVER, if you’re messing with TEXT… Do not use R, use Python, or if you’re feeling archaic Perl which has solid text processing features.
 - [R Basics](https://swcarpentry.github.io/r-novice-gapminder/)
 
-##HPC QUICK START
+## HPC QUICK START
 1. **Login to the HPC**  
  Use Bash, PuTTY & WinSCP, RStudio, or VSCode. You’ll need:
  - MyID and password.
