@@ -6,7 +6,7 @@
   * [Real Time qPCR](#RealTime-qPCR)
   * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
   * [Plating bacteria](#Plating-Bacteria)
-  * [Inoculating Fescue Seedlings with Epichloe]
+  * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
   * [rhAmp Genotyping](#rhAmp-Genotyping)
   * [Printing Labels](#Printing-Labels) 
