@@ -24,7 +24,7 @@
 
 # Reproducible Research
 
-
+- [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
 
 ***
 
