@@ -41,22 +41,20 @@ Here are the posted **Wet Lab Rules**:
 * Please limit crying in the wet lab while others are working
 * If faced with a fire in the lab: pause, think, remove it's source of oxygen/fuel, and always report. Water is NOT the answer. 
 
-***
+# Microbiology
+
+- [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
+
+# Genomics
+
+- rhAmp Genotyping
+- Real Time qPCR
+- Whole Bacteria Microbiome Extraction
+- [Running the Opentrons liquid handler](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy)
+
+# Working with maize seeds
 
 - [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Seed-Sterilization)
- 
-
-***
-# rhAmp Genotyping
-
-
-***
-# Real Time qPCR
-
-
-***
-# Whole Bacteria Microbiome Extraction
-
 
 ***
 # Printing Labels
@@ -79,10 +77,5 @@ Printing Labels is one of the most challenging tasks you will take upon yourself
 
 [Label Guide](https://www.lifewire.com/make-labels-with-excel-4157653)
 
-# Plating Bacteria
 
-See this guide in the Journal of Visualized Experiments: [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
 
-# Opentrons Liquid Handler
-
-See [this separate page](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy) for the Opentrons robot.
