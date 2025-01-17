@@ -6,8 +6,9 @@
 
 ### Metagenomics
 
+- **PacBio Kinnex** (https://www.pacb.com/technology/kinnex/) - Amplicon sequencing prep that lets you get ~10x more reads by ligating amplicons together before sequencing
 - **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Amplicon sequencing, and will include PNAs if you specify in advance (presumably at extra charge)
-- ** Zymo Research** - Offers metagenomic, metatranscriptomics (inc. from soil), 16s (subset or full-length) as a service (along with kits, etc.)
+- **Zymo Research** - Offers metagenomic, metatranscriptomics (inc. from soil), 16s (subset or full-length) as a service (along with kits, etc.)
 
 ### Genotyping
 _Genotyping-by-Sequencing_
