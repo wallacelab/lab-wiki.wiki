@@ -9,5 +9,6 @@ Welcome to the WallaceLab Wiki!
 ## Resources
 * [Careers](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers)
 * [Classes](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Classes)
+* [Company Services](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Companies)
 * [Writing](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing)
 * [UGA Campus](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus)
