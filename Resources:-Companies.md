@@ -1,0 +1,27 @@
+## Company Services
+
+### Sequencing (general)
+- **HudsonAlpha**
+- **SeqCenter** (mostly sequencing, not extraction, but willing to do even 1 sample if want to do troubleshooting or method development. Also has 2-week turnaround guarantee. If 1 week late, 25% off; if >2 weeks late, data is free)
+
+### Metagenomics
+
+- **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Amplicon sequencing, and will include PNAs if you specify in advance (presumably at extra charge)
+- ** Zymo Research** - Offers metagenomic, metatranscriptomics (inc. from soil), 16s (subset or full-length) as a service (along with kits, etc.)
+
+### Genotyping
+_Genotyping-by-Sequencing_
+
+- **Freedom Markers** 
+- **North American Genomics** (https://northamericangenomics.com/)
+- **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Licence from Keygene, so original GBS protocol. Will do enzyme optimization if needed
+
+_SNP Chips_
+
+- **AgBiotech** (https://agbiotech.net/) - Pre-made SNP panels for various species
+- **Thermo Fisher AgiSeq** ($12-15 per marker to design, then ~$15/sample to run if do a few thousand a year)
+- **MolBreeding Biotech** (https://en.molbreeding.com/) - Pre-made panels for various crops
+
+### High-throughput plant growth
+
+- **Smart Tray** (https://smarttray.eu/) - 96-well plats for growing plants with system to clip off root tips for genotyping. As of Jan 2025, maize-size tray still being prototyped but ready soon
