@@ -7,7 +7,7 @@ Welcome to the WallaceLab Wiki!
 * [Greenhouse](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse)
 
 ## Resources
-* [Careers](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers)
+* [Careers & Internships](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers)
 * [Classes](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Classes)
 * [Company Services](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Companies)
 * [Writing](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing)
