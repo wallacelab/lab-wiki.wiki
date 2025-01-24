@@ -61,7 +61,7 @@ Here are the posted **Wet Lab Rules**:
 
 ***
 
-# Opentrons-Liquid-Handler
+# Opentrons Liquid Handler
 - [Protocol list](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy#QPCR-Protocols)
 
 
