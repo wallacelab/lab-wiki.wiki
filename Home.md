@@ -23,4 +23,4 @@ Find information on professional development, lab-related services, and useful g
 
 ---
 
-![The Lab](/images/Lab_Photo.jpg)
+![The Lab](https://raw.githubusercontent.com/wallacelab/lab-wiki/main/wiki-assets//Lab_Photo.jpg)
