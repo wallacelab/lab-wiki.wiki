@@ -1,14 +1,24 @@
-Welcome to the WallaceLab Wiki!
+# 🌿 **Welcome to the WallaceLab Wiki!** 🧪💻  
 
-## Methods
-* [Dry Lab](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Dry-Lab)
-* [Wet Lab](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wet-Lab)
-* [Field](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Field)
-* [Greenhouse](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse)
+Your go-to resource for everything related to lab research, methods, and resources. Whether you're working in the **wet lab**, analyzing data in the **dry lab**, or conducting fieldwork, this wiki is here to help!  
 
-## Resources
-* [Careers & Internships](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers)
-* [Classes](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Classes)
-* [Company Services](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Companies)
-* [Writing](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing)
-* [UGA Campus](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus)
+---
+
+## 🌬️ **Methods**  
+Explore the lab's standard operating procedures and best practices:  
+- 🖥️ [**Dry Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Dry-Lab) – Computational workflows, data analysis, and bioinformatics  
+- 🧪 [**Wet Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wet-Lab) – Benchwork protocols, sample processing, and molecular techniques  
+- 🌾 [**Field**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Field) – Sample collection, site preparation, and environmental monitoring  
+- 🌱 [**Greenhouse**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse) – Growth conditions, plant maintenance, and experimental setups  
+
+---
+
+## 📚 **Resources**  
+Find information on professional development, lab-related services, and useful guides:  
+- 🚀 [**Careers & Internships**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers) – Job postings, internships, and career advice  
+- 🎓 [**Classes**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Classes) – Courses relevant to lab research and professional growth  
+- 🏢 [**Company Services**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Companies) – External services and suppliers for lab work  
+- ✍️ [**Writing**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing) – Grant writing, research papers, and documentation tips  
+- 🎒 [**UGA Campus**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus) – Campus resources and facilities  
+
+---
