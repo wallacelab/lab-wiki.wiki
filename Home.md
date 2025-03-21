@@ -23,4 +23,4 @@ Find information on professional development, lab-related services, and useful g
 
 ---
 
-[](/images/Lab_Photo.jpg)
+![The Lab](/images/Lab_Photo.jpg)
