@@ -22,3 +22,5 @@ Find information on professional development, lab-related services, and useful g
 - 🎒 [**UGA Campus**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus) – Campus resources and facilities  
 
 ---
+
+(/images/Lab_Photo.jpg)
