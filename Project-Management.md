@@ -34,7 +34,13 @@ Below is the rules, principles for organizing and managing datasets.
 
 - [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf) by _Hadley Wickham_ - To structure datasets in a way that minimize the time spent 
 cleaning.
+  - Tidy datasets are easy to manipulate, model and visualise, and have a specific structure:
+each variable is a column, each observation is a row, and each type of observational unit
+is a table. 
+
 - [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525), _Michener WK_ (2015)
+  -  A data management plan (DMP) is a document that describes how you will treat your data during a project and what happens with the data after the project ends. Such plans typically cover all or portions of the data life cycle.
+
 - [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell.
 - [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
 - [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
