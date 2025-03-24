@@ -15,7 +15,7 @@ The following links share information about how to organize your coding projects
 
 ***
 
-# Reproducible Research
+# Reproducibility
 
 - [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
 
@@ -35,7 +35,7 @@ cleaning.
 
 ***
 
-## Naming Files
+# Naming Files
 
 - [How to name your files](http://www2.stat.duke.edu/~rcs46/lectures_2015/01-markdown-git/slides/naming-slides/naming-slides.pdf) _by Jenny Bryan_.
 - [Best practices for file naming](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-naming) - _Stanford Library_
