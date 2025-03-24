@@ -30,7 +30,12 @@
 ***
 
 # R
-* [Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) - The SWC introductory lessons for learning R.
+
+- [R CookBook for Graphs](https://www.cookbook-r.com/Graphs/)
+  - Shows how to do most basic graphs in R.
+
+- [Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) 
+  - A short R project to introduce you to the language
 
 ***
 
