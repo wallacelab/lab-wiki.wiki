@@ -1,7 +1,7 @@
 # Computational / Bioinformatics Resources
 
 ## Table of Contents
-  * [Oraganization](#Oraganization)
+  * [Oraganization](https://github.com/wallacelab/lab-wiki/wiki/Project-Organization)
   * [Reproducible Research](#Reproducible-Research)
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
