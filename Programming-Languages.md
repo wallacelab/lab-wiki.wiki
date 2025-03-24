@@ -1,0 +1,30 @@
+# Programming Languages
+
+
+# Unix/Bash
+
+- [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) _by Heng Li_
+- [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
+- [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_
+- [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
+- [Linux Notes for Professionals](https://drive.google.com/file/d/1oa6fWRjLKNf-rd8U9DRk99Z2QbU-VKfw/view?usp=sharing)
+- [Advanced Beginner/Intermediate Shell](https://github.com/ngs-docs/2016-adv-begin-shell-genomics)
+
+***
+
+# R
+* [Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) - The SWC introductory lessons for learning R.
+
+***
+
+# Python
+
+- [An Introduction to Programming for Bioscientists: A Python-Based Primer](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004867) by _Ekmekci et al_
+- [Software Carpentries: Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) - The SWC introductory lessons for learning Python.
+
+***
+
+# LaTeX
+
+
+***
