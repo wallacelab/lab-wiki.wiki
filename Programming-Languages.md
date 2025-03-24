@@ -19,8 +19,13 @@
 
 
 - [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
+  - Free programming book about BASH
+
 - [Linux Notes for Professionals](https://drive.google.com/file/d/1oa6fWRjLKNf-rd8U9DRk99Z2QbU-VKfw/view?usp=sharing)
+  -  Free programming book about Linux
+
 - [Advanced Beginner/Intermediate Shell](https://github.com/ngs-docs/2016-adv-begin-shell-genomics)
+  - Exposes you to a bunch of syntax around shell use & scripting
 
 ***
 
