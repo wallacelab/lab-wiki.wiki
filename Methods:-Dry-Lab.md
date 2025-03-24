@@ -9,6 +9,8 @@
     * Data Management
     * Naming Files
 
+<img src="images/Coding_Languages.png" alt="Project Management" width="200" align="right">
+
 * [Languages](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages)
   * Unix/Bash
   * R
