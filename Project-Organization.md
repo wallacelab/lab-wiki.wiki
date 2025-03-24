@@ -1,8 +1,8 @@
 
 # Project Organization
-    * [Reproducibility](#Reproducibility)
-    * [Data Management](#Data-Management)
-    * [Naming Files](#Naming-Files)
+  * [Reproducibility](#Reproducibility)
+  * [Data Management](#Data-Management)
+  * [Naming Files](#Naming-Files)
 The following links share information about how to organize your coding projects. <u>**HIGHLY SUGGESTED TO READ FOR NEW GRADUATE STUDENTS**</u>
 
 - [Best Practices for Scientific Computing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745), _Wilson et al._ (2017)
