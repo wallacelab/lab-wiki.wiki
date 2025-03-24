@@ -1,11 +1,13 @@
 # Computational / Bioinformatics Resources
 
 ## Table of Contents
-  * [Project Management](https://github.com/wallacelab/lab-wiki/wiki/Project-Management) <img src="images/project-management-2738521_1280.jpg" alt="Project Management" width="200"> 
+<img src="images/project-management-2738521_1280.jpg" alt="Project Management" width="200" align="right">
+* [Project Management](https://github.com/wallacelab/lab-wiki/wiki/Project-Management)
     * Project Organization
     * Reproducibility
     * Data Management
     * Naming Files
+
   * [Languages](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages)
     * Unix/Bash
     * R
