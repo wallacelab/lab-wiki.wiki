@@ -58,7 +58,7 @@ is a table.
 I know what you are thinking, "I know how to name files". Truth be told after years of looking at our own labs students and how they name the parts of their pipeline there is about a 90% chance you do not. <u>**PLEASE READ IF ON-BOARDING**</u>
 
 - [How to name your files](http://www2.stat.duke.edu/~rcs46/lectures_2015/01-markdown-git/slides/naming-slides/naming-slides.pdf) _by Jenny Bryan_.
-  -PPT of the three principles of file naming, Machine Readable, Human Readable, Plays Well Witch Default Ordering 
+  - PPT of the three principles of file naming, Machine Readable, Human Readable, Plays Well Witch Default Ordering 
 
 - [Best practices for file naming](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-naming) - _Stanford Library_
   -Link Is Broken
