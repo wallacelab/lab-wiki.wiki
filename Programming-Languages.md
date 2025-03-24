@@ -8,8 +8,16 @@
 # Unix/Bash
 
 - [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) _by Heng Li_
-- [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
+  - Basic commands for Xargs, Find, Awk, Cut, Sort
+
 - [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_
+  - Lots of good awk and sed commands. Organized well.
+
+- [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
+  - Poorly organized but lots of useful one liners
+
+
+
 - [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
 - [Linux Notes for Professionals](https://drive.google.com/file/d/1oa6fWRjLKNf-rd8U9DRk99Z2QbU-VKfw/view?usp=sharing)
 - [Advanced Beginner/Intermediate Shell](https://github.com/ngs-docs/2016-adv-begin-shell-genomics)
