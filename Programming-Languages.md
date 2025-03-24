@@ -51,6 +51,7 @@
 ***
 
 # LaTeX
+
 This is a programming language alternative to word. You would normally use this when having to work with large documents that can crash word.
 
 -[Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
