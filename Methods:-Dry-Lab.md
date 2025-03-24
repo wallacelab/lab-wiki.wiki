@@ -9,21 +9,21 @@
     * Data Management
     * Naming Files
 
-  * [Languages](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages)
-    * Unix/Bash
-    * R
-    * Python
-    * LaTeX
-  * [Data Transfer](#Data-Transfer)
-  * [Git and Version Control](#Git-and-Version-Control)
-  * [Environment Management](#Environment-Management)
-  * [Statistics](#Statistics)
-  * [Workflow Languages](#Workflow-Languages)
-    * [Reviews](#Reviews)
-    * [Snakemake](#Snakemake)
-  * [Machine Learning](#Machine-Learning)
-  * [Data Visualization](#Data-Visualization)
-  * [High Performance Computing (Sapelo2)](#High-Performance-Computing-(Sapelo2))
+* [Languages](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages)
+  * Unix/Bash
+  * R
+  * Python
+  * LaTeX
+* [Data Transfer](#Data-Transfer)
+* [Git and Version Control](#Git-and-Version-Control)
+* [Environment Management](#Environment-Management)
+* [Statistics](#Statistics)
+* [Workflow Languages](#Workflow-Languages)
+  * [Reviews](#Reviews)
+  * [Snakemake](#Snakemake)
+* [Machine Learning](#Machine-Learning)
+* [Data Visualization](#Data-Visualization)
+* [High Performance Computing (Sapelo2)](#High-Performance-Computing-(Sapelo2))
 
 
 ***
