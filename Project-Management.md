@@ -1,7 +1,7 @@
 * [Project Organization](#Project-Organization)
+* [Naming Files](#Naming-Files)
 * [Reproducibility](#Reproducibility)
 * [Data Management](#Data-Management)
-* [Naming Files](#Naming-Files)
 
 ***
 
