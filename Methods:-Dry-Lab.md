@@ -9,9 +9,10 @@
   * [Git and Version Control](#Git-and-Version-Control)
   * [Environment Management](#Environment-Management)
   * [Statistics](#Statistics)
-  * [Unix/Bash](#Unix/Bash)
-  * [R](#R)
-  * [Python](#Python)
+  * [Languages](#Languages)
+    * [Unix/Bash](#Unix/Bash)
+    * [R](#R)
+    * [Python](#Python)
   * [LaTeX](#LaTeX)
   * [Workflow Languages](#Workflow-Languages)
     * [Reviews](#Reviews)
@@ -105,6 +106,7 @@ Sources for transferring large data securely.
 
 
 ***
+# Languages
 
 
 # Unix/Bash
@@ -117,19 +119,16 @@ Sources for transferring large data securely.
 - [Advanced Beginner/Intermediate Shell](https://github.com/ngs-docs/2016-adv-begin-shell-genomics)
 
 
-***
 
 # R
 * [Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) - The SWC introductory lessons for learning R.
 
-***
 
 # Python
 
 - [An Introduction to Programming for Bioscientists: A Python-Based Primer](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004867) by _Ekmekci et al_
 - [Software Carpentries: Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) - The SWC introductory lessons for learning Python.
 
-***
 
 # LaTeX
 
