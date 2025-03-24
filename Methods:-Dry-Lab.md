@@ -2,6 +2,7 @@
 
 ## Table of Contents
 <img src="images/project-management-2738521_1280.jpg" alt="Project Management" width="200" align="right">
+
 * [Project Management](https://github.com/wallacelab/lab-wiki/wiki/Project-Management)
     * Project Organization
     * Reproducibility
