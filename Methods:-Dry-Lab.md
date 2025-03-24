@@ -27,7 +27,7 @@
 
 # Oraganization
 
-The following links share information about how to organize your coding projects. **HIGHLY SUGGESTED TO READ FOR NEW GRADUATE STUDENTS**
+The following links share information about how to organize your coding projects. <u>**HIGHLY SUGGESTED TO READ FOR NEW GRADUATE STUDENTS**</u>
 
 - [Best Practices for Scientific Computing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745), _Wilson et al._ (2017)
 This paper describes a set of best practices for scientific software development that have solid foundations in research and experience, and that improve scientists' productivity and the reliability of their software.
