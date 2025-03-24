@@ -48,7 +48,9 @@ is a table.
   - The FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals.
 
 - [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
+  - A Software Carpentry lecture on data management.
 - [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), _Yenni et al._ (2018)
+  - An evolving data workflow for a long-term ecological study that addresses many of the challenges associated with managing this type of data.
 
 ***
 
