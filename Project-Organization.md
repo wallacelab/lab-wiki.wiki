@@ -32,3 +32,11 @@ cleaning.
 - [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
 - [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
 - [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), _Yenni et al._ (2018)
+
+***
+
+## Naming Files
+
+- [How to name your files](http://www2.stat.duke.edu/~rcs46/lectures_2015/01-markdown-git/slides/naming-slides/naming-slides.pdf) _by Jenny Bryan_.
+- [Best practices for file naming](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-naming) - _Stanford Library_
+- [brename](https://github.com/shenwei356/brename) -  A command-line tool for safely batch renaming files/directories via regular expression.
