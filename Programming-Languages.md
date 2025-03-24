@@ -7,6 +7,8 @@
 
 # Unix/Bash
 
+This is the language of the terminal. You will use this to string together other programs in pipelines or to edit text files quickly.
+
 - [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) _by Heng Li_
   - Basic commands for Xargs, Find, Awk, Cut, Sort
 
@@ -15,8 +17,6 @@
 
 - [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
   - Poorly organized but lots of useful one liners
-
-
 
 - [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
   - Free programming book about BASH
@@ -31,6 +31,8 @@
 
 # R
 
+A statistical language to be used on cleaned data. It is great for data visualization.
+
 - [R CookBook for Graphs](https://www.cookbook-r.com/Graphs/)
   - Shows how to do most basic graphs in R.
 
@@ -40,6 +42,8 @@
 ***
 
 # Python
+
+This language is really good at analyzing large data sets. It can also make graphics like R. One of the most used languages in the coding world.
 
 - [An Introduction to Programming for Bioscientists: A Python-Based Primer](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004867) by _Ekmekci et al_
   - A paper that introduces new coders to Python-based bioscience. 
