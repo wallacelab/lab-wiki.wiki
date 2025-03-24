@@ -1,7 +1,7 @@
 # Computational / Bioinformatics Resources
 
 ## Table of Contents
-  * [![Project Oraganization](image/project-management-2738521_1280.jpg)](https://github.com/wallacelab/lab-wiki/wiki/Project-Organization)
+  * [![Project Oraganization](images/project-management-2738521_1280.jpg)](https://github.com/wallacelab/lab-wiki/wiki/Project-Organization)
     * Reproducibility
     * Data Management
     * Naming Files
