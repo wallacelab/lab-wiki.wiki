@@ -42,11 +42,19 @@
 # Python
 
 - [An Introduction to Programming for Bioscientists: A Python-Based Primer](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004867) by _Ekmekci et al_
+  - A paper that introduces new coders to Python-based bioscience. 
+
 - [Software Carpentries: Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) - The SWC introductory lessons for learning Python.
+  - A short python project to introduce you to the language
+
 
 ***
 
 # LaTeX
+This is a programming language alternative to word. You would normally use this when having to work with large documents that can crash word.
+
+-[Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
+  - A very basic overview of latex and how to use it.
 
 
 ***
