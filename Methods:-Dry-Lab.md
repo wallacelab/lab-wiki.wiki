@@ -1,7 +1,7 @@
 # Computational / Bioinformatics Resources
 
 ## Table of Contents
-  * [General](#General)
+  * [Oraganization](#Oraganization)
   * [Reproducible Research](#Reproducible-Research)
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
@@ -25,11 +25,16 @@
 
 
 
-# General
+# Oraganization
+
+The following links share information about how to organize your coding projects. **HIGHLY SUGGESTED TO READ FOR NEW GRADUATE STUDENTS**
 
 - [Best Practices for Scientific Computing](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745), _Wilson et al._ (2017)
+This paper describes a set of best practices for scientific software development that have solid foundations in research and experience, and that improve scientists' productivity and the reliability of their software.
 - [Good enough practices in scientific computing](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510), _Wilson et al._ (2017)
+This paper presents a set of good computing practices that every researcher can adopt, regardless of their current level of computational skill.
 - [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424), _Noble WS_ (2009)
+The purpose of this article is to describe one good strategy for carrying out computational experiments.
 
 
 ***
