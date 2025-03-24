@@ -42,7 +42,10 @@ is a table.
   -  A data management plan (DMP) is a document that describes how you will treat your data during a project and what happens with the data after the project ends. Such plans typically cover all or portions of the data life cycle.
 
 - [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell.
+  -Many research funders require a data management plan with a grant proposal. The guide below describes the major areas that researchers should consider in preparing a data management plan.
 - [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
+  - The FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals.
+
 - [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
 - [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), _Yenni et al._ (2018)
 
