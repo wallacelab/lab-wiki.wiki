@@ -24,6 +24,7 @@ The following links share information about how to organize your coding projects
 # Reproducibility
 
 - [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
+  - Teaches about these reproducibility concepts. (1) literate programming, (2) code version control and sharing, (3) compute environment control, (4) persistent data sharing and (5) documentation. These practices will ensure that computational research work can be reproduced quickly and easily, long into the future.
 
 ***
 
