@@ -1,3 +1,8 @@
+# General notes
+
+* **Always wear gloves** when treating with fungicide (or handling seeds that have already been treated), and always wash your hands thoroughly with soap afterward
+* Seed treatments legally require a colorant added (pink, blue, green, etc) to make it clear the seed has pesticides on it.
+
 ## Method from Rubens Diogo (Ane lab, University of Wisconsin)
 
 * Generally, commercial seed treatment products recommend 500-800 mL of the solution (made with active ingredients mixed in the right proportion to water) per 100 kg of seeds, which means 5-8 uL/g. However, for much smaller quantities of seeds, we end up using a little more solution - proportionally - since most of the product ends up sticking to the plastic bags where we mix it.
