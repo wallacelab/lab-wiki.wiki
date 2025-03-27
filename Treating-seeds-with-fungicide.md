@@ -1,0 +1,5 @@
+## Method from Rubens Diogo (Ane lab, University of Wisconsin)
+
+* Generally, commercial seed treatment products recommend 500-800 mL of the solution (made with active ingredients mixed in the right proportion to water) per 100 kg of seeds, which means 5-8 uL/g. However, for much smaller quantities of seeds, we end up using a little more solution - proportionally - since most of the product ends up sticking to the plastic bags where we mix it.
+* For experimental plots with 20 seeds, the Falcon tube is actually easier to use than plastic bags. I also use a plastic/transfer pipette, so I just dip its tip in the solution and put a small drop on the sidewall of the Falcon tube before shaking it. This is enough to cover all the seeds without making them stick to each other (which could make planting difficult and compromise germination).
+* I keep the envelopes open, and then, on the following day, I staple and shake them well to ensure that none of them have the seeds stuck together
