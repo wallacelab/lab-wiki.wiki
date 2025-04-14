@@ -6,6 +6,7 @@ Your go-to resource for everything related to lab research, methods, and resourc
 
 ## 🌬️ **Methods**  
 Explore the lab's standard operating procedures and best practices:  
+- 📔 [**Lab Notebooks**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Lab-Notebooks) – How to maintain a lab notebook 
 - 🖥️ [**Dry Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Dry-Lab) – Computational workflows, data analysis, and bioinformatics  
 - 🧪 [**Wet Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wet-Lab) – Benchwork protocols, sample processing, and molecular techniques  
 - 🌾 [**Field**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Field) – Sample collection, site preparation, and environmental monitoring  
