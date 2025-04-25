@@ -39,6 +39,9 @@ A statistical language to be used on cleaned data. It is great for data visualiz
 - [Software Carpentries: Programming with R](https://swcarpentry.github.io/r-novice-inflammation/) 
   - A short R project to introduce you to the language
 
+- [R for Data Sciences](https://r4ds.hadley.nz/)
+  - Quick how to do data science with R: You’ll learn how to get your data into R, get it into the most useful structure, transform it and visualize.
+
 ***
 
 # Python
