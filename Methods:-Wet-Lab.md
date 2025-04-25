@@ -8,7 +8,10 @@
   * [Microbiology](#Microbiology)
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
+  * [Genomics](#Genoics)
+      * DNA Extraction
   * [Real Time qPCR](#RealTime-qPCR)
+
   * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
@@ -154,6 +157,45 @@ Procedure (adapted from Percy Maruwa Chimwamurombe and others, Isolation and cha
 ----------------------------------
 # Genomics
 ----------------------------------
+
+## DNA EXTRACTION
+Materials
+
+* Plate or liquid culture in growth phase (i.e. not dead or old)
+* Quick-DNA Fungal/Bacterial Miniprep Kit
+* 1.5mL Snap top tubes
+
+Procedure
+1. Turn on the loop furnace and wait 20-30 minutes for it to come up to temperature.
+2. If using a NEW Miniprep kit add 500uL of Beta-Mercaptoethanol to the Genomic Lysis Buffer per the instructions on the bottle.
+3. Sterilize the inoculating loop in the furnace by dragging it slowly through the burner. Put the loop into the furnace until it is red hot along its whole length (about 15-25 seconds). Allow it to cool (~15-20 seconds). NOTE: if the loop is not cool it will cook the bacteria and your extraction will be unsuccessful!
+4. Pick an isolated colony from the primary culture and spread it on the inside of a bead bashing tube NOTE: These tubes are included with the kit.
+5. Use a micropipette to add 750uL of Bead Bashing buffer to each tube.
+6. Place tubes in the geno-grinder at 1400 RPM for 5 minutes.
+7. Centrifuge the tubes for 2 minutes at 10,000g.
+8. Place Zymo-Spin III-F Filters into Collection Tubes.
+9. Use a micropipette to transfer 400uL of the supernatant from each sample to the filter tubes
+10. Centrifuge the filter tubes at 8000g for 1 minute.
+11. Remove the filters and use a micropipette to add 1200uL of Genomic Lysis Buffer with Beta-Mercaptoethanol to the collection tubes.
+12. Gently micropipette the sample and lysis buffer 10-20 times to mix and lyse cells.
+13. placed Zymo-Spin IIC Columns into new Collection Tubes.
+14. Use a micropipette to transfer 800uL of the sample to the new filter column.
+15. Centrifuge the tubes at 10,000g for 1 minute.
+16. Repeat steps 14 and 15 for the remainder of the sample.
+17. Dispose of filtrate and transfer the columns to new Collection Tubes.
+18. Add 200uL of the DNA Pre-Wash Buffer to each of the columns
+19. Centrifuge the tubes at 10,000g for 1 minute.
+20. Add 500uL of the g-DNA Wash Buffer to each of the columns
+21. Centrifuge the tubes at 10,000g for 1 minute.
+22. Place the columns in 1.5mL snap top tubes
+23. Use a micropipette to add 100uL of DNA Elution Buffer to each of the columns
+24. Centrifuge the tubes at 10,000g for 30 seconds.
+25. Transfer the solution from the tubes back to the column and place the column back in the 1.5mL tube
+26. Centrifuge the tubes again at 10,000g for 30 seconds.
+27. Dispose of the columns
+28. Close the tubes and store in the -20 C or -80 C freezer
+
+
 
 - rhAmp Genotyping
 - Real Time qPCR
