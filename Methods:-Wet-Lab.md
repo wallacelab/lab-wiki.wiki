@@ -197,6 +197,39 @@ Procedure
 
 
 
+
+
+## PCR AMPLIFICATION OF BACTERIAL 16S DNA
+Materials
+
+* 2mL Snap-cap tube
+* Taq polymerase enzyme
+* Forward and reverse primers
+* Sterile, lab-grade water
+* PCR strip tubes or plates
+* Purified sample DNA
+* Purified positive control DNA
+
+Procedure
+1. Create the standard master mix using a micropipette, the recipe for 1 sample is as follows
+   a. 12.5uL of Taq polymerase, 0.5uL of 10uM concentration forward primer, 0.5uL of 10uM reverse primer, 10.5uL of sterile, lab-grade water
+   b. Gently mix the master mix by drawing it in and out of the pipette (5-10 times)
+2. Label the tubes or plate with your initials, the date and a unique sample ID
+3. Use a micropipette to add 24L of master mix to each of the PCR tubes/wells
+4. Use a micropipette to add 1uL of a purified DNA sample to the PCR tube
+5. For each run include a positive and negative control. NOTE: ALL RUNS SHOULD INCLUDE POSITIVE AND NEGATIVE CONTROLS!
+   a. For the positive control add a known DNA sample that has been sequenced and proven to amplify as expected NOTE: This can either be a synthetic oligo with a known sequence and its own unique primers or a known bacterium 16S gene that can be use to validate PCR efficiency.
+   b. For the Negative control add all PCR components but do not add any purified sample DNA.
+6. Gently mix the tubes by drawing it in and out of the pipette (5-10 times)
+7. Place tubes or plates in the thermocycler
+8. The thermocycler has many programs for different cycles. For 16S amplification run the 16S AMP Universal Primers program. Parameters are as follows. NOTE: It is NOT advised to leave the thermocycler on overnight as keeping the thermal elements at 4 C overnight will accelerate their deterioration.
+   a. Stage 1: 95 C for 30 seconds
+   b. Stage 2 (x30): 95 C for 20 seconds, 55 C for 45 seconds, 68 C for 2 minutes
+   c. Stage 3: 68 C for 5 minutes
+   d. Stage 4: 4 C until the run is stopped
+9. Remove the tubes from the thermocycler and place them in the freezer (-20 C) for long term storage.
+
+
 - rhAmp Genotyping
 - Real Time qPCR
 - Whole Bacteria Microbiome Extraction
