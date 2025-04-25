@@ -14,6 +14,9 @@
       * DNA Extraction
       * PCR amplification of bacterial 16s DNA
       * Gel electrophoresis 
+  * [Epichloë Procedures](#Epichloë-Procedures)
+      * Advice
+      * Growing 
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
@@ -288,6 +291,55 @@ Procedure
 
 
 ----------------------------------
+# Epichloë Procedures
+----------------------------------
+
+## Growing Epichloe
+Materials
+* motor and pestal
+* 5 250ml flasks
+* PD broth powder
+* streptomycin, ampicillin, chloramphenicol
+
+Procedure  
+
+1. I obtained a mortar and pestle along with 5 250 mL flasks  
+2. I covered the openings of the flasks and mortar and pestle with aluminum foil and autoclave tape and set to autoclave on the lowest gravity cycle 
+3. I weighed 12 g of PD broth powder and added it to a 1 L glass bottle with 500 mL of purified water and a stirring rod  
+4. I put it on the heat plate to ensure the powder dissolved and let it spin for a few minutes  
+5. I marked the bottle with autoclave tape and labelled it with the date and contents  
+6. I autoclaved the bottle on the lowest liquid cycle 
+7. I thoroughly wiped down the fume hood with 70% ethanol, then took stock epichloe plates from underneath the box and moved them under the fume hood 
+8. Upon completion of the autoclave cycles, I moved the materials and PD bottle under the fume hood to cool 
+9. I obtained antibiotics streptomycin, ampicillin, and chloramphenicol from the freezer and moved them under the hood to thaw  
+10. I added 1000 uL of streptomycin, 500 uL of ampicillin, and 200 uL of chloramphenicol to the PD bottle after it was cool enough to touch  
+11. I labelled all of the glass flasks with the date, sample name, and my initials  
+12. I swirled the PD bottle to ensure the broth and antibiotics were homogenized, then used the AccuPet to distribute 50 mL of PD broth into each flask 
+13. I checked the temperature of the broth in each flask to ensure it was cool enough to not kill the epichloe 
+14. I lit the Bunsen burner and flamed a scalpel before opening one of the epichloe plates, taking from a medium-sized area of new growth, and carefully placing it in the mortar and pestle with 500 uL of purified water  
+15. I gently ground the epichloe until it was homogenized enough to suck up with a pipette and put it into the correct flask 
+16. I repeated step 15 and wiped the mortar and pestle down with 70% ethanol, flamed it, and moved to the next plate  
+17. I left one flask with only broth as a negative control  
+18. I moved all of the flasks to the shaker on a low enough setting so that the broth wouldn't spill out, and covered it in foil  
+19. I left them on the shaker for 8 - 10 days  
+
+**Should look close to this after 8-10 days**  
+<img src="images/Epichloe_Jar.jpg" alt="Large Round Fungal Growth">
+
+## Filtering Epichloë 
+Materials
+* Cheese cloth / miracloth
+* rubber band
+* Epichloë in liquid media
+Procedures
+1. Use alcohol to clean fume hood and obtain 15mL tubes to store 
+1. Cut Millipore miracloth into pieces that can cover up opening of culture 
+1. Use a rubber band to loosely attach Miracloth to top of liquid culture  
+1. Pour out liquid culture into the hazardous waste bucket, the miracloth should catch all fungus 
+1. Carefully remove the 15 mL tube to scrape fungus against the miracloth into it 
+1. Close 15 mL tube, freeze them in the -80, and then freeze dry for 2 days   
+
+
 
 
 - rhAmp Genotyping
