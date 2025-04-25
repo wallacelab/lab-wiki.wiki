@@ -46,10 +46,10 @@ Here are the posted **Wet Lab Rules**:
 * If faced with a fire in the lab: pause, think, remove it's source of oxygen/fuel, and always report. Water is NOT the answer. 
 
 - [Printing labels](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Printing-labels)
+
 ----------------------------------
-
-
 # Seed Sterilization
+----------------------------------
 
 ## SEED STERILIZATION
 
@@ -88,8 +88,8 @@ Procedure
 7. Wrap the lid of the box with parafilm to decrease contamination. 
 
 ----------------------------------
-
 # Microbiology
+----------------------------------
 
 ## STREAKING PLATES FOR ISOLATION
 Materials
@@ -117,8 +117,9 @@ Procedure
 
 
 - [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
-
+----------------------------------
 # Genomics
+----------------------------------
 
 - rhAmp Genotyping
 - Real Time qPCR
@@ -130,8 +131,10 @@ Procedure
 - [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Seed-Sterilization)
 
 ***
-
+----------------------------------
 # Opentrons Liquid Handler
+----------------------------------
+
 - [Protocol list](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy#QPCR-Protocols)
 
 
