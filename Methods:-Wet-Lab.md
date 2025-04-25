@@ -45,6 +45,8 @@ Here are the posted **Wet Lab Rules**:
 * If faced with a fire in the lab: pause, think, remove it's source of oxygen/fuel, and always report. Water is NOT the answer. 
 
 - [Printing labels](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Printing-labels)
+----------------------------------
+
 
 # Seed Sterilization
 
@@ -79,6 +81,31 @@ Procedure
 5. Using the serological pipet put 15 - 20mL of Hoagland’s Agar into each magenta box and allow to cool.
 6. Place five to ten seeds in a labeled magenta box with solid agar using the sterile forceps. Disinfect the forceps with 70% alcohol between seeds. NOTE: Space the seeds out the best you can.
 7. Wrap the lid of the box with parafilm to decrease contamination. 
+
+----------------------------------
+
+# Plating Bacteria
+
+STREAKING PLATES FOR ISOLATION
+Materials
+Sterile media (plates, tubes, or broth)
+Transfer loop of needle
+Bunsen burner or loop furnace (loop furnace is far safer)
+Culture of organism for transfer
+Procedure
+1. Sterilize the inoculating loop in the furnace by dragging it slowly through the burner. Put the loop into the furnace until it is red hot along its whole length (about 15-25 seconds). Allow it to cool (~15-20 seconds). NOTE: if the loop is not cool it will cook the bacteria and your transfer will be unsuccessful!
+2. Pick an isolated colony from the primary culture and streak it over the first quadrant of the sterile plate (approximately 1/4 of the plate) using close parallel streaks. NOTE: some people find I helpful to label their quadrants on the plate to be more precise with their streaking
+3. Sterilize the inoculating loop (use the same technique as step 1)
+4. Turn the plate 90° and lightly sweep the loop 1 time through the inoculated area, then streak into the next quadrant without overlapping the previous streaks.
+5. Sterilize the inoculating loop (use the same technique as step 1)
+6. Turn the plate 90°, overlap the previous area 1 time, and streak into the next quadrant as in step 4.
+7. Sterilize the inoculating loop (use the same technique as step 1)
+8. Repeat step 6, streaking the remainder of the plate.
+9. Sterilize the inoculating loop prior to placing on bench (use the same technique as step 1)
+9. Invert the plate and incubate at 37°C for 24 hours
+
+
+
 
 
 # Microbiology
