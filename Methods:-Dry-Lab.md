@@ -137,7 +137,8 @@ ssh UGAMyID@sapelo2.gacrc.uga.edu
 **RStudio:** This is an integrated development environment similar to VSCODE but is used specifically for interacting with R. Learn it. Dr Wallace and I recommend the Software Carpentry module “R for Reproducible Scientific Analysis” It is powerful for both analysis and data wrangling (basically anything numeric). HOWEVER, if you’re messing with TEXT… Do not use R, use Python, or if you’re feeling archaic Perl which has solid text processing features.
 - [R Basics](https://swcarpentry.github.io/r-novice-gapminder/)
 
-## HPC QUICK START  (https://wiki.gacrc.uga.edu/wiki/Running_Jobs_on_Sapelo2)
+## HPC QUICK START  
+  - (https://wiki.gacrc.uga.edu/wiki/Running_Jobs_on_Sapelo2)
 1. **Login to the HPC**  
  Use Bash, PuTTY & WinSCP, RStudio, or VSCode. You’ll need:
  - MyID and password.
