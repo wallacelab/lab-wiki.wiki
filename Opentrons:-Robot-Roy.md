@@ -6,6 +6,7 @@
 
 ***
 <images/Opentrons_OT2.png>
+<img src="images/Opentrons_OT2.png" alt="The cleanest machine ever designed" width="700">
 
 # General
 
