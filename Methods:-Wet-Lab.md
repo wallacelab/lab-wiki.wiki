@@ -90,12 +90,14 @@ Procedure
 
 # Plating Bacteria
 
-STREAKING PLATES FOR ISOLATION
+## STREAKING PLATES FOR ISOLATION
 Materials
-Sterile media (plates, tubes, or broth)
-Transfer loop of needle
-Bunsen burner or loop furnace (loop furnace is far safer)
-Culture of organism for transfer
+
+* Sterile media (plates, tubes, or broth)
+* Transfer loop of needle
+* Bunsen burner or loop furnace (loop furnace is far safer)
+* Culture of organism for transfer
+
 Procedure
 1. Sterilize the inoculating loop in the furnace by dragging it slowly through the burner. Put the loop into the furnace until it is red hot along its whole length (about 15-25 seconds). Allow it to cool (~15-20 seconds). NOTE: if the loop is not cool it will cook the bacteria and your transfer will be unsuccessful!
 2. Pick an isolated colony from the primary culture and streak it over the first quadrant of the sterile plate (approximately 1/4 of the plate) using close parallel streaks. NOTE: some people find I helpful to label their quadrants on the plate to be more precise with their streaking
