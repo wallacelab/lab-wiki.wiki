@@ -112,6 +112,39 @@ Procedure
 9. Invert the plate and incubate at 37°C for 24 hours
 
 
+## SEED ENDOPHYTE EXTRACTION
+Materials
+
+* Seedlings from surface sterilized seeds grown in aseptic conditions
+* Sterile 15mL Geno-grinder vials
+* Sterile Large geno-grinder beads (0.5in steel ball bearings)
+* 2, 15mL conical tubes
+* Sterile water
+* Minimum x3 Nutrient agar plates
+* Sterile scissors
+* Sterile forceps
+* 70% alcohol
+* A sterile beaker
+
+Procedure (adapted from Percy Maruwa Chimwamurombe and others, Isolation and characterization of culturable seed-associated bacterial endophytes from gnotobiotically grown Marama bean seedlings, FEMS Microbiology Ecology, Volume 92, Issue 6, June 2016, fiw083, https://doi.org/10.1093/femsec/fiw083)
+1. Retrieve the seedlings and separate into root and shoot sections
+2. Roll the sections aseptically on a nutrient Agar plate using sterile forceps. Disinfect the forceps with NEW CLEAN 70% alcohol contained in a sterile beaker after each use. NOTE: This is a control to test if your seeds are truly surface sterilized. If any seeds fail this control remove them from the experiment.
+3. Using sterile scissors, cut the roots and shoots so that they fit in the geno-grinder vials, disinfect the scissors with 70% alcohol contained in a sterile beaker after each use. NOTE: This may not be necessary but we are often interested in the distribution of endophytes in the seedling hence the separation of tissues.
+4. Add 5mL of sterile water to the vials using a serological pipette
+5. Tightly screw on the lids of the grinder vials. NOTE: it is critical the vials are sealed very tightly, the geno-grinder shakes the vials at high speed, and the movement tends to dislodge the caps.
+6. Detach the clear plastic top of the geno-grinder vial case
+7. Insert the vials in the bottom of the green container with the foam insert, be sure the tubes are fully seated.
+8. Check again that the vial lids are tightened. NOTE: Old vials and those that have been autoclaved are more likely to crack.
+9. Place the green plastic vial case and vials into the geno-grinder
+10. Close the lid of the geno-grinder so that it presses firmly against the top of the vials.
+11. Run the geno-grinder for 5 minutes at 1400 RPM
+12. Pour the ground slurry of tissue and water into a sterile 15mL tube use ~5mL of sterile water to wash any remaining slurry from the vials into the tube.
+13. Vortex the tube and slurry vigorously
+14. Place the tubes in a centrifuge at (relatively) low speed (400 x g) for 5 minutes to separate the tissue particles from the supernatant containing the endophytic bacteria. NOTE: THIS IS NOT OPTIMIZED PLEASE TEST FOR OPTIMAL CENTRIFUGATION PARAMETERS!!!
+15. Use a serological pipette to transfer the supernatant to a new, sterile 15mL tube.
+16. Vortex the supernatant for 15 -20 seconds and streak for isolation on sterile nutrient agar plates. NOTE: depending on the quantity of endophytes in the samples serial dilutions may be necessary to achieve isolated colonies.
+
+
 
 
 
