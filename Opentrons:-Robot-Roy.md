@@ -17,7 +17,8 @@ Robot Roy is an Opentrons machine the Wallace lab bought in 2020. It is a liquid
 
 # Wallace Lab Specific Protocols
 * Darrian's protocols and instructions can be found [here](https://tinyurl.com/yc57dwv9)
-
+    * Protocols that work very well are  Instructions: DNA_quantification_1.5ml_start.py  and Instructions: QPCR Small Set. The QPCR small Set protocol was used often because we were using 384-well plates, which are very hard to get working with an 8-channel pipette. 
+* This [github repo](https://github.com/DarrianTalamantes/Exploring_Opentrons) has good learning tools for the Opentrons machine 
 
 
 ***
