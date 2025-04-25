@@ -12,6 +12,7 @@ For people conducting research on the microbiome, I strongly recommend MIBO8700,
 Applied genome analysis is also another useful class, which cover most analysis bioinformatics student will encounter 
 
 ## MIBO8700
+[Link to course description](https://mib.uga.edu/courses/content/mibo-8700)
    [Taxonomic Note: A Place for DNA-DNA Reassociation and 16S rRNA Sequence Analysis in the Present Species Definition in Bacteriology](https://www.microbiologyresearch.org/content/journal/ijsem/10.1099/00207713-44-4-846) by E. STACKEBRANDT and B. M. GOEBEL.
   * A paper on early day microbiome classification 
    
