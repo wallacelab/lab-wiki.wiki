@@ -6,7 +6,6 @@
   * [Data Management](#Data-Management)
     * [Data Transfer](#Data-Transfer)
 
-
 ----------------------------------
 ***
 
@@ -22,7 +21,8 @@
 ## Micro-controllers 
 
 
-
+# UGA Libraries
+* [Bioinformatics Subject Guide](https://guides.libs.uga.edu/bioinformatics) - The UGA Libraries subject guides provide a central location of useful resources by subject. This links to the Bioinformatics subject guides.
 
 ***
 
