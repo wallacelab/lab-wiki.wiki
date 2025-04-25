@@ -16,11 +16,11 @@
       * Gel electrophoresis 
   * [Epichloë Procedures](#Epichloë-Procedures)
       * Advice
-      * Growing 
+      * Growing Epichloe In Liquid Media
+      * Filtering Epichloë
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
-  * [Printing Labels](#Printing-Labels) 
 
 
 
@@ -294,7 +294,13 @@ Procedure
 # Epichloë Procedures
 ----------------------------------
 
-## Growing Epichloe
+## General Advice 
+* Epichloë DNA degrades in the freezer much faster than most DNA. WE HAVE NO IDEA WHY >:(  
+* To get a good DNA extraction of pure Epichloë, you must grow it in liquid media. A plate will not work!
+* When wanting Epichloë from a plate, grab from a growing edge.
+* This organism is fickle. ASK FOR HELP.
+
+## Growing Epichloe In Liquid Media
 Materials
 * motor and pestal
 * 5 250ml flasks
