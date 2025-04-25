@@ -5,9 +5,10 @@
   * [Seed Sterilization](#Seed-Sterilization)
       * Seed Sterilization  
       * Planting Sterilized Seeds
+  * [Microbiology](#Microbiology)
+      * [Plating bacteria]
   * [Real Time qPCR](#RealTime-qPCR)
   * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
-  * [Plating bacteria](#Plating-Bacteria)
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
@@ -88,7 +89,7 @@ Procedure
 
 ----------------------------------
 
-# Plating Bacteria
+# Microbiology
 
 ## STREAKING PLATES FOR ISOLATION
 Materials
@@ -114,7 +115,6 @@ Procedure
 
 
 
-# Microbiology
 
 - [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
 
