@@ -167,8 +167,8 @@ Procedure
 
 
 
-
-- [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
+### general help
+* [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
 ----------------------------------
 # Genomics
 ----------------------------------
