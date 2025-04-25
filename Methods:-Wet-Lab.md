@@ -50,13 +50,15 @@ Here are the posted **Wet Lab Rules**:
 
 # Seed Sterilization
 
-SEED STERILIZATION
+## SEED STERILIZATION
+
 Materials
-Shaker table/Vortexer
-Sodium Hypochlorite (bleach)
-Lab-grade purified water
-Tween 20 (detergent)
-Erlenmeyer flask
+* Shaker table/Vortexer
+* Sodium Hypochlorite (bleach)
+* Lab-grade purified water
+* Tween 20 (detergent)
+* Erlenmeyer flask
+
 Procedure
 1. Put seeds into flask and label both the foil and the flask with tape.
 2. Put 50mL of bleach, 50mL of purified H2O, and 2-3 drops of tween 20 into the flask.
@@ -66,13 +68,15 @@ Procedure
 6. Aseptically roll seeds around on a sterile nutrient agar plate and incubate plates at 37 C for 24 hours. NOTE: This is a control to test if your seeds are truly sterilized. If any seeds fail this control remove them from the experiment.
 7. Keep seeds in a sterile environment until used.
 
-PLANTING SURFACE STERILIZED SEEDS
+## PLANTING SURFACE STERILIZED SEEDS
+
 Materials
-Autoclaved Magenta boxes
-Hoagland’s powder
-Agar powder
-Autoclaved beaker
-Autoclaved metal forceps
+* Autoclaved Magenta boxes
+* Hoagland’s powder
+* Agar powder
+* Autoclaved beaker
+* Autoclaved metal forceps
+
 Procedure
 1. Let the seeds soak in the purified water for at least an hour.
 2. Autoclave magenta boxes, and one beaker NOTE: Be sure to use “gravity cycle” on autoclave for magenta boxes and beaker. The beaker is optional but I like to pour my seeds into a beaker, I have a hard time getting forceps into the flasks
