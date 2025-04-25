@@ -11,8 +11,7 @@ For people conducting research on the microbiome, I strongly recommend MIBO8700,
 
 Applied genome analysis is also another useful class, which cover most analysis bioinformatics student will encounter 
 
-## MIBO8700
-[Link to course description](https://mib.uga.edu/courses/content/mibo-8700)
+## [Special Topics in Microbiology - MIBO 8700](https://mib.uga.edu/courses/content/mibo-8700)
    [Taxonomic Note: A Place for DNA-DNA Reassociation and 16S rRNA Sequence Analysis in the Present Species Definition in Bacteriology](https://www.microbiologyresearch.org/content/journal/ijsem/10.1099/00207713-44-4-846) by E. STACKEBRANDT and B. M. GOEBEL.
   * A paper on early day microbiome classification 
    
@@ -24,12 +23,8 @@ Applied genome analysis is also another useful class, which cover most analysis 
   * This paper compared the accuracy of 16S RNA between different primer regions. 
 
 
-## BINF8940: Applied Genome Analyis
-  * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomics. 
+## [Applied Genome Analysis - GENE(BINF) 8940](https://bulletin.uga.edu/Link?cid=GENE8940)
 
 ## GWAS 
 
 ## Binformatics II
-
-## BINF8600: Introduction to Grant Writing
-  * Introduction to the principles of successful grant writing. Students are expected to develop a grant proposal in NIH or NSF format.
