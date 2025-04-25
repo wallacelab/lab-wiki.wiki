@@ -12,7 +12,7 @@
 <img src="images/Coding_Languages.png" alt="The Code Hidden Behind Your EYES" width="200" align="right">
 
 * [Programming Languages](#Programming-Languages)
-   * [Unix/Bash](#Unix/Bash)
+   * [Unix/Bash](unixbash)
    * [R](#R)
    * [Python](#Python)
    * [LaTeX](#LaTeX)
