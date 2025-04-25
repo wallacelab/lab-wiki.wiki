@@ -94,6 +94,8 @@ Sources for transferring large data securely.
 ## JuPyTer
 
 - [Jupyter Notebook Documentation](https://jupyter-notebook.readthedocs.io/en/stable/#)
+- [Setup JupyterLab or Jupyter Notebook for R](https://developers.lseg.com/en/article-catalog/article/setup-jupyter-notebook-r)
+- [Native R kernel for Jupyter](https://github.com/IRkernel/IRkernel)
 
 ## Reviews
 
