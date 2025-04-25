@@ -1,4 +1,6 @@
+All about maintaing the Wallace Lab Wiki.
 
+***
 # Template
 Here is a markdown template for structuring our Wiki pages.
 ```
