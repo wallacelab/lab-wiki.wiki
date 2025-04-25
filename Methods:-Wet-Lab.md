@@ -276,6 +276,16 @@ Procedure
 
 Polymerase Chain Reaction is the amplification of pieces of DNA in order to verify the presence of certain DNA sequences and/or obtain the DNA sequence(s) from a given sample.
 
+Materials
+
+* 2mL Snap-cap tube
+* Taq polymerase enzyme
+* Forward and reverse primers
+* Sterile, lab-grade water
+* PCR strip tubes or plates
+* Purified sample DNA
+* Purified positive control DNA
+
 1. Take a 2mL Snap-Cap Tube and label it Master Mix.
 2. The recipe for the Master Mix for 1 sample is 12.5uL of Taq, 0.5uL of a 10uM Forward Primer, 0.5uL of a 10uM Reverse Primer, and 10.5uL of sterile water. (The amount of water can be reduced to add more DNA and/or additional primers if multiplexing.)
 3. Create enough master mix for the number of DNA samples that you want to run plus 1 for every increment of 10 samples. (The extra master mix is needed to account for the amount of Master Mix lost as residue within the Master Mix tube that cannot be retrieved.)
