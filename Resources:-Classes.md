@@ -24,9 +24,12 @@ Applied genome analysis is also another useful class, which cover most analysis 
   * This paper compared the accuracy of 16S RNA between different primer regions. 
 
 
-## BINF8940
+## BINF8940: Applied Genome Analyis
   * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomics. 
 
 ## GWAS 
 
 ## Binformatics II
+
+## BINF8600: Introduction to Grant Writing
+  * Introduction to the principles of successful grant writing. Students are expected to develop a grant proposal in NIH or NSF format.
