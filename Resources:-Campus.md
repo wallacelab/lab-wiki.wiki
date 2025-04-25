@@ -1,41 +1,33 @@
-# Resources Found on Campus
+Here are helpful resources managed by the university.
 
 ## Table of Contents
-  * [MakerSpace](#MakerSpace)
-    *[3d Printer](#3d-Printer)
-  * [Data Management](#Data-Management)
+  * [GACRC and Sapelo2](#GACRC-and-Sapelo2)
     * [Data Transfer](#Data-Transfer)
+  * [UGA Libraries](#uga-libraries)
+  * [MakerSpace](#MakerSpace)
 
-----------------------------------
 ***
+# GACRC and Sapelo2
+The Georgia Advanced Computing Resource Center (GACRC) manages Sapelo2, a high-performance computing (HPC) cluster. It is highly recommended that you get familiar with this resource - it is essential to your computational work and commonly required in courses. Here are some useful webpages on the [GACRC Wiki](https://wiki.gacrc.uga.edu/wiki/Georgia_Advanced_Computing_Resource_Center):
+* [GACRC/Sapelo2 Training](https://wiki.gacrc.uga.edu/wiki/Training) - *start here!*
+* [Connecting to Sapelo2](https://wiki.gacrc.uga.edu/wiki/Connecting)
+* [Fundamental commands and concepts on a Linux-based HPC](https://wiki.gacrc.uga.edu/wiki/Quick_Reference_Guide)
+* [Running jobs on Sapelo2](https://wiki.gacrc.uga.edu/wiki/Running_Jobs_on_Sapelo2)
+* [Available software on Sapelo2 (by category)](https://wiki.gacrc.uga.edu/wiki/Category:Software)
 
+## Data Transfer
+* [GACRC Wiki: File Transfer](https://wiki.gacrc.uga.edu/wiki/Transferring_Files) - Here is a detailed guide to file transfer to and from Sapelo2.
+* For [data management](https://github.com/wallacelab/lab-wiki/wiki/Project-Management#data-management), go to the [Project Management](Project-Management) page.
 
-# MakerSpace
-
-- The UGA [MakerSpace](https://www.libs.uga.edu/science/makerspace) is a campus resource that students are able to use various machines. These machines include 3d printers, laser cutters and 3d scanners.
-
-## 3d Printer
-## Laser cutter
-## 3d Scanner
-## Sewing and E-Sewing
-## Micro-controllers 
-
-
+***
 # UGA Libraries
 * [Bioinformatics Subject Guide](https://guides.libs.uga.edu/bioinformatics) - The UGA Libraries subject guides provide a central location of useful resources by subject. This links to the Bioinformatics subject guides.
 
 ***
-
-# Data Management
-
-Below is the rules, principles for organizing and managing datasets.
-
-- [Tidy Data](https://vita.had.co.nz/papers/tidy-data.pdf) by Hadley Wickham - To structure datasets in a way that minimize the time spent 
-cleaning.
-- [Ten Simple Rules for Creating a Good Data Management Plan](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525), Michener WK (2015)
-- [Data Management Planning](https://data.research.cornell.edu/content/data-management-planning) by Cornell.
-- [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618)
-- [Data Management](https://www.youtube.com/watch?v=3MEJ38BO6Mo) - The Software Carpentry lecture on data management.
-- [Developing a modern data workflow for evolving data](https://www.biorxiv.org/content/10.1101/344804v2), Yenni et al. (2018)
-
-## Data Transfer
+# MakerSpace
+The UGA [MakerSpace](https://www.libs.uga.edu/science/makerspace) is a campus resource that students are able to use various machines. Here are some available technologies:
+* 3D Printer
+* Laser Cutter
+* 3D Scanner
+* Sewing and E-Sewing
+* Micro-controllers 
