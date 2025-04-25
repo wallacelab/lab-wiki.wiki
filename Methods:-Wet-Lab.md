@@ -324,7 +324,7 @@ Procedure
 19. I left them on the shaker for 8 - 10 days  
 
 **Should look close to this after 8-10 days**  
-<img src="images/Epichloe_Jar.jpg" alt="Large Round Fungal Growth">
+<img src="images/Epichloe_Jar.jpg" alt="Large Round Fungal Growth" width="500">
 
 ## Filtering Epichloë 
 Materials
