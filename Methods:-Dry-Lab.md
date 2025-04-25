@@ -253,7 +253,7 @@ You can submit many jobs at once but be careful. See #6 in the notes and best pr
 These analyses are intended to identify regions of the genome that are associated with a particular phenotype. To run these types of analyses you need to have genotype data for a population and the corresponding genotype data for that population. Usually, genotype data comes in a variant call format file (*.vcf) or a HapMap file (*.hmp). Occasionally though you may receive raw reads that you have to convert to genotypes. The phenotype files are almost invariably simple csv files. Filtering and preparation of genotypes/phenotypes and a simple QTL analysis. Be aware that 90% of the work for these types of analyses is doing quality control and filtering on your data.
 
 ### TOOLS
-**Tassel:** This is a GUI-based program that contains all the tools required to conduct a GWAS or QTL study and is a great place to start is you have a vcf/hmp file and haven’t done one of these analyses before or if you have limited command line experience. There are some quirks and there is a bit of a learning curve but it is a great place to start.
+**Tassel:** This is a GUI-based program that contains all the tools required to conduct a GWAS or QTL study and is a great place to start is you have a vcf/hmp file and haven’t done one of these analyses before or if you have limited command line experience. There are some quirks and there is a bit of a learning curve but it is a great place to start. (https://www.maizegenetics.net/tassel)
 
 **Cutadapt:** This is a relatively harsh read trimming program. It works well but I find the default parameters to be stringent, which can result in the loss of good data. It’s a good program but check your results with FastQC.
 
