@@ -89,6 +89,8 @@ Sources for transferring large data securely.
 
 ## R Markdown
 
+- (https://rmarkdown.rstudio.com/articles_intro.html)
+
 ## JuPyTer
 
 
