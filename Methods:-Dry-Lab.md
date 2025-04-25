@@ -4,10 +4,10 @@
 <img src="images/project-management-2738521_1280.jpg" alt="Project Management" width="200" align="right">
 
 * [Project Management](#Project-Management)
-    * Project Organization
-    * Reproducibility
-    * Data Management
-    * Naming Files
+   * [Project Organization](#Project-Organization)
+   * [Naming Files](#Naming-Files)
+   * [Reproducibility](#Reproducibility)
+   * [Data Management](#Data-Management)
 
 <img src="images/Coding_Languages.png" alt="Project Management" width="200" align="right">
 
