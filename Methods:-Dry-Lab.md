@@ -3,7 +3,7 @@
 ## Table of Contents
 <img src="images/project-management-2738521_1280.jpg" alt="Project Management" width="200" align="right">
 
-* [Project Management](#Project Management)
+* [Project Management](#Project-Management)
     * Project Organization
     * Reproducibility
     * Data Management
