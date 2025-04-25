@@ -115,7 +115,7 @@ Sources for transferring large data securely.
 
 ***
 
-# High Performance Computing (Sapelo2)
+# High Performance Computing (Sapelo2) 
 ## SAPELO2 HIGH PERFORMANCE COMPUTING BASICS
 If you’re planning on doing bioinformatic analyses, I STRONGLY recommend getting an account on the HPC. If used correctly, it can really speed up your analyses, and it is **WELL WORTH YOUR TIME** to learn how to use it efficiently. GACRC provides free initial training to get you started and explain the HPC structure and how to use the system Plus it’s free for students!
 * [Georgia Advanced Computing Resource Center (GACRC) Wiki](https://wiki.gacrc.uga.edu/wiki/Georgia_Advanced_Computing_Resource_Center) - The main wiki page for the GACRC, which manages the Sapelo2 cluster. You can find lots of helpful resources, tutorials, and FAQs from here.
@@ -137,7 +137,8 @@ ssh UGAMyID@sapelo2.gacrc.uga.edu
 **RStudio:** This is an integrated development environment similar to VSCODE but is used specifically for interacting with R. Learn it. Dr Wallace and I recommend the Software Carpentry module “R for Reproducible Scientific Analysis” It is powerful for both analysis and data wrangling (basically anything numeric). HOWEVER, if you’re messing with TEXT… Do not use R, use Python, or if you’re feeling archaic Perl which has solid text processing features.
 - [R Basics](https://swcarpentry.github.io/r-novice-gapminder/)
 
-## HPC QUICK START
+## HPC QUICK START  
+  - (https://wiki.gacrc.uga.edu/wiki/Running_Jobs_on_Sapelo2)
 1. **Login to the HPC**  
  Use Bash, PuTTY & WinSCP, RStudio, or VSCode. You’ll need:
  - MyID and password.
@@ -255,7 +256,7 @@ These analyses are intended to identify regions of the genome that are associate
 ### TOOLS
 **Tassel:** This is a GUI-based program that contains all the tools required to conduct a GWAS or QTL study and is a great place to start is you have a vcf/hmp file and haven’t done one of these analyses before or if you have limited command line experience. There are some quirks and there is a bit of a learning curve but it is a great place to start. (https://www.maizegenetics.net/tassel)
 
-**Cutadapt:** This is a relatively harsh read trimming program. It works well but I find the default parameters to be stringent, which can result in the loss of good data. It’s a good program but check your results with FastQC.
+**Cutadapt:** This is a relatively harsh read trimming program. It works well but I find the default parameters to be stringent, which can result in the loss of good data. It’s a good program but check your results with FastQC. (https://cutadapt.readthedocs.io/en/stable/guide.html)
 
 **Trimmomatic:** This is an alternative read trimming program. It works well but it can be a little clunky to run. It’s a good alternative to Cutadapt but again, check your results with FastQC.
 

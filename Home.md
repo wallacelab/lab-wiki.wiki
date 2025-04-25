@@ -1,6 +1,6 @@
 # 🌿 **Welcome to the WallaceLab Wiki!** 🧪💻  
 
-Your go-to resource for everything related to lab research, methods, and resources. Whether you're working in the **wet lab**, analyzing data in the **dry lab**, or conducting fieldwork, this wiki is here to help!  
+Your go-to resource for everything related to lab research, methods, and resources. Whether you're working in the **wet lab**, analyzing data in the **dry lab**, or conducting **fieldwork**, this wiki is here to help!  
 
 ---
 
