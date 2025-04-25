@@ -24,7 +24,8 @@ Applied genome analysis is also another useful class, which cover most analysis 
   * This paper compared the accuracy of 16S RNA between different primer regions. 
 
 
-## Applied Genome 
+## BINF8940
+  * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomics. 
 
 ## GWAS 
 
