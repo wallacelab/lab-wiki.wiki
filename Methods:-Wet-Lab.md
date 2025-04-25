@@ -193,6 +193,46 @@ Procedure
 27. Dispose of the columns
 28. Close the tubes and store in the -20 C or -80 C freezer
 
+## GEL ELECTROPHORESIS (for a standard size gel)
+Materials
+
+* Agarose powder
+* DNA sample to run
+* 1X TBE buffer
+* Ethidium bromide
+* DNA standard ladder
+* Gel loading dye
+* Clean 250mL Erlenmeyer flask
+* parafilm
+
+Procedure
+1. Take a clean 250mL Erlenmeyer flask and add 1g of agarose powder
+2. Use a graduated cylinder or serological pipette to add 50mL of 1X TBE buffer to the flask.
+3. Swirl the mixture for 30 seconds to mix
+4. Microwave the flask for about 30 seconds, remove and swirl 10 times and return to the microwave for 30 seconds repeat until the agarose is dissolved.
+5. Use a micropipette to add 2uL of ethidium bromide to the flask. NOTE: Ethidium bromide is a known carcinogen and mutagen. Handle it with care and always with gloves. If you are concerned you may wear two pairs of gloves. If it is spilled or gets on your skin remove contaminated clothing and immediately wash the affected area with soap and copious amounts of cold or cool water for 15 minutes and immediately notify Dr. Wallace.
+6. Place the gel cast in the electrophoresis system and pour the gel into the cast.
+7. Place a 10-pronged comb into the gel and pop any bubbles with a pipette tip.
+8. Allow the get to solidify and cool for about 25 to 30 minutes.
+9. Carefully remove the comb from the gel, avoid ripping it out as it will tear the wells and damage the gel.
+10. Orient the gel in the electrophoresis system so that the DNA will run in the correct direction. NOTE: The wells should be closer to the negative (black colored) electrode. If this is reversed all of your sample will run off into the buffer.
+11. Add 1X TBE buffer to the electrophoresis system so that it covers the top of the gel.
+12. Retrieve pre-dyed DNA standard ladder from the -20 C freezer and allow it to thaw. NOTE: You can accelerate this process by rolling the tube around in a gloved hand.
+13. Use a micropipette to add 2uL of ladder to the first well of the gel. Then return the ladder to the -20 C freezer. NOTE: when loading the gel, pipette slowly and allow the liquid to “fall” into the well. If you pipette too quickly the sample will “splash” up out of the well and into the buffer, ruining your gel.
+14. For each sample place a strip of parafilm on the bench. NOTE: you will use this as a surface to mix the sample and loading dye.
+15. Place 5uL of sample on the parafilm and add 1uL of loading dye to the sample.
+16. Gently pipette the sample and loading dye mixture 5-10 times to mix.
+17. Use a micropipette to load the 6uL of sample and loading dye into well 2 of the gel.
+18. Repeat steps 14-17 for the remainder of the samples.
+19. Place the lid on the electrophoresis apparatus and connect the anode and cathode to the power supply. NOTE: Be certain you are matching black to black and red to red otherwise your gel will run backwards in into your buffer. DO NOT EVER OPEN A GEL BOX WITH THE POWER SUPPLY ON OR THE ANODE/CATHODE CONNECTED!!! YOU CAN GET ELECTROCUTED!!!
+20. Turn on the power supply and run the gel for 35-45 minutes at 125 Volts and 400 mAmps NOTE: These parameters can change along with the gel density and ladder size depending on the experiment so take care with your parameters. Check on your gel every once in a while, to look at the progress, you will see the dye move this is call the “gel front”. Do not allow it to run off the end of the gel! 
+21. Turn off the power supply and disconnect the anode and cathode. NOTE: DO NOT EVER OPEN A GEL BOX WITH THE POWER SUPPLY ON OR THE ANODE/CATHODE CONNECTED!!! YOU CAN GET ELECTROCUTED!!!
+22. Remove the lid from the electrophoresis apparatus and with gloved hands transfer your gel to the transilluminator. NOTE: Be very gentle when transferring your gel for imaging, they can break easily and this can make results difficult or impossible to interpret.
+23. Place the imaging hood with an orange filter over the top of the gel.
+23. Set the transilluminator to high and turn it on
+24. Image your gel with your smartphone camera NOTE: Transfer your image to a computer and label your image with the well contents as soon as possible. You may think you will remember, but you won’t.
+25. Dispose of gels in the black ethidium bromide waste bucket beneath the gel table.
+26. Any waste contaminated with ethidium bromide such as pipette tips are disposed of in the red “Hazardous Lab Debris” container.
 
 
 
