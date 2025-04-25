@@ -193,6 +193,34 @@ Procedure
 27. Dispose of the columns
 28. Close the tubes and store in the -20 C or -80 C freezer
 
+
+## PCR
+
+Polymerase Chain Reaction is the amplification of pieces of DNA in order to verify the presence of certain DNA sequences and/or obtain the DNA sequence(s) from a given sample.
+
+Materials
+
+* 2mL Snap-cap tube
+* Taq polymerase enzyme
+* Forward and reverse primers
+* Sterile, lab-grade water
+* PCR strip tubes or plates
+* Purified sample DNA
+* Purified positive control DNA
+
+1. Take a 2mL Snap-Cap Tube and label it Master Mix.
+2. The recipe for the Master Mix for 1 sample is 12.5uL of Taq, 0.5uL of a 10uM Forward Primer, 0.5uL of a 10uM Reverse Primer, and 10.5uL of sterile water. (The amount of water can be reduced to add more DNA and/or additional primers if multiplexing.)
+3. Create enough master mix for the number of DNA samples that you want to run plus 1 for every increment of 10 samples. (The extra master mix is needed to account for the amount of Master Mix lost as residue within the Master Mix tube that cannot be retrieved. Include in your samples a positive control DNA sample and negative control. The positive control should be known to amplify with the primers being used and act as a check to ensure that the PCR did not fail overall. They may be synthetic oligos or any suitable DNA sample you have obtained. You may leave out the positive control if obtaining one is not feasible. The negative control most often used is water, but you may use a DNA sample that is known to not amplify with the primers being used.)
+4. Use a micropipette to add the Taq, forward primer, reverse primer, and sterile water to the tube labeled Master Mix.
+5. Vortex the tube for about 10 seconds and centrifuge it in a mini-centrifuge for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
+6. Label PCR tubes for each sample (or PCR plate if you have enough samples to warrant it). (You may label the tubes with numbers or other code, so that you do not have to overload the tube with the sample name(s). Include your initials and date of preparation.)
+7. Use a micropipette to add 24uL of the Master Mix to each of the PCR tubes (or 25uL - the volume of DNA to be added).
+8. For each sample, use a micropipette to add 1uL of the sample to the corresponding PCR tube (or the intended volume of DNA to be added).
+9. Vortex the tubes for about 10 seconds and centrifuge them for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
+10. Place the tubes in the thermal cycler.
+11. Set the thermal cycler to run Stage 1: 95ºC for 30 seconds, Stage 2 (x30): 95ºC for 20 seconds, 55ºC for 45 seconds, 68ºC for 2 minutes, Stage 3: 68ºC for 5 minutes, and Stage 4: 4ºC until the run is stopped. This setting is saved in the thermal cycler as 16S AMP Universal Primers. (This is the standard setting for the Taq used in the Wallace lab. The temperature in the second setting in stage 2 may be adjusted if the melting temp of the primers used is outside of the typical range. The length of the time in the third setting in stage 2 is set to allow for up to 2kb of amplicon extension (1kb per minute). This can be increased or decreased depending on expected amplicon size. Aim for an extension time that correlates to about 200bp longer than the expected amplicon length. The number of cycles may be adjusted based on the particular protocol you want to follow. Some protocols call for as few cycles as possible. Each cycle adds a small number of erroneous SNPs, because the Taq is not perfect in replicating DNA.)
+12. After the run is completed, remove the tubes from the thermal cycler and run the samples on a gel or place them in the freezer at -20ºC for later use/long term storage. (Do not leave the thermal cycler running overnight. This adds unnecessary wear and tear to the machine.)
+
 ## GEL ELECTROPHORESIS (for a standard size gel)
 Materials
 
@@ -233,34 +261,6 @@ Procedure
 24. Image your gel with your smartphone camera NOTE: Transfer your image to a computer and label your image with the well contents as soon as possible. You may think you will remember, but you won’t.
 25. Dispose of gels in the black ethidium bromide waste bucket beneath the gel table.
 26. Any waste contaminated with ethidium bromide such as pipette tips are disposed of in the red “Hazardous Lab Debris” container.
-
-
-## PCR
-
-Polymerase Chain Reaction is the amplification of pieces of DNA in order to verify the presence of certain DNA sequences and/or obtain the DNA sequence(s) from a given sample.
-
-Materials
-
-* 2mL Snap-cap tube
-* Taq polymerase enzyme
-* Forward and reverse primers
-* Sterile, lab-grade water
-* PCR strip tubes or plates
-* Purified sample DNA
-* Purified positive control DNA
-
-1. Take a 2mL Snap-Cap Tube and label it Master Mix.
-2. The recipe for the Master Mix for 1 sample is 12.5uL of Taq, 0.5uL of a 10uM Forward Primer, 0.5uL of a 10uM Reverse Primer, and 10.5uL of sterile water. (The amount of water can be reduced to add more DNA and/or additional primers if multiplexing.)
-3. Create enough master mix for the number of DNA samples that you want to run plus 1 for every increment of 10 samples. (The extra master mix is needed to account for the amount of Master Mix lost as residue within the Master Mix tube that cannot be retrieved. Include in your samples a positive control DNA sample and negative control. The positive control should be known to amplify with the primers being used and act as a check to ensure that the PCR did not fail overall. They may be synthetic oligos or any suitable DNA sample you have obtained. You may leave out the positive control if obtaining one is not feasible. The negative control most often used is water, but you may use a DNA sample that is known to not amplify with the primers being used.)
-4. Use a micropipette to add the Taq, forward primer, reverse primer, and sterile water to the tube labeled Master Mix.
-5. Vortex the tube for about 10 seconds and centrifuge it in a mini-centrifuge for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
-6. Label PCR tubes for each sample (or PCR plate if you have enough samples to warrant it). (You may label the tubes with numbers or other code, so that you do not have to overload the tube with the sample name(s). Include your initials and date of preparation.)
-7. Use a micropipette to add 24uL of the Master Mix to each of the PCR tubes (or 25uL - the volume of DNA to be added).
-8. For each sample, use a micropipette to add 1uL of the sample to the corresponding PCR tube (or the intended volume of DNA to be added).
-9. Vortex the tubes for about 10 seconds and centrifuge them for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
-10. Place the tubes in the thermal cycler.
-11. Set the thermal cycler to run Stage 1: 95ºC for 30 seconds, Stage 2 (x30): 95ºC for 20 seconds, 55ºC for 45 seconds, 68ºC for 2 minutes, Stage 3: 68ºC for 5 minutes, and Stage 4: 4ºC until the run is stopped. This setting is saved in the thermal cycler as 16S AMP Universal Primers. (This is the standard setting for the Taq used in the Wallace lab. The temperature in the second setting in stage 2 may be adjusted if the melting temp of the primers used is outside of the typical range. The length of the time in the third setting in stage 2 is set to allow for up to 2kb of amplicon extension (1kb per minute). This can be increased or decreased depending on expected amplicon size. Aim for an extension time that correlates to about 200bp longer than the expected amplicon length. The number of cycles may be adjusted based on the particular protocol you want to follow. Some protocols call for as few cycles as possible. Each cycle adds a small number of erroneous SNPs, because the Taq is not perfect in replicating DNA.)
-12. After the run is completed, remove the tubes from the thermal cycler and run the samples on a gel or place them in the freezer at -20ºC for later use/long term storage. (Do not leave the thermal cycler running overnight. This adds unnecessary wear and tear to the machine.)
 
 
 
