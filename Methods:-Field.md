@@ -6,6 +6,7 @@
 
 <details>
 <summary>Treating seeds with fungicide</summary>
+
 ## Treating seeds with fungicide
 
 * **Always wear gloves** when treating with fungicide (or handling seeds that have already been treated), and always wash your hands thoroughly with soap afterward
