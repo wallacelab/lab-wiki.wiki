@@ -93,7 +93,7 @@ Sources for transferring large data securely.
 
 ## JuPyTer
 
-- (https://jupyter-notebook.readthedocs.io/en/stable/#)
+- [Jupyter Notebook Documentation](https://jupyter-notebook.readthedocs.io/en/stable/#)
 
 ## Reviews
 
