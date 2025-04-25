@@ -8,15 +8,13 @@
   * [Microbiology](#Microbiology)
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
-  * [Genomics](#Genoics)
+  * [Genomics](#Genomics)
       * DNA Extraction
-  * [Real Time qPCR](#RealTime-qPCR)
-
-  * [Whole Bacteria Microbiome Extraction](#Whole-Bacteria-Microbiome-Extraction)
+      * PCR amplification of bacterial 16s DNA
+      * Gel electrophoresis 
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
-  * [rhAmp Genotyping](#rhAmp-Genotyping)
   * [Printing Labels](#Printing-Labels) 
 
 
