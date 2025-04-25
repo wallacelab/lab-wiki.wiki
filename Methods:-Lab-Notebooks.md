@@ -6,7 +6,7 @@ Your lab notebook is arguably the most important part of your research. No matte
 
 We recently (2025) transitioned to using Github as a way to keep lab notebooks. Every lab member has their own repo in the Wallacelab organisation for their lab notebook, named as notebook and then their first and last name (e.g., notebook-barbara-mcclintock). You will be assigned one when you join the lab, and this is the authoritative version of your lab notebook. You can keep other notes and stuff around (highly recommended), but this repo is the ultimate repository of what you have done in the lab.
 
-Please use the following organization for your notebook:
+Please use the following organization for your notebook (based on [Scroggie et al. 2023](https://pubs.rsc.org/en/content/articlelanding/2023/dd/d3dd00032j))
 
 - **Repo** - Although each project should have its own repo (esp. for computational ones), you should have only a single lab notebook repo. The lab notebook is where you keep a narrative description of what you did, along with enough detail for someone else to recreate your work.
 - **Projects** - Within your notebook repo, use Github's Projects tab to organize specific projects you're working on. Projects consist of various Issues (see below) related to an overarching goal. You will probably have only 1-3 Projects active at any given time.
