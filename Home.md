@@ -10,7 +10,8 @@ Explore the lab's standard operating procedures and best practices:
 - 🖥️ [**Dry Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Dry-Lab) – Computational workflows, data analysis, and bioinformatics  
 - 🧪 [**Wet Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wet-Lab) – Benchwork protocols, sample processing, and molecular techniques  
 - 🌾 [**Field**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Field) – Sample collection, site preparation, and environmental monitoring  
-- 🌱 [**Greenhouse**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse) – Growth conditions, plant maintenance, and experimental setups  
+- 🌱 [**Greenhouse**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse) – Growth conditions, plant maintenance, and experimental setups
+- :page_facing_up: [**Wiki Upkeep**] 
 
 ---
 
