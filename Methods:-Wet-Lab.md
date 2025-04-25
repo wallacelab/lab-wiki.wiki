@@ -43,6 +43,12 @@ Here are the posted **Wet Lab Rules**:
 * If faced with a fire in the lab: pause, think, remove it's source of oxygen/fuel, and always report. Water is NOT the answer. 
 
 - [Printing labels](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Printing-labels)
+# Seed Sterilization
+
+
+
+
+
 
 # Microbiology
 
