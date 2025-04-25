@@ -48,6 +48,9 @@ This language is really good at analyzing large data sets. It can also make grap
 - [An Introduction to Programming for Bioscientists: A Python-Based Primer](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004867) by _Ekmekci et al_
   - A paper that introduces new coders to Python-based bioscience. 
 
+- [Bridging the Python Training Gap for Bioscientists in Brazil: Improvements and Challenges](https://www.biorxiv.org/content/10.1101/2024.11.25.624749.abstract) by _Crestana et al_
+  - A paper describing a Brazilian initiative of workshops to teach programming skills, including links to useful digital notebooks with code, concepts and links to datasets
+
 - [Software Carpentries: Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) - The SWC introductory lessons for learning Python.
   - A short python project to introduce you to the language
 
