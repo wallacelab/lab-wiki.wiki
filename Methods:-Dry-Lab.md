@@ -185,6 +185,9 @@ batch_30d is the standard partition, MAX RESOURCES 120GB of RAM, 64 cores
 highmem_30d_p, MAX RESOURCES 990GB RAM, 64 cores
 hugemem_30d_p, MAX RESOURCES 2000GB RAM, 32 cores
 
+<img width="258" alt="Screenshot 2025-04-25 at 2 58 00 PM" src="https://github.com/user-attachments/assets/0953ec79-69e1-45a3-b187-59e69f822a2f" />
+
+
 You submit jobs to the HPC using a special shell script I call a SLURM script. this script has a special header with information about the job you are trying to submit. Below is an example of a basic SLURM script to get you started…
 
 ```bash
