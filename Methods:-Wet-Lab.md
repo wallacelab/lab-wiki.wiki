@@ -9,6 +9,7 @@
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
       * Preparing Glycerol Stocks for Long Term Storage 
+      * General Advice
   * [Genomics](#Genomics)
       * DNA Extraction
       * PCR amplification of bacterial 16s DNA
@@ -167,7 +168,7 @@ Procedure
 
 
 
-### general help
+## General Advice
 * [Aseptic Laboratory Techniques: Plating Methods](https://doi.org/10.3791%2F3064). (We especially use the Spread-plating technique with a rod)
 ----------------------------------
 # Genomics
