@@ -255,7 +255,7 @@ These analyses are intended to identify regions of the genome that are associate
 ### TOOLS
 **Tassel:** This is a GUI-based program that contains all the tools required to conduct a GWAS or QTL study and is a great place to start is you have a vcf/hmp file and haven’t done one of these analyses before or if you have limited command line experience. There are some quirks and there is a bit of a learning curve but it is a great place to start. (https://www.maizegenetics.net/tassel)
 
-**Cutadapt:** This is a relatively harsh read trimming program. It works well but I find the default parameters to be stringent, which can result in the loss of good data. It’s a good program but check your results with FastQC.
+**Cutadapt:** This is a relatively harsh read trimming program. It works well but I find the default parameters to be stringent, which can result in the loss of good data. It’s a good program but check your results with FastQC. (https://cutadapt.readthedocs.io/en/stable/guide.html)
 
 **Trimmomatic:** This is an alternative read trimming program. It works well but it can be a little clunky to run. It’s a good alternative to Cutadapt but again, check your results with FastQC.
 
