@@ -8,6 +8,7 @@
   * [Microbiology](#Microbiology)
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
+      * Preparing Glycerol Stocks for Long Term Storage 
   * [Genomics](#Genomics)
       * DNA Extraction
       * PCR amplification of bacterial 16s DNA
@@ -147,6 +148,22 @@ Procedure (adapted from Percy Maruwa Chimwamurombe and others, Isolation and cha
 16. Vortex the supernatant for 15 -20 seconds and streak for isolation on sterile nutrient agar plates. NOTE: depending on the quantity of endophytes in the samples serial dilutions may be necessary to achieve isolated colonies.
 
 
+## PREPARING GLYCEROL STOCKS FOR LONG TERM STORAGE
+Materials
+
+* Glycerol
+* 1.5mL twist top cryotubes
+* Liquid culture in log phase (i.e. A growing culture, not one that’s old/dead)
+
+Procedure
+1. Fill 1.5mL twist tubes with 300uL of glycerol
+2. Loosely cap the tubes
+3. Autoclave using 45-minute liquid cycle
+4. Close tops after removing from autoclave NOTE: Tubes can be stored at this point if culture is not yet prepared
+5. Vortex the liquid culture lightly to suspend the bacteria in the media
+6. Add 700uL of culture to the glycerol tube
+7. Seal the tube and vortex 10-20 seconds to homogenize the solution
+8. Place stocks in the -80 C freezer for long term storage
 
 
 
