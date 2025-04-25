@@ -23,8 +23,22 @@ Applied genome analysis is also another useful class, which cover most analysis 
   * This paper compared the accuracy of 16S RNA between different primer regions. 
 
 
-## [Applied Genome Analysis - GENE(BINF) 8940](https://bulletin.uga.edu/Link?cid=GENE8940)
+## BINF8940: Applied Genome Analyis
+  * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomic. 
 
-## GWAS 
+## PBGG8871: Genome Analysis and Comparative Genomics
+  * The concepts behind genetic mapping, genome analyses and comparative genomics in plants that help students understand the relationships between genomes at the structural and functional level.
+
+## PBGG8872: QTL mapping
+  * The principles and procedures underlying the establishment of marker-based linkage maps and their application in the establishment of marker-trait associations.
+
+## PBGG8874: Genomic Selection
+  * Concepts, implementation, and application of predicting organism phenotypes from genome-wide marker sets. This course covers genomic selection (GS), an application of genome-wide prediction in order to accelerate breeding and reduce phenotyping costs. Course also covers both theory and practice, and requires a good understanding of mixed linear models and genome-wide marker sets.
+
+## PBGG8875: Genome-wide Association in Plants
+  * The methods, design, and implementation of genome-wide association studies (GWAS) to map genetic loci in crop plants. We will discuss the theory and history of genome-wide association, parameters that affect its power and accuracy, and practical considerations for carrying it out.
 
 ## Binformatics II
+
+## BINF8600: Introduction to Grant Writing
+  * Introduction to the principles of successful grant writing. Students are expected to develop a grant proposal in NIH or NSF format.
