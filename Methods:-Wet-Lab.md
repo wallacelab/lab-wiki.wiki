@@ -115,8 +115,9 @@ Procedure
 9. Sterilize the inoculating loop prior to placing on bench (use the same technique as step 1)
 9. Invert the plate and incubate at 37°C for 24 hours
 
-Streak Plate Example Below 
-<img src="images/Petri_Streak_1.png">
+**Streak Plate Example Below**  
+<img src="images/Petri_Streak_1.png" alt="Streak Plate Example">
+
 
 
 ## SEED ENDOPHYTE EXTRACTION
