@@ -5,7 +5,7 @@
   * [QPCR Protocols](#QPCR-Protocols)
 
 ***
-
+<images/Opentrons_OT2.png>
 
 # General
 
