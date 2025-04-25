@@ -115,8 +115,8 @@ Sources for transferring large data securely.
 
 ***
 
-# High Performance Computing (Sapelo2)
-## SAPELO2 HIGH PERFORMANCE COMPUTING BASICS
+# High Performance Computing (Sapelo2) 
+## SAPELO2 HIGH PERFORMANCE COMPUTING BASICS (https://wiki.gacrc.uga.edu/wiki/Running_Jobs_on_Sapelo2)
 If you’re planning on doing bioinformatic analyses, I STRONGLY recommend getting an account on the HPC. If used correctly, it can really speed up your analyses, and it is **WELL WORTH YOUR TIME** to learn how to use it efficiently. GACRC provides free initial training to get you started and explain the HPC structure and how to use the system Plus it’s free for students!
 * [Georgia Advanced Computing Resource Center (GACRC) Wiki](https://wiki.gacrc.uga.edu/wiki/Georgia_Advanced_Computing_Resource_Center) - The main wiki page for the GACRC, which manages the Sapelo2 cluster. You can find lots of helpful resources, tutorials, and FAQs from here.
 ## TOOLS
