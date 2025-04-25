@@ -53,6 +53,7 @@ Sources for transferring large data securely.
 - [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/) _by Chris Beams_
 - [Git and GitHub with R](https://happygitwithr.com) 
 - [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet) _by Tim Green_
+- [Adding a new SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) 
 
 ***
 
