@@ -38,7 +38,7 @@ I know what you are thinking, "I know how to name files". Truth be told after ye
 - [The five pillars of computational reproducibility: bioinformatics and beyond](https://academic.oup.com/bib/article/24/6/bbad375/7326135)
   - Teaches about these reproducibility concepts. (1) literate programming, (2) code version control and sharing, (3) compute environment control, (4) persistent data sharing and (5) documentation. These practices will ensure that computational research work can be reproduced quickly and easily, long into the future.
 
-- [Guide to Reproducible Research (The Turing Way)](https://book.the-turing-way.org/reproducible-research/reproducible-research)
+- [Guide for Reproducible Research (The Turing Way)](https://book.the-turing-way.org/reproducible-research/reproducible-research)
   - A nice guide from the "The Turing Way" project, including topics like (1) Open Science, (2) Data Management, (3) Code version control, (4) Code documentation, (5) Code quality, (6) Code testing, and several others. There are initiatives in the world to translate it to languages other than English.
 
 ***
