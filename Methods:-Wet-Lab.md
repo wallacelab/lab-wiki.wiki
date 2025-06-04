@@ -373,7 +373,7 @@ Procedures
 7. Wrap the plate(s) with parafilm and incubate at 25°C for 4-6 weeks.
 
 
-
+__________________________
 
 - rhAmp Genotyping
 - Real Time qPCR
