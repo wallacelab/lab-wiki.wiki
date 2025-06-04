@@ -18,6 +18,7 @@
       * Advice
       * Growing Epichloe In Liquid Media
       * Filtering Epichloë
+      * Isolation of Endophyte From Plant Tillers
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
@@ -339,11 +340,37 @@ Materials
 * Epichloë in liquid media
 Procedures
 1. Use alcohol to clean fume hood and obtain 15mL tubes to store 
-1. Cut Millipore miracloth into pieces that can cover up opening of culture 
-1. Use a rubber band to loosely attach Miracloth to top of liquid culture  
-1. Pour out liquid culture into the hazardous waste bucket, the miracloth should catch all fungus 
-1. Carefully remove the 15 mL tube to scrape fungus against the miracloth into it 
-1. Close 15 mL tube, freeze them in the -80, and then freeze dry for 2 days   
+2. Cut Millipore miracloth into pieces that can cover up opening of culture 
+3. Use a rubber band to loosely attach Miracloth to top of liquid culture  
+4. Pour out liquid culture into the hazardous waste bucket, the miracloth should catch all fungus 
+5. Carefully remove the 15 mL tube to scrape fungus against the miracloth into it 
+6. Close 15 mL tube, freeze them in the -80, and then freeze dry for 2 days   
+
+
+## Isolation of Endophyte From Plant Tillers
+
+REFERENCE
+Mike Christensen
+
+Materials
+
+* Sterile Water 
+* Ethanol (95%)
+* 10% Chlorine Bleach
+* Petri dish
+* PDA plates containing ampicillin, streptomycin, chloramphenicol
+* Scalpel
+* Forceps
+* Scissors
+
+Procedures
+1. Cut a healthy new tiller at the soil level. Remove all dead tissue and cut off top of stem just above the first blade with scissors.
+2. Place the tiller into a 2mL tube and add 95% ethanol to cover the tiller. Leave for a few seconds then pour ethanol off.	
+3. Pour 10% chlorine bleach into the tube to cover the tiller. Leave for minimum 2 minutes, maximum 5 minutes.
+4. Pour off bleach and pour sterile water into the tube to cover the tiller to wash tillers. Repeat this step at least 1 more time.
+5. Place the plant tissue onto a sterile petri dish. Cut the ends of the tiller off with a sterile scalpel (2-4mm), then cut the remaining piece into 2-4 mm sections.
+6. Use sterile forceps to place the pieces onto PDA plates with antibiotics. Leave enough room between the pieces (1-2cm) so that contamination does not easily spread from piece to piece.
+7. Wrap the plate(s) with parafilm and incubate at 25°C for 4-6 weeks.
 
 
 
