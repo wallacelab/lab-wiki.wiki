@@ -473,3 +473,11 @@ These types of analyses are useful for evaluating the relationships between geno
 ## Microbiome & Metagenomics
 * Kraken2 - Classify sequences as belonging to likely species based off of k-mers
   * Pro tip: Loading the database can take a long time. If doing a lot of different runs, it can be much faster to copy your database to /dev/shm (a virtual RAM disk; basically preloading it) and use the --memory-mapping option.
+
+* Dada2 - Denoise and infer exact amplicon sequence variants (ASVs) from 16S/ITS reads using a model-based approach  
+  * Install with conda:  
+    ```
+    conda create -n dada2_env -c conda-forge r-base
+    conda activate dada2_env
+    conda install -c conda-forge -c bioconda bioconductor-dada2
+    ```
