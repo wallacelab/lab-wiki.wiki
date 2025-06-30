@@ -13,8 +13,8 @@
 ### Genotyping
 _Genotyping-by-Sequencing_
 
-- **Freedom Markers** 
-- **North American Genomics** (https://northamericangenomics.com/)
+- **Freedom Markers** (https://www.freedommarkers.com/) - Used several times before. Decent prices, but must submit in units of 96.
+- **North American Genomics** (https://northamericangenomics.com/) - Based in Atlanta. Website lacks a lot of info.
 - **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Licence from Keygene, so original GBS protocol. Will do enzyme optimization if needed
 
 _SNP Chips_
