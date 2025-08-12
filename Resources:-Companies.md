@@ -16,6 +16,7 @@ _Genotyping-by-Sequencing_
 - **Biosearch Technologies** (https://www.biosearchtech.com/services/genotyping-services/genotyping-by-sequencing-gbs#) - Site seems a bit sketchy.
 - **CD Genomics** (https://www.cd-genomics.com/genotyping-by-sequencing-gbs.html) - Does individual samples at $65 each (as of July 2025)
 - **Freedom Markers** (https://www.freedommarkers.com/) - Used several times before. Decent prices, but must submit in units of 96.
+- **MolBreeding** (https://www.molbreeding.com/genotyping-service) - Not used before. Has targeted SNP sets, so probably useful for common stuff.
 - **North American Genomics** (https://northamericangenomics.com/) - Based in Atlanta. Website lacks a lot of info.
 - **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Licence from Keygene, so original GBS protocol. Will do enzyme optimization if needed
 
