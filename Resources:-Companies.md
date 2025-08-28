@@ -2,13 +2,14 @@
 
 ### Sequencing (general)
 - **HudsonAlpha**
-- **SeqCenter** (mostly sequencing, not extraction, but willing to do even 1 sample if want to do troubleshooting or method development. Also has 2-week turnaround guarantee. If 1 week late, 25% off; if >2 weeks late, data is free)
+- **[SeqCenter](https://www.seqcenter.com/)** (mostly sequencing, not extraction, but willing to do even 1 sample if want to do troubleshooting or method development. Also has 2-week turnaround guarantee. If 1 week late, 25% off; if >2 weeks late, data is free)
 
 ### Metagenomics
 
-- **PacBio Kinnex** (https://www.pacb.com/technology/kinnex/) - Amplicon sequencing prep that lets you get ~10x more reads by ligating amplicons together before sequencing
-- **University of Minnesota Genomic Center** (https://genomics.umn.edu/) - Amplicon sequencing, and will include PNAs if you specify in advance (presumably at extra charge)
-- **Zymo Research** - Offers metagenomic, metatranscriptomics (inc. from soil), 16s (subset or full-length) as a service (along with kits, etc.)
+- **[PacBio Kinnex](https://www.pacb.com/technology/kinnex/)** - Amplicon sequencing prep that lets you get ~10x more reads by ligating amplicons together before sequencing
+- **[University of Minnesota Genomic Center](https://genomics.umn.edu/)**  - Amplicon sequencing, and will include PNAs if you specify in advance (presumably at extra charge)
+- **[Zymo Research](https://www.zymoresearch.com/pages/microbiome-analysis-services)** - Offers metagenomic, metatranscriptomics (inc. from soil), 16s (subset or full-length) as a service (along with kits, etc.)
+- **[SeqCenter](https://www.seqcenter.com/service/metagenome-sequencing/)** - Amplicon, shotgun, metatranscriptomics. Supposedly will do even 1 sample and has turnaround-time guarantees.
 
 ### Genotyping
 _Genotyping-by-Sequencing_
