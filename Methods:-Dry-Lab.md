@@ -414,6 +414,62 @@ These analyses are intended to identify regions of the genome that are associate
 
 * **BCFtools:** BCFtools specifically the BCFtools Call function is used to convert the sorted, indexed bam files from samtools into a VCF format SNP file you can use in downstream analyses. The parameters you use are heavily dependent on your system so I recommend reading the manual to make your choices.
 
+* **GATK:** tools for analyzing high-throughput sequencing data with a primary focus on variant discovery. Here is a practical GATK joint genotyping pipeline using GenomicsDBImport and GenotypeGVCFs
+
+1. generate per-sample GVCFs
+
+gatk HaplotypeCaller \
+    -R /path/to/reference.fa \
+    -I sample.bam \
+    -O sample.g.vcf.gz \
+    -ERC GVCF
+
+2. Import GVCFs into GenomicsDB ** always import all GVCFs into one GenomicsDB per interval to avoid batch effects **
+
+gatk GenomicsDBImport \
+    --genomicsdb-workspace-path db_LG1 \
+    --sample-name-map sample_map.txt \
+    --reader-threads 5
+
+where the sample_map.txt.is tab-delimited
+sample1   /path/to/sample1.g.vcf.gz
+sample2   /path/to/sample2.g.vcf.gz
+...
+
+3. Joint genotyping with GenotypeGVCFs
+
+gatk GenotypeGVCFs \
+    -R /path/to/reference.fa \
+    -V gendb://db_LG1 \
+    -O LG1.vcf.gz
+
+4. Concatenate all LGs into genome-wide VCF
+
+bcftools concat -Oz -o all_samples.vcf.gz \
+    combined_LG1.vcf.gz combined_LG2.vcf.gz ... combined_LGn.vcf.gz
+bcftools index all_samples.vcf.gz
+
+Tips: you can also create interval list for speed and memory efficiency
+LG1:1-10000000
+LG1:10000001-20000000
+LG1:20000001-30000000 ** check chromosome lengths to avoid invalid intervals **
+
+gatk GenomicsDBImport \
+    --genomicsdb-workspace-path db_LG1_chunk1 \
+    --intervals LG1:1-10000000 \
+    --sample-name-map sample_map.txt \
+    --reader-threads 5
+
+gatk GenotypeGVCFs \
+    -R /path/to/reference.fa \
+    -V gendb://db_LG1_chunk1 \
+    -O LG1_chunk1.vcf.gz
+
+bcftools concat -Oz -o combined_LG1.vcf.gz \
+    LG1_chunk1.vcf.gz LG1_chunk2.vcf.gz LG1_chunk3.vcf.gz
+bcftools index combined_LG1.vcf.gz
+
+
 [**R:**](https://www.r-project.org/) This will be used to visualize and evaluate your phenotypes and genotype data. And can serve as the backbone of your analysis. There are tons of packages available in R that can be used to filter and evaluate genomic and phenotypic data.
 * **lme4:** Contains functions for modeling data using linear regression. Useful to generate BLUPS for your phenotype data.
 * **rQTL2:** A series of functions for running QTL analyses. It has some annoyingly specific file input requirements which are outlined in the manual. However, once these files are assembled and formatted correctly it is extremely simple to identify QTL.
