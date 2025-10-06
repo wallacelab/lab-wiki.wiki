@@ -59,7 +59,7 @@ Here are the posted **Wet Lab Rules**:
 # Seed Sterilization
 ----------------------------------
 
-##Making PDA plates for growing Epichloes
+## Making PDA plates for growing Epichloes
 
 Materials
 * Potato Dextrose Agar = 3.6 g/100 ml
