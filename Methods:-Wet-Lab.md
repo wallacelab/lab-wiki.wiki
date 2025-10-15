@@ -386,6 +386,12 @@ Procedures
 5. Place the plant tissue onto a sterile petri dish. Cut the ends of the tiller off with a sterile scalpel (2-4mm), then cut the remaining piece into 2-4 mm sections.
 6. Use sterile forceps to place the pieces onto PDA plates with antibiotics. Leave enough room between the pieces (1-2cm) so that contamination does not easily spread from piece to piece.
 7. Wrap the plate(s) with parafilm and incubate at 25°C for 4-6 weeks.
+__________________________
+
+- rhAmp Genotyping
+- Real Time qPCR
+- Whole Bacteria Microbiome Extraction
+- [Running the Opentrons liquid handler](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy)
 
 ## SOP Endophyte Screening in Fescue Seedlings
 
@@ -405,12 +411,6 @@ This procedure standardizes endophyte detection based on research by Lee et al. 
 ### Reference
 
 Lee, K. et al. (2023). *Grassland Research*. [https://doi.org/10.1002/glr2.12053]
-__________________________
-
-- rhAmp Genotyping
-- Real Time qPCR
-- Whole Bacteria Microbiome Extraction
-- [Running the Opentrons liquid handler](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy)
 
 # Working with maize seeds
 
