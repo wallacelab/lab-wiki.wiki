@@ -387,7 +387,24 @@ Procedures
 6. Use sterile forceps to place the pieces onto PDA plates with antibiotics. Leave enough room between the pieces (1-2cm) so that contamination does not easily spread from piece to piece.
 7. Wrap the plate(s) with parafilm and incubate at 25°C for 4-6 weeks.
 
+## SOP Endophyte Screening in Fescue Seedlings
 
+This procedure standardizes endophyte detection based on research by Lee et al. (2023).
+
+* Testing at **14 DAG** is unreliable: Immunoblot detects some endophytes, but **PCR fails** (insufficient fungal DNA).
+* Testing at **28 DAG** is effective for both methods, but Immunoblot is more reliable (higher detection/lower CV).
+* The **highest consistency and accuracy** for detecting viable endophytes occurs at **42 Days After Germination (DAG)**.
+
+### Method Choice
+
+| Method | Best Use | Rationale |
+| :--- | :--- | :--- |
+| **Immunoblot** (Protein) | High-Volume Screening | **Most Cost-Effective** and **Greater Precision** (lower CV). |
+| **Molecular (PCR)** (DNA) | Research/Strain ID | Required for **Multiplex PCR** (e.g., genetic markers). |
+
+### Reference
+
+Lee, K. et al. (2023). *Grassland Research*. [https://doi.org/10.1002/glr2.12053]
 __________________________
 
 - rhAmp Genotyping
