@@ -395,7 +395,7 @@ __________________________
 
 ## SOP Endophyte Screening in Fescue Seedlings
 
-This procedure standardizes endophyte detection based on research by Lee et al. (2023).
+This procedure standardizes endophyte detection based on research by **[Lee et al. (2023)](https://onlinelibrary.wiley.com/doi/10.1002/glr2.12053)**.
 
 * Testing at **14 DAG** is unreliable: Immunoblot detects some endophytes, but **PCR fails** (insufficient fungal DNA).
 * Testing at **28 DAG** is effective for both methods, but Immunoblot is more reliable (higher detection/lower CV).
@@ -407,10 +407,6 @@ This procedure standardizes endophyte detection based on research by Lee et al. 
 | :--- | :--- | :--- |
 | **Immunoblot** (Protein) | High-Volume Screening | **Most Cost-Effective** and **Greater Precision** (lower CV). |
 | **Molecular (PCR)** (DNA) | Research/Strain ID | Required for **Multiplex PCR** (e.g., genetic markers). |
-
-### Reference
-
-Lee, K. et al. (2023). *Grassland Research*. [https://doi.org/10.1002/glr2.12053]
 
 # Working with maize seeds
 
