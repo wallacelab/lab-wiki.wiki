@@ -408,11 +408,11 @@ This procedure standardizes endophyte detection based on research by **[Lee et a
 | **Immunoblot** (Protein) | High-Volume Screening | **Most Cost-Effective** and **Greater Precision** (lower CV). |
 | **Molecular (PCR)** (DNA) | Research/Strain ID | Required for **Multiplex PCR** (e.g., genetic markers). |
 
-#Screening Epichloe in tall fescue seeds
+# Screening Epichloe in tall fescue seeds
 
 Kit: seed-directTM PCR Kit from Molecular Designs Company
 
-##1. Seed preparation
+## 1. Seed preparation
 
 1. Place one seed into the grinding tube with one metal bead
 2. Add 100ul of the DNA Prep solution into the tube
@@ -420,7 +420,7 @@ Kit: seed-directTM PCR Kit from Molecular Designs Company
 4. Heat the lysate for 10 min at 95C, mix, and quick spin
 5. Use the supernatant for PCR while avoiding debris
 
-##2. PCR amplification
+## 2. PCR amplification
 
 2X Direct-PCR mix 10 ul
 Primers 1 ul
@@ -432,6 +432,7 @@ Total volume = 20 ul
 2. Perform the PCR thermal cycling.
 
 Initial denature 95C 3 mins ->  30X of denature, annealing, and extension 95C 30 sec, 58C 30 secs, 72C 1 min -> Final extension 72C for  mins -> hold at 4C
+
 3. After PCR, the amplified products can be directly loaded onto an agarose gel for visualization.
 
 # Working with maize seeds
