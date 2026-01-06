@@ -14,7 +14,7 @@
 ### Genotyping
 _Genotyping-by-Sequencing_
 
-- **Biosearch Technologies** (https://www.biosearchtech.com/services/genotyping-services/genotyping-by-sequencing-gbs#) - Site seems a bit sketchy.
+- **Biosearch Technologies** (https://www.biosearchtech.com/services/genotyping-services/genotyping-by-sequencing-gbs#) (aka LGC / Rapid Genomics) - Several different services, including FlexSeq (probe-based), AmpSeq (PCR-based), and general GBS and wGS.
 - **CD Genomics** (https://www.cd-genomics.com/genotyping-by-sequencing-gbs.html) - Does individual samples at $65 each (as of July 2025)
 - **Freedom Markers** (https://www.freedommarkers.com/) - Used several times before. Decent prices, but must submit in units of 96.
 - **MolBreeding** (https://www.molbreeding.com/genotyping-service) - Not used before. Has targeted SNP sets, so probably useful for common stuff.
