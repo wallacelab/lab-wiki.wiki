@@ -20,6 +20,7 @@ Find information on professional development, lab-related services, and useful g
 - 🚀 [**Careers & Internships**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Careers) – Job postings, internships, and career advice  
 - 🎓 [**Classes**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Classes) – Courses relevant to lab research and professional growth  
 - 🏢 [**Company Services**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Companies) – External services and suppliers for lab work  
+- 🗨️ [**Conferences**](https://github.com/wallacelab/lab-wiki/wiki/Conferences) - Recommended conferences to attend
 - ✍️ [**Writing**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing) – Grant writing, research papers, and documentation tips  
 - 📄 [**Journals**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Journals) - Journals, both for reading and for submission
 - 🎒 [**UGA Campus**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus) – Campus resources and facilities  
