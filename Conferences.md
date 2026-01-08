@@ -1,0 +1,12 @@
+Attending conferences is an important part of sharing scientific results, learning about others' latest results, and otherwise participating in the scientific community. These are conferences Wallace lab members have attended and some guidelines for each:
+
+## National Conferences
+
+* [**CANVAS**](https://www.sciencesocieties.org/canvas?q=canvas/) - CANVAS is the recently renamed tri-societies meeting, of the american societies of agronomy (ASA), crop science (CSSA), and soil science (SSSA). Usually in November. Tends to be a bit more agronomics and applied work than we usually do, but still a good conference.
+* [**The Maize Meeting**](https://www.mgcmeeting.com/) - The annual Maize Genetics Meeting, _the_ place to be for all things maize. Usually in February or March, and tends to alternate between St. Louis and other locations (including international).
+* [**NAPB**](https://www.plantbreeding.org/conference/) - The National Association of Plant Breeders annual conference. Good if you have a breeding focus.
+* [**Plant & Animal Genome**](https://intlpag.org/) - A *huge* conference about all things in agriculture and genomics. Always held in January in San Diego. Lots of good stuff here, but it's also pretty long (5-6 days) and expensive. Can be a good experience but also easy to get lost in the crowd.
+* [**Plant Biology**](https://plantbiology.aspb.org/) - The American Society of Plant Biology's annual meeting. Generally high-quality. More focused on basic plant biology, but still good representation of crop plants.
+
+## Other Conferences
+* **UGA Plant Center Retreat** - The annual tradition of UGA's [Plant Center](https://plantcenter.uga.edu/) getting together for talks, posters, and libations. Sometime in the fall, either during Fall break (October) or right after finals (December). A great opportunity and highly recommended.
