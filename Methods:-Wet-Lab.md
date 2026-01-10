@@ -113,7 +113,19 @@ Procedure
 ----------------------------------
 # Microbiology
 ----------------------------------
+## ANTIBIOTICS STOCK SOLUTION
+- obtained from Chapter 11: Bacteria in At the Bench; A Laboratory Navigator by Kathy Barker
+1. Streptomycin (100 mg/ml stock solution)
+- Weigh 200 mg og streptomycin and add 2 ml of H2O. Filter sterilize. Add 1ml of the stock solution directly to 1 liter of cooling agar. (Final concentration 100 ug/ml).
 
+2. Kanamycin (30 mg/ml or 50 mg/ml stock solution)
+- Weigh out 60 or 100 mg of kanamycin and dissolve in 2 ml of H2O. Add 1ml of the stock solution directly to 1 liter of cooling agar. (Final concentration 30 or 50 ug/ml deoedning og type of medium).
+
+3. Ampicillin (100 mg/ml stock solution)
+- Weigh 100 mg of ampicillin and add 1 ml of H2O. Add 1ml of the stock solution directly to 1 liter of cooling agar. (Final concentration 100 ug/ml).
+
+4. Chloramphenicol ( 20 mg/ml stock solution)
+-weigh out 20 mg of chloramphenicol and add 1 ml of ethanol (under fume hood). Add 1ml of the stock solution directly to 1 liter of cooling agar. (Final concentration 20 ug/ml).
 ## STREAKING PLATES FOR ISOLATION
 Materials
 
