@@ -538,3 +538,6 @@ These types of analyses are useful for evaluating the relationships between geno
     conda activate dada2_env
     conda install -c conda-forge -c bioconda bioconductor-dada2
     ```
+
+* DESeq2 - USed for comparing differential abundance in microbiome or differential expression in RNAse
+    - https://www.atakanekiz.com/technical/a-guide-to-designs-and-contrasts-in-DESeq2/ - A guide to making contrasts. This is HIGHLY recommended, as it's tricky to do. Especially check the "two factors with interaction" section, as that's a common situation. It's recommended to us the "contraster()" function to set up contrasts (instead of text shorthands) because it's much more obvious and readable what comparison you're making.
