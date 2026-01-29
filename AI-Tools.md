@@ -1,1 +1,2 @@
 - [NotebookLM](https://notebooklm.google/?gad_source=1&gad_campaignid=23001817403&gbraid=0AAAAA-fwSsecqoo6Ip2Xzjd5I1L7qpiRC&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sG4Ln0lFUtBD14mO_JF2qtXazvdBoElS1osmBB6LMbb0nScLMTJD4aAvnJEALw_wcB)
+- [Connectedpapers](https://www.connectedpapers.com/)
