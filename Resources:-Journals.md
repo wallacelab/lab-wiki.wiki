@@ -1,16 +1,18 @@
 ## Journals to publish in
 
+For reference, each journal's recent impact factor (IF) is included after its title. Impact factors are imperfect measures of how good a journal is, but they do tend to help you rank their relative impact.
+
 ### Top tier
 _(=very hard to get in to. Need amazing story or dataset.)_
-* Nature
-* Science
-* Cell
+* [Nature](https://www.nature.com/) (IF 48.5)
+* [Science](https://www.science.org/journal/science) (IF 45.8)
+* [Cell](https://www.cell.com/cell/home) (IF 42.5)
 
 ### Bioinformatics
 
-* PLoS Computational Biology
-* Bioinformatics
-* BMC Bioinformatics
+* [PLoS Computational Biology](https://journals.plos.org/ploscompbiol/) (IF 3.6)
+* [Bioinformatics](https://academic.oup.com/bioinformatics) (IF 5.4)
+* [BMC Bioinformatics](https://link.springer.com/journal/12859) (IF 3.3)
 
 ### Genetics/Genomics
 
