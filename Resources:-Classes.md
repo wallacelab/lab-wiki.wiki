@@ -24,21 +24,28 @@ Applied genome analysis is also another useful class, which cover most analysis 
 
 
 ## BINF (Bioinformatics)  
-### BINF8940: Applied Genome Analyis
-  * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomic. 
-### BINF8600: Introduction to Grant Writing
+### BINF8940: Applied Genome Analyis (Highly Recommended)
+  * Conceptual and practical aspects of applying bioinformatics approaches to analyze genomic data. Topics covered will include version control, genome sequence assembly, annotation, variant calling, regulatory genomics, and transcriptomics.  
+  * Highly recommended for students working with raw sequenced data and genome assemblies.
+### BINF8600: Introduction to Grant Writing (Recommended mostly in the last years of the degree)
   * Introduction to the principles of successful grant writing. Students are expected to develop a grant proposal in NIH or NSF format.
+  * Students will also review the grants written by other students.
 
 ## PBGG (Plant Breeding, Genetics and Genomics)  
 
 ### PBGG8871: Genome Analysis and Comparative Genomics
-  * The concepts behind genetic mapping, genome analyses and comparative genomics in plants that help students understand the relationships between genomes at the structural and functional level.
+  * The concepts behind genetic mapping, genome analyses and comparative genomics in plants that help students understand the relationships between genomes at the structural and functional level.  
+  * Recommended for students seeking to learn making the genetic maps.
 
 ### PBGG8872: QTL mapping
-  * The principles and procedures underlying the establishment of marker-based linkage maps and their application in the establishment of marker-trait associations.
+  * The principles and procedures underlying the establishment of marker-based linkage maps and their application in the establishment of marker-trait associations. 
+  * Mostly go over the application of QTL cartographer. 
+  * Recommended if you have a QTL mapping part in your research.
 
 ### PBGG8874: Genomic Selection
-* Concepts, implementation, and application of predicting organism phenotypes from genome-wide marker sets. This course covers genomic selection (GS), an application of genome-wide prediction in order to accelerate breeding and reduce phenotyping costs. Course also covers both theory and practice, and requires a good understanding of mixed linear models and genome-wide marker sets.
+* Concepts, implementation, and application of predicting organism phenotypes from genome-wide marker sets. This course covers genomic selection (GS), an application of genome-wide prediction in order to accelerate breeding and reduce phenotyping costs. Course also covers both theory and practice, and requires a good understanding of mixed linear models and genome-wide marker sets.  
+* Highly recommended.
 
 ### PBGG8875: Genome-wide Association in Plants
-* Dr. Wallace's GWAS class. Covers the stats behind GWAS (linear regression) and how to design and carry out GWAS well. 
+* Dr. Wallace's GWAS class. Covers the stats behind GWAS (linear regression) and how to design and carry out GWAS well.  
+* Highly recommended.
