@@ -1,7 +1,3 @@
-----------------------------------
-# Seed Sterilization
-----------------------------------
-
 ## Making PDA plates for growing Epichloes
 
 Materials
