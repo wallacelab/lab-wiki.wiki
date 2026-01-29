@@ -2,4 +2,5 @@
 - [Connectedpapers](https://www.connectedpapers.com/) - For finding research papers related to your work 
 - [ChatGPT](https://chatgpt.com/)- AI chatbot developed by OpenAI that uses generative AI to produce human-like text, answer questions, write code, and assist with creative tasks
 - [Anara AI](https://anara.com/)- Anara helps you find, understand, organize, and produce scientific documents with AI
-- [GitHuB Co-pilot](https://github.com/features/copilot)
+- [GitHub Co-pilot](https://github.com/features/copilot)-  Create efficient, clean code while saving time on complex programming tasks.
+- [NotionAI](https://www.notion.com/enterprise?utm_device=c&utm_term=notion%20ai%20data&utm_source=Google&utm_medium=paidsearch&utm_campaign=1_brand_search_enterprisemodifiers&content=entt1&gad_source=1&gad_campaignid=23277857417&gbraid=0AAAAAot8BGX1VhTKVYrnUl_Jnr_5ZNrcH&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sdj2IUdCr7jMREBmmITsJ9_kOFjnYeK73Vcbe2dGTRYKAjK-DZ1qEaAg49EALw_wcB)
