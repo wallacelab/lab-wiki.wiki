@@ -5,7 +5,7 @@
   * [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Seed-sterilization)
       * Seed Sterilization  
       * Planting Sterilized Seeds
-  * [Microbiology](#Microbiology)
+  * [Microbiology](https://github.com/wallacelab/lab-wiki/wiki/Microbiology)
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
       * Preparing Glycerol Stocks for Long Term Storage 
