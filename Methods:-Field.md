@@ -30,7 +30,7 @@ The field involves a lot of moving parts, and if we get something wrong we have 
 </details>
 
 
-## Planting
+## [Planting](https://github.com/wallacelab/lab-wiki/wiki/Planting)
 
 <details>
 <summary>Treating seeds with fungicide</summary>
