@@ -11,7 +11,7 @@
 
 <img src="images/Coding_Languages.png" alt="The Code Hidden Behind Your EYES" width="200" align="right">
 
-* [[Methods: Project Management]]
+* [[Methods : Project Management]]
 
 * [Programming Languages](#Programming-Languages)
    * [Unix/Bash](#unixbash)
