@@ -3,4 +3,6 @@
 - [ChatGPT](https://chatgpt.com/)- AI chatbot developed by OpenAI that uses generative AI to produce human-like text, answer questions, write code, and assist with creative tasks
 - [Anara AI](https://anara.com/)- Anara helps you find, understand, organize, and produce scientific documents with AI
 - [GitHub Co-pilot](https://github.com/features/copilot)-  Create efficient, clean code while saving time on complex programming tasks.
-- [NotionAI](https://www.notion.com/enterprise?utm_device=c&utm_term=notion%20ai%20data&utm_source=Google&utm_medium=paidsearch&utm_campaign=1_brand_search_enterprisemodifiers&content=entt1&gad_source=1&gad_campaignid=23277857417&gbraid=0AAAAAot8BGX1VhTKVYrnUl_Jnr_5ZNrcH&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sdj2IUdCr7jMREBmmITsJ9_kOFjnYeK73Vcbe2dGTRYKAjK-DZ1qEaAg49EALw_wcB)
+- [NotionAI](https://www.notion.com/enterprise?utm_device=c&utm_term=notion%20ai%20data&utm_source=Google&utm_medium=paidsearch&utm_campaign=1_brand_search_enterprisemodifiers&content=entt1&gad_source=1&gad_campaignid=23277857417&gbraid=0AAAAAot8BGX1VhTKVYrnUl_Jnr_5ZNrcH&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sdj2IUdCr7jMREBmmITsJ9_kOFjnYeK73Vcbe2dGTRYKAjK-DZ1qEaAg49EALw_wcB) - Build a thesis dashboard: papers, experiments, deadlines
+& AI helps summarize notes and plan writing
+- [Perplexity academic mode](https://www.perplexity.ai/) - free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.
