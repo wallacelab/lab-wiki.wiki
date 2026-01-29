@@ -10,3 +10,4 @@ Page for collecting career resources
 - [Handshake](https://joinhandshake.com/students/)
 - [LinkedIn Job Posting ](https://www.linkedin.com/jobs/search/?currentJobId=4329872452&keywords=plant%20breeding%20and%20genetics)
 - [Indeed](https://www.indeed.com/jobs?q=genetics+plant+breeding&l=&ts=1769718523352&from=searchOnHP&rq=1&rsIdx=0&newcount=73&fromage=last&vjk=b0c4e91e96aa7fe0)
+- [CGIAR](https://www.cgiar.org/careers#How+We+Recruit)
