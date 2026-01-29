@@ -159,7 +159,7 @@ TODO - ADD DETAILS
 
 
 
-## Weed Control
+## [Weed Control](https://github.com/wallacelab/lab-wiki/wiki/Weed-Control)
 
 <details>
 <summary>Weed Control</summary>
