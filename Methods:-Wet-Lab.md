@@ -55,25 +55,6 @@ Here are the posted **Wet Lab Rules**:
 * If faced with a fire in the lab: pause, think, remove it's source of oxygen/fuel, and always report. Water is NOT the answer. 
 
 - [Printing labels](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Printing-labels)
-
-----------------------------------
-# Seed Sterilization
-----------------------------------
-
-## Making PDA plates for growing Epichloes
-
-Materials
-* Potato Dextrose Agar = 3.6 g/100 ml
-
-Procedure
-1. Dissolve PDA powder 3.6 g in 100 ml ddH2O
-2. Autoclave 
-3. Add antibiotics (ampicilin, chloramphenicol, and streptomycin) 1/1000 ul at 60C and swirl for 20 sec
-4. Load 20 ml of mixture per plate (15 ul leftover is ok)
-5. Let the plates dry overnight
-
-** use the plates within a week after making **
-
 ----------------------------------
 # Microbiology
 ----------------------------------
