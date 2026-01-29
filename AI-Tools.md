@@ -1,4 +1,4 @@
 - [NotebookLM](https://notebooklm.google/?gad_source=1&gad_campaignid=23001817403&gbraid=0AAAAA-fwSsecqoo6Ip2Xzjd5I1L7qpiRC&gclid=Cj0KCQiAp-zLBhDkARIsABcYc6sG4Ln0lFUtBD14mO_JF2qtXazvdBoElS1osmBB6LMbb0nScLMTJD4aAvnJEALw_wcB) - Google AI-powered research and note-taking assistant 
 - [Connectedpapers](https://www.connectedpapers.com/) - For finding research papers related to your work 
 - [ChatGPT](https://chatgpt.com/)- AI chatbot developed by OpenAI that uses generative AI to produce human-like text, answer questions, write code, and assist with creative tasks
-- [Anara AI](https://anara.com)
+- [Anara AI](https://anara.com/)- Anara helps you find, understand, organize, and produce scientific documents with AI
