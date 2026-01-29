@@ -5,4 +5,4 @@ Page for collecting career resources
 
 ### Internship Opportunities
 - [Bayer Co-Ops](https://www.bayer.com/en/us/career/studentsandgraduates)
-- HudsonAlpha (Note: Jason needs to talk with some more)
+- [HudsonAlpha Institute For Biotechnology](https://www.hudsonalpha.org/career/)
