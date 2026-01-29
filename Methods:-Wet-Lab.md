@@ -14,7 +14,7 @@
       * DNA Extraction
       * PCR amplification of bacterial 16s DNA
       * Gel electrophoresis 
-  * [Epichloë Procedures](#Epichloë-Procedures)
+  * [Epichloë Procedures](https://github.com/wallacelab/lab-wiki/wiki/Epichlo%C3%AB-Procedures)
       * Advice
       * Growing Epichloe In Liquid Media
       * Filtering Epichloë
