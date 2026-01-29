@@ -2,7 +2,7 @@
 
 ## Table of Contents
   * [General](#General)
-  * [Seed Sterilization](#Seed-Sterilization)
+  * [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Seed-sterilization)
       * Seed Sterilization  
       * Planting Sterilized Seeds
   * [Microbiology](#Microbiology)
