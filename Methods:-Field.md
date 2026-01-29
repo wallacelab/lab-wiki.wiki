@@ -88,7 +88,7 @@ Genomes to Fields requires uniform planting, so we borrow a tractor-drawn cone p
 
 
 
-## Phenotyping
+## [Phenotyping](https://github.com/wallacelab/lab-wiki/wiki/Phenotyping)
 
 <details>
 <summary>Descriptions of common phenotypes</summary>
