@@ -1,0 +1,108 @@
+## DNA EXTRACTION
+Materials
+
+* Plate or liquid culture in growth phase (i.e. not dead or old)
+* Quick-DNA Fungal/Bacterial Miniprep Kit
+* 1.5mL Snap top tubes
+
+Procedure
+1. Turn on the loop furnace and wait 20-30 minutes for it to come up to temperature.
+2. If using a NEW Miniprep kit add 500uL of Beta-Mercaptoethanol to the Genomic Lysis Buffer per the instructions on the bottle.
+3. Sterilize the inoculating loop in the furnace by dragging it slowly through the burner. Put the loop into the furnace until it is red hot along its whole length (about 15-25 seconds). Allow it to cool (~15-20 seconds). NOTE: if the loop is not cool it will cook the bacteria and your extraction will be unsuccessful!
+4. Pick an isolated colony from the primary culture and spread it on the inside of a bead bashing tube NOTE: These tubes are included with the kit.
+5. Use a micropipette to add 750uL of Bead Bashing buffer to each tube.
+6. Place tubes in the geno-grinder at 1400 RPM for 5 minutes.
+7. Centrifuge the tubes for 2 minutes at 10,000g.
+8. Place Zymo-Spin III-F Filters into Collection Tubes.
+9. Use a micropipette to transfer 400uL of the supernatant from each sample to the filter tubes
+10. Centrifuge the filter tubes at 8000g for 1 minute.
+11. Remove the filters and use a micropipette to add 1200uL of Genomic Lysis Buffer with Beta-Mercaptoethanol to the collection tubes.
+12. Gently micropipette the sample and lysis buffer 10-20 times to mix and lyse cells.
+13. placed Zymo-Spin IIC Columns into new Collection Tubes.
+14. Use a micropipette to transfer 800uL of the sample to the new filter column.
+15. Centrifuge the tubes at 10,000g for 1 minute.
+16. Repeat steps 14 and 15 for the remainder of the sample.
+17. Dispose of filtrate and transfer the columns to new Collection Tubes.
+18. Add 200uL of the DNA Pre-Wash Buffer to each of the columns
+19. Centrifuge the tubes at 10,000g for 1 minute.
+20. Add 500uL of the g-DNA Wash Buffer to each of the columns
+21. Centrifuge the tubes at 10,000g for 1 minute.
+22. Place the columns in 1.5mL snap top tubes
+23. Use a micropipette to add 100uL of DNA Elution Buffer to each of the columns
+24. Centrifuge the tubes at 10,000g for 30 seconds.
+25. Transfer the solution from the tubes back to the column and place the column back in the 1.5mL tube
+26. Centrifuge the tubes again at 10,000g for 30 seconds.
+27. Dispose of the columns
+28. Close the tubes and store in the -20 C or -80 C freezer
+
+
+## PCR
+
+Polymerase Chain Reaction is the amplification of pieces of DNA in order to verify the presence of certain DNA sequences and/or obtain the DNA sequence(s) from a given sample.
+
+Materials
+
+* 2mL Snap-cap tube
+* Taq polymerase enzyme
+* Forward and reverse primers
+* Sterile, lab-grade water
+* PCR strip tubes or plates
+* Purified sample DNA
+* Purified positive control DNA
+
+Procedure
+1. Take a 2mL Snap-Cap Tube and label it Master Mix.
+2. The recipe for the Master Mix for 1 sample is 12.5uL of Taq, 0.5uL of a 10uM Forward Primer, 0.5uL of a 10uM Reverse Primer, and 10.5uL of sterile water. (The amount of water can be reduced to add more DNA and/or additional primers if multiplexing.)
+3. Create enough master mix for the number of DNA samples that you want to run plus 1 for every increment of 10 samples. (The extra master mix is needed to account for the amount of Master Mix lost as residue within the Master Mix tube that cannot be retrieved. Include in your samples a positive control DNA sample and negative control. The positive control should be known to amplify with the primers being used and act as a check to ensure that the PCR did not fail overall. They may be synthetic oligos or any suitable DNA sample you have obtained. You may leave out the positive control if obtaining one is not feasible. The negative control most often used is water, but you may use a DNA sample that is known to not amplify with the primers being used.)
+4. Use a micropipette to add the Taq, forward primer, reverse primer, and sterile water to the tube labeled Master Mix.
+5. Vortex the tube for about 10 seconds and centrifuge it in a mini-centrifuge for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
+6. Label PCR tubes for each sample (or PCR plate if you have enough samples to warrant it). (You may label the tubes with numbers or other code, so that you do not have to overload the tube with the sample name(s). Include your initials and date of preparation.)
+7. Use a micropipette to add 24uL of the Master Mix to each of the PCR tubes (or 25uL - the volume of DNA to be added).
+8. For each sample, use a micropipette to add 1uL of the sample to the corresponding PCR tube (or the intended volume of DNA to be added).
+9. Vortex the tubes for about 10 seconds and centrifuge them for about 15 seconds (or gently pipette mix if using a more sensitive Taq/Master Mix).
+10. Place the tubes in the thermal cycler.
+11. Set the thermal cycler to run Stage 1: 95ºC for 30 seconds, Stage 2 (x30): 95ºC for 20 seconds, 55ºC for 45 seconds, 68ºC for 2 minutes, Stage 3: 68ºC for 5 minutes, and Stage 4: 4ºC until the run is stopped. This setting is saved in the thermal cycler as 16S AMP Universal Primers. (This is the standard setting for the Taq used in the Wallace lab. The temperature in the second setting in stage 2 may be adjusted if the melting temp of the primers used is outside of the typical range. The length of the time in the third setting in stage 2 is set to allow for up to 2kb of amplicon extension (1kb per minute). This can be increased or decreased depending on expected amplicon size. Aim for an extension time that correlates to about 200bp longer than the expected amplicon length. The number of cycles may be adjusted based on the particular protocol you want to follow. Some protocols call for as few cycles as possible. Each cycle adds a small number of erroneous SNPs, because the Taq is not perfect in replicating DNA.)
+12. After the run is completed, remove the tubes from the thermal cycler and run the samples on a gel or place them in the freezer at -20ºC for later use/long term storage. (Do not leave the thermal cycler running overnight. This adds unnecessary wear and tear to the machine.)
+
+## GEL ELECTROPHORESIS (for a standard size gel)
+Materials
+
+* Agarose powder
+* DNA sample to run
+* 1X TBE buffer
+* Ethidium bromide
+* DNA standard ladder
+* Gel loading dye
+* Clean 250mL Erlenmeyer flask
+* parafilm
+
+Procedure
+1. Take a clean 250mL Erlenmeyer flask and add 1g of agarose powder
+2. Use a graduated cylinder or serological pipette to add 50mL of 1X TBE buffer to the flask.
+3. Swirl the mixture for 30 seconds to mix
+4. Microwave the flask for about 30 seconds, remove and swirl 10 times and return to the microwave for 30 seconds repeat until the agarose is dissolved.
+5. Use a micropipette to add 2uL of ethidium bromide to the flask. NOTE: Ethidium bromide is a known carcinogen and mutagen. Handle it with care and always with gloves. If you are concerned you may wear two pairs of gloves. If it is spilled or gets on your skin remove contaminated clothing and immediately wash the affected area with soap and copious amounts of cold or cool water for 15 minutes and immediately notify Dr. Wallace.
+6. Place the gel cast in the electrophoresis system and pour the gel into the cast.
+7. Place a 10-pronged comb into the gel and pop any bubbles with a pipette tip.
+8. Allow the get to solidify and cool for about 25 to 30 minutes.
+9. Carefully remove the comb from the gel, avoid ripping it out as it will tear the wells and damage the gel.
+10. Orient the gel in the electrophoresis system so that the DNA will run in the correct direction. NOTE: The wells should be closer to the negative (black colored) electrode. If this is reversed all of your sample will run off into the buffer.
+11. Add 1X TBE buffer to the electrophoresis system so that it covers the top of the gel.
+12. Retrieve pre-dyed DNA standard ladder from the -20 C freezer and allow it to thaw. NOTE: You can accelerate this process by rolling the tube around in a gloved hand.
+13. Use a micropipette to add 2uL of ladder to the first well of the gel. Then return the ladder to the -20 C freezer. NOTE: when loading the gel, pipette slowly and allow the liquid to “fall” into the well. If you pipette too quickly the sample will “splash” up out of the well and into the buffer, ruining your gel.
+14. For each sample place a strip of parafilm on the bench. NOTE: you will use this as a surface to mix the sample and loading dye.
+15. Place 5uL of sample on the parafilm and add 1uL of loading dye to the sample.
+16. Gently pipette the sample and loading dye mixture 5-10 times to mix.
+17. Use a micropipette to load the 6uL of sample and loading dye into well 2 of the gel.
+18. Repeat steps 14-17 for the remainder of the samples.
+19. Place the lid on the electrophoresis apparatus and connect the anode and cathode to the power supply. NOTE: Be certain you are matching black to black and red to red otherwise your gel will run backwards in into your buffer. DO NOT EVER OPEN A GEL BOX WITH THE POWER SUPPLY ON OR THE ANODE/CATHODE CONNECTED!!! YOU CAN GET ELECTROCUTED!!!
+20. Turn on the power supply and run the gel for 35-45 minutes at 125 Volts and 400 mAmps NOTE: These parameters can change along with the gel density and ladder size depending on the experiment so take care with your parameters. Check on your gel every once in a while, to look at the progress, you will see the dye move this is call the “gel front”. Do not allow it to run off the end of the gel! 
+21. Turn off the power supply and disconnect the anode and cathode. NOTE: DO NOT EVER OPEN A GEL BOX WITH THE POWER SUPPLY ON OR THE ANODE/CATHODE CONNECTED!!! YOU CAN GET ELECTROCUTED!!!
+22. Remove the lid from the electrophoresis apparatus and with gloved hands transfer your gel to the transilluminator. NOTE: Be very gentle when transferring your gel for imaging, they can break easily and this can make results difficult or impossible to interpret.
+23. Place the imaging hood with an orange filter over the top of the gel.
+23. Set the transilluminator to high and turn it on
+24. Image your gel with your smartphone camera NOTE: Transfer your image to a computer and label your image with the well contents as soon as possible. You may think you will remember, but you won’t.
+25. Dispose of gels in the black ethidium bromide waste bucket beneath the gel table.
+26. Any waste contaminated with ethidium bromide such as pipette tips are disposed of in the red “Hazardous Lab Debris” container.
+
+
