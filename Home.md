@@ -25,7 +25,7 @@ Find information on professional development, lab-related services, and useful g
 - 📄 [**Journals**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Journals) - Journals, both for reading and for submission
 - 🎒 [**UGA Campus**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus) – Campus resources and facilities  
 - :chart_with_upwards_trend: [**Graphics**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Graphics) - Making scientific or professional figures and graphics
-
+- [** AI Tools**] 
 ---
 
 ![The Lab](images/Lab_Photo.jpg)
