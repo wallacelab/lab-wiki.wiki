@@ -7,3 +7,5 @@ Page for collecting career resources
 - [Bayer Co-Ops](https://www.bayer.com/en/us/career/studentsandgraduates)
 - [HudsonAlpha Institute For Biotechnology](https://www.hudsonalpha.org/career/)
 - [Corteva Internship](https://www.corteva.com/uk/who-we-are/internships.html)
+- [Handshake](https://joinhandshake.com/students/)
+- [LinkedIn Job Posting ](https://www.linkedin.com/jobs/search/?currentJobId=4329872452&keywords=plant%20breeding%20and%20genetics)
