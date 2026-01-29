@@ -122,9 +122,3 @@ Total volume = 20 ul
 Initial denature 95C 3 mins ->  30X of denature, annealing, and extension 95C 30 sec, 58C 30 secs, 72C 1 min -> Final extension 72C for  mins -> hold at 4C
 
 3. After PCR, the amplified products can be directly loaded onto an agarose gel for visualization.
-
-# Working with maize seeds
-
-- [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Seed-Sterilization)
-
-***
