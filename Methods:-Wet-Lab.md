@@ -6,6 +6,7 @@
       * Seed Sterilization  
       * Planting Sterilized Seeds
   * [Microbiology](https://github.com/wallacelab/lab-wiki/wiki/Microbiology)
+      * Antibiotic stock solutions
       * Plating Surface Sterilized Seeds
       * Seed Endophyte Extraction
       * Preparing Glycerol Stocks for Long Term Storage 
