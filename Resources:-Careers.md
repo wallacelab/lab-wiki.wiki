@@ -6,3 +6,4 @@ Page for collecting career resources
 ### Internship Opportunities
 - [Bayer Co-Ops](https://www.bayer.com/en/us/career/studentsandgraduates)
 - [HudsonAlpha Institute For Biotechnology](https://www.hudsonalpha.org/career/)
+- [Corteva Internship](https://www.corteva.com/uk/who-we-are/internships.html)
