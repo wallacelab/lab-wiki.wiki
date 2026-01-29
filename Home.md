@@ -24,6 +24,7 @@ Find information on professional development, lab-related services, and useful g
 - ✍️ [**Writing**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Writing) – Grant writing, research papers, and documentation tips  
 - 📄 [**Journals**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Journals) - Journals, both for reading and for submission
 - 🎒 [**UGA Campus**](https://github.com/wallacelab/lab-wiki/wiki/Resources:-Campus) – Campus resources and facilities  
+- [**Graphics**] - Making scientific or professional figures and graphics
 
 ---
 
