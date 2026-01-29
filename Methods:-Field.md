@@ -1,4 +1,4 @@
-## General
+## [General](https://github.com/wallacelab/lab-wiki/wiki/General)
 
 <details>
 <summary>Timeline - Fieldwork over the course of the year</summary>
