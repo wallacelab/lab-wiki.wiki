@@ -38,7 +38,7 @@ Applied genome analysis is also another useful class, which cover most analysis 
   * The principles and procedures underlying the establishment of marker-based linkage maps and their application in the establishment of marker-trait associations.
 
 ### PBGG8874: Genomic Selection
-Concepts, implementation, and application of predicting organism phenotypes from genome-wide marker sets. This course covers genomic selection (GS), an application of genome-wide prediction in order to accelerate breeding and reduce phenotyping costs. Course also covers both theory and practice, and requires a good understanding of mixed linear models and genome-wide marker sets.
+* Concepts, implementation, and application of predicting organism phenotypes from genome-wide marker sets. This course covers genomic selection (GS), an application of genome-wide prediction in order to accelerate breeding and reduce phenotyping costs. Course also covers both theory and practice, and requires a good understanding of mixed linear models and genome-wide marker sets.
 
 ### PBGG8875: Genome-wide Association in Plants
-Dr. Wallace's GWAS class. Covers the stats behind GWAS (linear regression) and how to design and carry out GWAS well. 
+* Dr. Wallace's GWAS class. Covers the stats behind GWAS (linear regression) and how to design and carry out GWAS well. 
