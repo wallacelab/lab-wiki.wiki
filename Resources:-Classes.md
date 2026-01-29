@@ -48,4 +48,16 @@ Applied genome analysis is also another useful class, which cover most analysis 
 
 ### PBGG8875: Genome-wide Association in Plants
 * Dr. Wallace's GWAS class. Covers the stats behind GWAS (linear regression) and how to design and carry out GWAS well.  
-* Highly recommended.
+* Highly recommended.  
+
+## STAT (Statistics)  
+
+### STAT6365 (Modern Statistical Programming)  
+ * Statistical analysis and data manipulation in R and Python. Implementation of SQL.
+ * Highly recommended for incoming master's and PhD students to learn the fundamentals of programming in both R and python.
+
+### STAT 8330 (Elements of Statistical Learning)  
+ * Exploration of advanced statistical learning techniques, covering nonlinear methods, dimension reduction, classification, clustering, ensemble methods, and model evaluation. Use of simulations for evaluating, comparing, and understanding methods. Emphasizing practical applications, students will fit models using Python and R to solve real-world data science challenges.  
+ * Highly recommended for students seeking to learn Prediction techniques and an introduction to non-linear models.  
+
+
