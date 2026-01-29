@@ -13,6 +13,8 @@
 
 * [[Project Management]]
 
+* [[Dry Lab : Programming Languages]]
+
 * [Programming Languages](#Programming-Languages)
    * [Unix/Bash](#unixbash)
    * [R](#R)
