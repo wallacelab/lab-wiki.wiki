@@ -10,7 +10,7 @@
       * Seed Endophyte Extraction
       * Preparing Glycerol Stocks for Long Term Storage 
       * General Advice
-  * [Genomics](#Genomics)
+  * [Genomics](https://github.com/wallacelab/lab-wiki/wiki/Genomics)
       * DNA Extraction
       * PCR amplification of bacterial 16s DNA
       * Gel electrophoresis 
