@@ -11,7 +11,7 @@ Explore the lab's standard operating procedures and best practices:
 - 🧪 [**Wet Lab**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wet-Lab) – Benchwork protocols, sample processing, and molecular techniques  
 - 🌾 [**Field**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Field) – Sample collection, site preparation, and environmental monitoring  
 - 🌱 [**Greenhouse**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Greenhouse) – Growth conditions, plant maintenance, and experimental setups 
-- :corn: [**Seed Sterilization**](https://github.com/wallacelab/lab-wiki/wiki/Seed-Sterilization-new)- Making PDA plates for growing Epichloes, seed sterilization and planting surface sterilized seeds.
+- :corn: [**Seed Sterilization**](https://github.com/wallacelab/lab-wiki/wiki/Seed-sterilization)- Making PDA plates for growing Epichloes, seed sterilization and planting surface sterilized seeds.
 - :page_facing_up: [**Wiki Upkeep**](https://github.com/wallacelab/lab-wiki/wiki/Methods:-Wiki-Upkeep) – All about maintaining this Wiki, including a Markdown template for structuring pages.
 
 ---
