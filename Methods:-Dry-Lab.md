@@ -28,9 +28,11 @@
 * [Environment Management](#Environment-Management)
 * [[Environment Management]]
 * [Statistics](#Statistics)
+* [[Statistics]]
 * [Workflow Languages](#Workflow-Languages)
   * [Reviews](#Reviews)
   * [Snakemake](#Snakemake)
+* [[Workflow Languages]]
 * [Machine Learning](#Machine-Learning)
 * [Data Visualization](#Data-Visualization)
 * [High Performance Computing (Sapelo2)](#High-Performance-Computing-(Sapelo2))
