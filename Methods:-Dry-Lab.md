@@ -1,18 +1,21 @@
-# Computational / Bioinformatics Resources
+# Computational / Bioinformatics Resources 🧬💻
+
+Welcome to the **Wallace Lab computational resources wiki**.  
+This space brings together curated tools, guidelines, and best practices for data analysis, bioinformatics, and reproducible research in the lab.
 
 ## Table of Contents
 
-- [[Project Management]]
-- [[Programming Languages]]
-- [[Data Transfer]]
-- [[Git and Version Control]]
-- [[Environment Management]]
-- [[Statistics]]
-- [[Workflow Languages]]
-- [[Machine Learning]]
-- [[Data Visualization]]
-- [[High Performance Computing (Sapelo2)]]
-- [[Bioinformatics]]
+- [[Project Management]] 🗂️📌  
+- [[Programming Languages]] 🧑‍💻✨  
+- [[Data Transfer]]  📤🔐
+- [[Git and Version Control]] 🔁📦 
+- [[Environment Management]] 🧪⚙️ 
+- [[Statistics]] 📊📐
+- [[Workflow Languages]] 🧩🔗
+- [[Machine Learning]] 🤖🧠  
+- [[Data Visualization]] 🎨📈  
+- [[High Performance Computing (Sapelo2)]] 🚀🖥️ 
+- [[Bioinformatics]] 🧬🧪 
 
 
 # Computational / Bioinformatics Resources
