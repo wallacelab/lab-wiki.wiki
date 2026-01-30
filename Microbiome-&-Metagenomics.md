@@ -4,14 +4,19 @@
 
 * Dada2 - Denoise and infer exact amplicon sequence variants (ASVs) from 16S/ITS reads using a model-based approach  
   * Install with conda:
-`conda create -n r_dada2_jupyter \`
-  `python=3.11 \`
-  `r-base=4.3.3 \`
-  `bioconductor-dada2 \`
-  `notebook \`
-  `r-irkernel \`
-  `-c conda-forge -c bioconda \`
-  `--strict-channel-priority`
+
+``
+conda create -n r_dada2_jupyter \
+  python=3.11 \
+  r-base=4.3.3 \
+  bioconductor-dada2 \
+  notebook \
+  r-irkernel \
+  -c conda-forge -c bioconda \
+  --strict-channel-priority
+
+``
+
 
 
 
