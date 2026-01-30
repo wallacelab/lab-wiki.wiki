@@ -1,7 +1,8 @@
 # Fundamentals of Figure-making
 Here are some webpages to jump-start your understanding of scientific figures, graphics, and data visualization.
 
-* [Friends Don't Let Friends](https://github.com/cxli233/FriendsDontLetFriends) - A repository by friend of the lab [Dr. Chenxin Li](https://plantbiology.natsci.msu.edu/posts/082025_li_welcome.aspx) that outlines the major pitfalls of data visualization (e.g., when it's appropriate, or not appropriate, to use certain types of graphs). 
+* [**Friends Don't Let Friends**](https://github.com/cxli233/FriendsDontLetFriends) - A repository by friend of the lab [Dr. Chenxin Li](https://plantbiology.natsci.msu.edu/posts/082025_li_welcome.aspx) that outlines the major pitfalls of data visualization (e.g., when it's appropriate, or not appropriate, to use certain types of graphs). 
+* [**Edward Tufte's Data Visualization Principles**](https://www.geeksforgeeks.org/data-visualization/mastering-tuftes-data-visualization-principles/) - [Edward Tufte](https://en.wikipedia.org/wiki/Edward_Tufte) is a statistician and pioneer of data visualization who has published a [number of books](https://www.edwardtufte.com/books/) on data visualization and design principles. We have one of these available to borrow or reference in the lab. (For a summarized list of his principles, see the linked content at the start of this bullet point.)
 
 # R
 There a handful of [simple graphs you can make using base R](https://intro2r.com/simple-base-r-plots.html). However, there are plenty more powerful R packages that can help you make figures and graphics. A guide to the best data visualization packages can be found [here](https://r-graph-gallery.com/best-dataviz-packages.html). Below is a list of ones you're likely to use most frequently.
