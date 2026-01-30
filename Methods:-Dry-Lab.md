@@ -24,7 +24,9 @@
 * [Data Transfer](#Data-Transfer)
 * [[Data Transfer]]
 * [Git and Version Control](#Git-and-Version-Control)
+* [[Git and Version Control]]
 * [Environment Management](#Environment-Management)
+* [[Environment Management]]
 * [Statistics](#Statistics)
 * [Workflow Languages](#Workflow-Languages)
   * [Reviews](#Reviews)
