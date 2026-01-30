@@ -1,6 +1,23 @@
 # Computational / Bioinformatics Resources
 
 ## Table of Contents
+
+- [[Project Management]]
+- [[Programming Languages]]
+- [[Data Transfer]]
+- [[Git and Version Control]]
+- [[Environment Management]]
+- [[Statistics]]
+- [[Workflow Languages]]
+- [[Machine Learning]]
+- [[Data Visualization]]
+- [[High Performance Computing (Sapelo2)]]
+- [[Bioinformatics]]
+
+
+# Computational / Bioinformatics Resources
+
+## Table of Contents
 <img src="images/project-management-2738521_1280.jpg" alt="Master Hand Draws your life" width="200" align="right">
 
 * [Project Management](#Project-Management)
