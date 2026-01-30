@@ -34,3 +34,4 @@ Short description.
 # Other Resources
 * [Complete list of markdown-friendly for Github](https://gist.github.com/rxaviers/7360908)
 * [Guide to collaboration best practices on Github](https://info201.github.io/git-collaboration.html)
+* [List of Emjoi for Github](https://gist.github.com/rxaviers/7360908) (Easy to copy-paste into documents)
