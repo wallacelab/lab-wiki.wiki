@@ -24,14 +24,20 @@ conda create -n r_dada2_jupyter \
   -c conda-forge -c bioconda \
   --strict-channel-priority
 ```
-
+##### Environment activation
+```
 conda activate r_dada2_jupyter
+```
 
-Register R as a Jupyter kernel:
+##### Register R as a Jupyter kernel
+```
 R -e "IRkernel::installspec(name='r_dada2_jupyter', displayname='R (DADA2 conda)')"
+```
 
-Launch Jupyter Notebook:
+##### Launch Jupyter Notebook
+```
 jupyter notebook
+```
 
 ## DESeq2
 
