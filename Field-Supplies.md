@@ -1,5 +1,11 @@
 These are common field supplies we need to order:
 
+## Commercial seed
+
+* [Rupp Seeds](https://www.ruppseeds.com/vegetables/home) - Good source for [Obsession II sweet corn](https://www.ruppseeds.com/vegetables/products/corn/sweet-corn/performance-series/obsession-ii), our favorite border corn. (Though may be time to try some others, too)
+* Field Border Corn - TODO
+
+
 ## Field setup
 * **Colored stakes**:
   * [Midco Standard Garden Stakes](https://midcoglobal.com/product/standard-garden-stakes/): Various colors
