@@ -2,9 +2,8 @@
 
 
 
-## [Planting]
+## Planting
 
-* Cold Spring Harbor protocol paper on planting maize in the field: 10.1101/pdb.prot108636
 * [Treating seeds with fungicide](https://github.com/wallacelab/lab-wiki/wiki/Treating-seeds-with-fungicide)
 * [Packing seeds for planting](https://github.com/wallacelab/lab-wiki/wiki/Packing-Seeds-for-Planting)
 * [Planting maize in the field](https://github.com/wallacelab/lab-wiki/wiki/Planting-maize-in-the-field)
