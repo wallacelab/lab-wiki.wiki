@@ -32,6 +32,8 @@ The field involves a lot of moving parts, and if we get something wrong we have 
 
 ## [Planting](https://github.com/wallacelab/lab-wiki/wiki/Planting)
 
+* Cold Spring Harbor protocol paper on planting maize in the field: 10.1101/pdb.prot108636
+
 <details>
 <summary>Treating seeds with fungicide</summary>
 
@@ -157,7 +159,10 @@ TODO - ADD DETAILS
 
 </details>
 
+## Pollination
 
+* TODO - Add page of techniques
+* Pollen lifespan extension: https://doi.org/10.1038/s42003-025-07864-9 - 2:1 mix of Avicel PH-101 (cellulose) to pollen at 4 C with breathing room
 
 ## [Weed Control](https://github.com/wallacelab/lab-wiki/wiki/Weed-Control)
 
