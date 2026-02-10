@@ -1,15 +1,13 @@
-## [General Timeline](https://github.com/wallacelab/lab-wiki/wiki/General-Timeline)
+## General
 
-
+* [Timeline](https://github.com/wallacelab/lab-wiki/wiki/General-Timeline)
+* [Field supplies (ordering)](https://github.com/wallacelab/lab-wiki/wiki/Field-Supplies)
 
 ## Planting
 
 * [Treating seeds with fungicide](https://github.com/wallacelab/lab-wiki/wiki/Treating-seeds-with-fungicide)
 * [Packing seeds for planting](https://github.com/wallacelab/lab-wiki/wiki/Packing-Seeds-for-Planting)
 * [Planting maize in the field](https://github.com/wallacelab/lab-wiki/wiki/Planting-maize-in-the-field)
-
-
-
 
 ## [Phenotyping](https://github.com/wallacelab/lab-wiki/wiki/Phenotyping)
 
@@ -112,6 +110,7 @@ Some of the worst weeds we deal with are:
 - [Pigweed (Palmer Amaranth)](https://www.invasivespeciesinfo.gov/terrestrial/plants/palmer-amaranth) - A truly noxious weed capable of making half a million seeds per plant. Also becoming glyphosate-resistant.
 
 </details>
+
 
 
 
