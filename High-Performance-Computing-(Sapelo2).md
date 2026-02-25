@@ -126,7 +126,7 @@ sbatch JOB.slurm
 ```
 You can submit many jobs at once but be careful. See #6 in the notes and best practices section…
 
-##Notes on Best Practices:
+## Notes on Best Practices:
 1. BACK UP YOUR WORK!!!!!! Sapelo2 is not a permanent repository, they WILL delete your work if it is older than 30 days and they will not tell you. If you want to keep something BACK! IT! UP! Have AT LEAST 3 copies, one local, one local on an external drive, and one on a remote server in case the building burns down. It is your responsibility as a publicly funded scientist to ensure that your data and analyses are RETRIVABLE, REPRODUCIBLE and INTERPRETABLE in perpetuity. ANYONE should be able to look at your work AT ANY TIME and be able to figure out what you did and how you did it. This level of organization will serve you well throughout your graduate studies and in your future career. DO NOT UNDERESTIMATE ITS IMPORTANCE.
 2. Comment your scripts. This is related to backing up your work. Dr Wallace can provide an example of a well-commented script to give you guidance on his expectations. Well-commended scripts allow others to interpret how you conduct your analyses and are REQUIRED. Don’t make Dr. Wallace do program archaeology on your work. It wastes time and It’s not fun.
 3. Do not be afraid to contact GACRC for help. They have full-time support staff to help you fix problems that you can’t solve. If something isn’t running that should, or throwing an error that you can’t figure out. Or you can’t install a piece of software you need. Start a help ticket. They will help to the best of their ability. This is an underused resource.
@@ -134,3 +134,23 @@ You can submit many jobs at once but be careful. See #6 in the notes and best pr
 5. Parallelize. The HPC excels at running a lot of things simultaneously. Be cognizant of when you can break a computational task into sub-tasks to speed things up. This will SIGNIFICANTLY reduce the time required to run jobs if you parallelize at every opportunity.
 6. Don’t be afraid to experiment with ways to increase efficiency but be careful. Storytime… When I was in grad school I was experimenting with ways to parallelize scripts on the HPC by writing a program to make thousands of scripts that would map all the RNAseq datasets in NCBI to the maize genome in parallel. I tested it on 5 SRA accessions and it worked fine so I ran all of them… Well, turns out I didn’t disable the email status updates line in my slurm scripts. I then received well over 10,000 status emails and crashed the email server on the HPC which cascaded to crashing the entire HPC…. I contacted the HPC admins to apologize, which they appreciated, and we talked about how to avoid this issue in the future. Ultimately, they wrote a special piece of software in the mail server because of my mistake to prevent this from happening again. The moral of the story is it ok to experiment to speed things up but mistakes can happen, so try to be conscientious of what you are doing. And if you royally screw things as I did, be sure to own up to it, and work with the HPC admins so that they can prevent it from happening again. You never want to be on bad terms with an IT guy. Seriously.
 
+## Quick tips
+
+Here are some quick-tip commands for working on Sapelo2 / with slurm:
+
+### Modules
+
+* **Search for a module**: `module spider [name]`
+* **Load Conda**: `module load Miniconda3/4.9.2 # Miniconda 3 for conda environments; check for current version`
+
+### SLURM commands
+_Interactive sessions - Good for quickly troubleshooting your script on test data before submitting it for a full job_
+
+* **Interactive session (shortcut)**: `interact`
+* **Interactive session (long version)**: `srun --pty  --cpus-per-task=1 --job-name=interact --ntasks=1 --nodes=1 --partition=inter_p --time=12:00:00 --mem=2GB /bin/bash -l  # What the shortcut is actually running`
+* **Interactive session (custom long version, IOB node)**: `srun --pty  -p iob_p --mem=128G --nodes=1 --ntasks-per-node=8 --time=12:00:00 --job-name=interactive   /bin/bash -l`
+* **Interactive session (custom long version, GPU node)**: `srun --pty  -p gpu_p --mem=64G --nodes=1 --ntasks-per-node=8 --gres=gpu:1 --time=12:00:00 --job-name=interactive   /bin/bash -l`
+
+_Local scratch: a "secret" local scratch drive each node has that you can put things on temporarily. Best for jobs that require a lot of read/write that can cause latency. You MUST copy the things you want off before the job finishes or they'll be deleted. You SHOULD delete all your files off this as the last part of your job. (And beware of letting them pile up; if the drive gets full, your job will crash.)_
+
+* lscratch location (per compute node): `/lscratch`
