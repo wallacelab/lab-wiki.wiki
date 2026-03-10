@@ -13,6 +13,9 @@ These are common field supplies we need to order:
 * **Plot tags**: [Gempler's Laser Strip Loop-Lock Tags](https://gemplers.com/products/laser-strip-loop-lock-tags-11-quot-x-1-quot): Various colors. Make sure to use a laser printer.
 
 ## Pollination
+
+_Note: Companies run out of pollination supplies early in the year, so best to order these in December/January_
+
 * **Shoot Bags**:
   * Plain white: [Midco Shoot Bags](https://midcoglobal.com/product/pollination-bags-shoot/) - 2 x 1 x 7, dry white wax
   * Colored: [Seedburo Shoot Bags](https://seedburo.com/products/pollinating-bags-shoot?variant=14474845028407) - S27-R (white wax + red stripe,	1⅞ x 2⅛ x 1 x 7)
