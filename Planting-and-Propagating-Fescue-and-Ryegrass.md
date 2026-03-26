@@ -13,3 +13,11 @@ Fescue and ryegrass should be **trimmed about once weekly** to avoid seedheads f
 ## Fertilizing 
 
 The greenhouse manager (Chelsea) handles general fertilization of the grass. 
+
+## Watering
+
+In the summer you will water the fescue twice a day, and in the winter once in the morning.
+
+## Pest Control 
+
+The fescue (and Stephens Peanuts) are often victim to spider mites. If you see them, contact the greenhouse manager immediately so pesticide can be applied. 
