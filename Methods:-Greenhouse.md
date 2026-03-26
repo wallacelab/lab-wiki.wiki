@@ -15,6 +15,7 @@ Please remember to be respectful of our neighbors. Only use Wallace lab tables a
 
 ## Tall Fescue
 
+- [Planting & Propagating Fescue &  Ryegrass](https://github.com/wallacelab/lab-wiki/wiki/Planting-and-Propagating-Fescue-and-Ryegrass)
 - [Propagation and care of tall fescue](https://github.com/wallacelab/lab-wiki/wiki/Propagation-and-care-of-Tall-Fescue)
 
 ## Peanuts
