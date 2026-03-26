@@ -8,6 +8,10 @@ The white and yellow labels on the peanuts are code for the greenhouse staff to 
 
 The peanuts do not get watering over the weekend, as they are prone to root rot. Water them once a day every other day (M,W,F). 
 
+## Trimming
+
+The peanuts will need to be trimmed as their stems will begin to touch one another, as well as weeded. 
+
 ## Pest Control 
 
 The peanuts (and fescue) are often victim to spider mites. If you see them, contact the greenhouse manager immediately so pesticide can be applied. 
