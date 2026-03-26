@@ -1,4 +1,13 @@
-## Preparing Soil
+## General procedures
+
+* Shut the door behind you when you come in. Don't let in pests, and don't give out key codes for locked buildings.
+* Ask other labs before you mess with light or temperature controls.
+* Orange Stakes indicate you will water plants themselves. You can just stake out the four corners, you don't need to stake every pot. It also helps to tell the greenhouse manager (for the whole greenhouse not our lab) if your plants should not be fertilized or sprayed with pesticide. 
+* Make sure you date your stakes so you know how old the plant is. 
+* Dispose of heavy trash (60 lb bag of sand) and large plants (fully grown maize) in the dumpster and not in GH trash cans.
+* Plan large experiments out with Lab Greenhouse Manager to ensure everyone has enough space. 
+
+## Preparing soil
 Soil (potting soil, vermiculite) can be accessed through the plant growth facilities headquarters. For **fescue**, **ryegrass**, and **peanuts** we opt to sterilize the soil using the autoclave located on the first floor using the gravity cycle. You can find autoclave bags and tape in the wet lab, along with autoclave-safe plastic bins. Do not fill the soil to the brim of the autoclave bag, as once you're finished you will need to have enough room to vent the bag. Vent the bag by wrapping the autoclave tape around the opening and leaving about three fingers worth of ventilation space. 
 
 ## Disinfecting pots
