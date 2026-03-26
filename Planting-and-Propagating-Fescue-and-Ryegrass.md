@@ -5,3 +5,11 @@ Use vermiculite as a top layer and plant the seeds about ⅛ to ¼ of an inch be
 ## Splitting Fescue and Ryegrass 
 
 Eventually it may be necessary to split the fescue/ryegrass. Remove the entire plant from the container and massage the dirt from the roots. Then, gently separate from the plant starting from below the crown. When transplanting them into containers, I recommend already having soil at the bottom that is watered and then filling the remaining gaps of the container once the plant is in. 
+
+## Trimming
+
+Fescue and ryegrass should be **trimmed about once weekly** to avoid seedheads from dispersing. You will need to hand trim every plant as well as remove weeds. The peanuts will need to be trimmed as their stems will begin to touch one another as well as weeded. 
+
+## Fertilizing 
+
+The greenhouse manager (Chelsea) handles general fertilization of the grass. 
