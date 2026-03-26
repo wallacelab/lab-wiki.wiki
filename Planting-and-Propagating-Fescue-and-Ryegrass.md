@@ -8,7 +8,7 @@ Eventually it may be necessary to split the fescue/ryegrass. Remove the entire p
 
 ## Trimming
 
-Fescue and ryegrass should be **trimmed about once weekly** to avoid seedheads from dispersing. You will need to hand trim every plant as well as remove weeds. The peanuts will need to be trimmed as their stems will begin to touch one another as well as weeded. 
+Fescue and ryegrass should be **trimmed about once weekly** to avoid seedheads from dispersing. You will need to hand trim every plant as well as remove weeds.
 
 ## Fertilizing 
 
