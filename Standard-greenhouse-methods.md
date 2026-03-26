@@ -6,6 +6,7 @@
 * Make sure you date your stakes so you know how old the plant is. 
 * Dispose of heavy trash (60 lb bag of sand) and large plants (fully grown maize) in the dumpster and not in GH trash cans.
 * Plan large experiments out with Lab Greenhouse Manager to ensure everyone has enough space. 
+* The greenhouses have crew to handle weekend watering. As of April 2026, this involves watering all plants and fertilizing non-peanuts with 20-20-20 fertilizer. (Peanuts have specific stakes indicating to not fertilize.)
 
 ## Preparing soil
 Soil (potting soil, vermiculite) can be accessed through the plant growth facilities headquarters. For **fescue**, **ryegrass**, and **peanuts** we opt to sterilize the soil using the autoclave located on the first floor using the gravity cycle. You can find autoclave bags and tape in the wet lab, along with autoclave-safe plastic bins. Do not fill the soil to the brim of the autoclave bag, as once you're finished you will need to have enough room to vent the bag. Vent the bag by wrapping the autoclave tape around the opening and leaving about three fingers worth of ventilation space. 
