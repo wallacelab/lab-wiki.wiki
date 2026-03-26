@@ -21,6 +21,7 @@ Please remember to be respectful of our neighbors. Only use Wallace lab tables a
 
 ## Peanuts
 
+- [Stephens Peanuts maintenance](https://github.com/wallacelab/lab-wiki/wiki/Stephens-Peanuts-maintenance)
 
 ## Fertilizer Schemes
 
