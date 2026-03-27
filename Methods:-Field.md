@@ -80,7 +80,7 @@ TODO - ADD DETAILS
 
 ## Pollination
 
-* TODO - Add page of techniques
+* Video explanations of corn pollination from [University of Wisconsin](https://www.youtube.com/watch?v=ZjWk9AM30Qo), [University of Missouri](https://www.youtube.com/watch?v=GHHLjmzAxj4) and [UGA](https://www.youtube.com/watch?v=unXhygBhycQ)
 * Pollen lifespan extension: https://doi.org/10.1038/s42003-025-07864-9 - 2:1 mix of Avicel PH-101 (cellulose) to pollen at 4 C with breathing room
 
 ## [Weed Control](https://github.com/wallacelab/lab-wiki/wiki/Weed-Control)
