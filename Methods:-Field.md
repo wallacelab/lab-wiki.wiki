@@ -2,6 +2,7 @@
 
 * [Timeline](https://github.com/wallacelab/lab-wiki/wiki/General-Timeline)
 * [Field supplies (ordering)](https://github.com/wallacelab/lab-wiki/wiki/Field-Supplies)
+* [Printing Packet Labels](https://github.com/wallacelab/lab-wiki/wiki/Printing-Packet-Labels)
 
 ## Planting
 
