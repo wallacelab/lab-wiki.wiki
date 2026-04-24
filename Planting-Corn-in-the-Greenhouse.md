@@ -1,3 +1,36 @@
-## Planting Corn
+These standard methods for growing maize are adapted from the Donald Danforth Center's maize protocols ([option 1](https://www.danforthcenter.org/app/uploads/2020/02/Maize.pdf), [option 2](https://www.danforthcenter.org/wp-content/uploads/2024/10/Maize-protocol-DDPSC-Website.pdf))
 
-For corn, plant two seeds in one 5 gallon pot about 2 inches deep in regular potting soil. They should be watered once in the day in the morning. Once one or both has reached the three-leaf stage, thin to one plant. 
+## Planting
+* Fill pots of the desired size with your growth media of choice. (We generally do not transplant seeds but instead directly sow into the pots we'll be using.) Osmocote can be mixed into the medium as slow-release fertilizer
+    * _The large, 5-gallon pots are best for full-sized field corn. Minimaize or some varieties we only want for pollen can be grown in 1-gallon pots._
+    * _Note: We do not have a standard amount of Osmocote to add. If doing this for an experiment where you'll take data, make sure it is exactly the same for every pot and distributed the same way in each of them._
+* Water pots to get the soil thoroughly moist
+* Plant kernels ~2 cm deep with the embryo pointing down.
+    * _Note: We usually plant 2 kernels per pot and then thin to 1 later, at the 3-leaf stage. This ensures every pot gets a plant even if some seeds don't germinate._
+* Seeds will usually germinate within a week
+
+## Greenhouse conditions
+* 14-16 hours day length
+* 28° C day temperature, 22° C night temperature (if able to control)
+* 40% humidity
+* Supplemental lighting except in Summer. Try to keep lights 5-6 feet above the top of the plants. (Not always possible.)
+
+## Watering
+* For the first few weeks (until V8 stage, 2-3 weeks), water only as pots start to get dry to encourage good root growth
+* Once the plants start growing rapidly and through ~2 weeks after flowering, water generously
+* Starting ~2 weeks after flowering, watering can be reduced and the pots allowed to dry down some. 
+* Stop watering 4 weeks after flowering
+
+## Fertilizer
+* Fertilize as needed with balanced fertilizer. (How much depends on if you added Osmocote at the beginning. Plants should be a nice dark green. Danforth recommends 15-15-15 at every watering.)
+* At ~3 weeks apply a supplemental iron treatment if needed (it usually is)
+    * [Iron stress in corn](https://agrilife.org/texasrowcrops/files/2023/12/Picture2-1.jpg) looks like the leaves yellowing except for dark stripes right on the veins. 
+* _Note: We do not have good, standard protocols for fertilizer. See the Danforth guides at the beginning for some recommendations_
+
+## Pests
+* Keep an eye out for insects or other pests bothering the corn. If you see either insects or symptoms, contact the greenhouse staff to arrange a spray.
+
+## Pollination
+* Greenhouse pollination is the same as field pollination (bag shoots, bag tassels when shedding, quickly dump pollen and cover with labeled tassel bag, etc.)
+* Danforth recommends removing the bags from the ears 2 weeks after pollination to reduce fungal growth. If you do this, (1) make sure there are no fresh silks anymore, and (2) staple the bag around the stalk immediately behind the ear.
+* Kernels are mature when [black layer](https://ag.purdue.edu/news/department/agry/kernel-news/2023/11/2023-corn-black-layer.html) forms (usually ~6 weeks after pollination for most field varieties, but ~4 weeks for minimaize)
