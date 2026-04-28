@@ -23,7 +23,7 @@
   * [Inoculating Fescue Seedlings with Epichloe](https://github.com/wallacelab/lab-wiki/wiki/SOP-for-Inoculation-of-Fescue-Seedlings-with-Epichloe) 
   * [Peanut Nodule Trapping Protocol](https://github.com/wallacelab/lab-wiki/wiki/Peanut-Nodule-Trapping-Protocol)
   * [Opentrons Liquid Handler](#Opentrons-Liquid-Handler)
-
+  * [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Methods-:-Seed-Sterilization) 
 
 
 
@@ -262,9 +262,6 @@ Procedure
 26. Any waste contaminated with ethidium bromide such as pipette tips are disposed of in the red “Hazardous Lab Debris” container.
 
 
-# Working with maize seeds
-
-- [Seed Sterilization](https://github.com/wallacelab/lab-wiki/wiki/Protocol-%E2%80%90-Seed-Sterilization)
 
 ***
 ----------------------------------
