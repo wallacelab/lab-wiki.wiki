@@ -76,10 +76,20 @@ Procedures
 7. Wrap the plate(s) with parafilm and incubate at 25°C for 4-6 weeks.
 __________________________
 
-- rhAmp Genotyping
-- Real Time qPCR
-- Whole Bacteria Microbiome Extraction
-- [Running the Opentrons liquid handler](https://github.com/wallacelab/lab-wiki/wiki/Opentrons:-Robot-Roy)
+
+## Making PDA plates for growing Epichloes
+
+Materials
+* Potato Dextrose Agar = 3.6 g/100 ml
+
+Procedure
+1. Dissolve PDA powder 3.6 g in 100 ml ddH2O
+2. Autoclave 
+3. Add antibiotics (ampicilin, chloramphenicol, and streptomycin) 1/1000 ul at 60C and swirl for 20 sec
+4. Load 20 ml of mixture per plate (15 ul leftover is ok)
+5. Let the plates dry overnight
+
+** use the plates within a week after making **
 
 ## SOP Endophyte Screening in Fescue Seedlings
 
