@@ -2,6 +2,8 @@ This page is a place where you can find all the knowledge the lab has learned ab
 
 ## Writing papers
 
+Go over the [lab checklist for publications](https://github.com/wallacelab/lab-wiki/wiki/Checklist-for-Publications) for a list of what we expect each publication to have.
+
 The [10 Simple Rules](https://collections.plos.org/collection/ten-simple-rules/) collection from PLoS Computational Biology provides many good tips, including on:
 
 * [Writing Science](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205)
