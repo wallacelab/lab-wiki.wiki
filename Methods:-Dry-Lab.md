@@ -16,6 +16,7 @@ This space brings together curated tools, guidelines, and best practices for dat
 - [[Data Visualization]] 🎨📈  
 - [[High Performance Computing (Sapelo2)]] 🚀🖥️ 
 - [[Bioinformatics]]
+- [[Transcriptomics]]
 - [[Microbiome & Metagenomics]] 🧬🧪 
 
 
