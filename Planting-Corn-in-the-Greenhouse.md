@@ -3,7 +3,7 @@ These standard methods for growing maize are adapted from the Donald Danforth Ce
 ## Planting
 * Fill pots of the desired size with your growth media of choice. (We generally do not transplant seeds but instead directly sow into the pots we'll be using.) Osmocote can be mixed into the medium as slow-release fertilizer
     * _The large, 5-gallon pots are best for full-sized field corn. Minimaize or some varieties we only want for pollen can be grown in 1-gallon pots._
-    * _Note: We do not have a standard amount of Osmocote to add. If doing this for an experiment where you'll take data, make sure it is exactly the same for every pot and distributed the same way in each of them._
+    * _Note: We do not have a standard amount of Osmocote to add. If doing this for an experiment where you'll take data, make sure it is exactly the same for every pot and distributed the same way in each of them. Half a scoop for small pots and a full scoop for large ones seems like a good place to start._
 * Water pots to get the soil thoroughly moist
 * Plant kernels ~2 cm deep with the embryo pointing down.
     * _Note: We usually plant 2 kernels per pot and then thin to 1 later, at the 3-leaf stage. This ensures every pot gets a plant even if some seeds don't germinate._
