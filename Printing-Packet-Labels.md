@@ -16,7 +16,7 @@ Mail-merge in Word is unfortunately complex and fiddly. These instructions were 
     * _We often use Avery 5160 Address Labels_
 4. Still under `Mailings` tab, click `Select Recipients` -> `Use an existing list`
 5. Navigate to the Excel file you saves earlier and select it. Hit `Open`, select the appropriate sheet from that document, and hit `OK`
-    * _The page now fills with `<<Next Record>>` text in each address spot
+    * _The page now fills with `<<Next Record>>` text in each address spot_
 6. Still under `Mailings` tab, click `Insert Merge Field` to insert the fields you want from the Excel file. Format them as you like (bold, font size, centering, etc.)
 7. Still under `Mailings` tab, click `Update Labels` to propagate the above formatting to all labels
     * _`Update Labels` basically propagates the formatting from the first label to all the other ones, so you can keep tweaking that one and using this button to keep propagating the formatting_
