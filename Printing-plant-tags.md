@@ -45,3 +45,4 @@ Mail-merge in Word is unfortunately complex and fiddly. These instructions were 
 
 We keep several colors of tags on hand to help differentiate plots and experiments in the field. Please switch to a new color tag for different experiments, or as it will help people remember needed details in the field (e.g., self- versus sib-pollinated plots)
 
+Also, for two-row plots, we usully only print 1 tag and put it on the leftmost plant.
