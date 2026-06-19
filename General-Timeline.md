@@ -15,8 +15,10 @@ The field involves a lot of moving parts, and if we get something wrong we have 
 
 ### Summer
 
-* **May** - Weed control. Even with pre-emergent herbicide, the field needs to be weeded until the corn starts to shade them out
-* **June - July** - Phenotyping and pollination
+* **May** - Weed control. Even with pre-emergent herbicide, the field needs to be weeded **weekly**. It gets better once the canopy closes and the corn starts shading most weeds out, but even after that the alleys need upkeep and [morning glory](https://growiwm.org/weeds/morningglory-annual-species/) can destroy entire plots if left unchecked.
+* **June - July** - Plant tagging, phenotyping, and pollination
+    * Best to tag plants shortly before flowering. Too early and the tags just end up on the ground.
+    * Flowering usually starts in the second half of June (but obviously depends on the variety)
 * **August** - Harvest
   * Hand-harvested plots are usually brought in ~7 weeks after pollination
   * Machine-harvest plots are whenever we can get Statewide Variety on site (usually end of August)
