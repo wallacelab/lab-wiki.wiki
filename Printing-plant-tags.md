@@ -9,6 +9,8 @@ In the field, we use [Gempler's loop-lock laser-strip tags](https://gemplers.com
 
 # Step 2 (hard): Do mail merge
 
+## Option A: Making a new template
+
 Mail-merge in Word is unfortunately complex and fiddly. These instructions were tested on Word 365 in April 2026; if they stop working, please update.
 
 1. Open a new Word document.
@@ -30,7 +32,20 @@ Mail-merge in Word is unfortunately complex and fiddly. These instructions were 
 1. Still under `Mailings` tab, click `Insert Merge Field` to insert the fields you want from the Excel file. Format them as you like (bold, font size, centering, etc.)
 1. Still under `Mailings` tab, click `Update Labels` to propagate the above formatting to all labels
     * _`Update Labels` basically propagates the formatting from the first label to all the other ones, so you can keep tweaking that one and using this button to keep propagating the formatting_
+
+
+## Option B: Updating an existing template
+
+If you have an existing template, this is much easier:
+1. Open your existing template
+1. Under the `Mailings` tab, select `Select Recipients` -> `Use an existing list`
+1. Select the Excel spreadsheet that has the data you want, then it will ask which sheet to use. Select the appropriate one and hit "Okay"
+    * Be sure the column headings are the same as the fields in the template. If not, you can use the `Insert Merge Field` button to add the new fields. (And simply delete the old ones.)
+
+## Finalizing the labels
+
 1. Still under `Mailings` tab, click `Finish & Merge`-> `Print Documents` to fill the labels with the actual data you want to print. (It will ask you which records to print; just select `All`)
+    * _There is a `Preview Results` button you can toggle to see what the first page will look like formatted before printing it_
     * _Tip: Print it to a PDF so you can confirm it looks right before actually printing_
     * _If you instead do `Finish & Merge`-> `Edit Individual Documents`, it will fill the labels with data, but you will lose their link to the database and your ability to use `Update Labels` to propagate formatting. Really only useful if there are specific tweaks you want to do, since this destroys your ability to use this template again in the future_
 
