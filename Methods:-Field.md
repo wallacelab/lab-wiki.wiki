@@ -83,8 +83,13 @@ TODO - ADD DETAILS
 
 ## Pollination
 
-* Video explanations of corn pollination from [University of Wisconsin](https://www.youtube.com/watch?v=ZjWk9AM30Qo), [University of Missouri](https://www.youtube.com/watch?v=GHHLjmzAxj4) and [UGA](https://www.youtube.com/watch?v=unXhygBhycQ)
-* Pollen lifespan extension: https://doi.org/10.1038/s42003-025-07864-9 - 2:1 mix of Avicel PH-101 (cellulose) to pollen at 4 C with breathing room
+* How to pollinate corn videos:
+    * [University of Wisconsin](https://www.youtube.com/watch?v=ZjWk9AM30Qo)
+    * [University of Missouri](https://www.youtube.com/watch?v=GHHLjmzAxj4) 
+    * [UGA](https://www.youtube.com/watch?v=unXhygBhycQ)
+* [Bulking pollen from multiple parents](https://github.com/wallacelab/lab-wiki/wiki/Bulking-multiple-pollen-parents) (use sparingly; takes a lot of time)
+* [Extending pollen lifespan with crystalline cellulose](https://doi.org/10.1038/s42003-025-07864-9) A Syngenta protocol that keeps pollen viable for up to 1 week by mixing 2:1 with crystalline cellulose (Avicel PH-101) and storing at 4 C with breathing room
+    * _Note: We have not replicated this in our lab yet so use with caution._
 
 ## [Weed Control](https://github.com/wallacelab/lab-wiki/wiki/Weed-Control)
 
