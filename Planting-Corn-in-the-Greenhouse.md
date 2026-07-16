@@ -14,6 +14,7 @@ These standard methods for growing maize are adapted from the Donald Danforth Ce
 * 28° C day temperature, 22° C night temperature (if able to control)
 * 40% humidity
 * Supplemental lighting except in Summer. Try to keep lights 5-6 feet above the top of the plants. (Not always possible.)
+    * Danforth recommends turning on lighting when sunlight is below 600 W/m²
 
 ## Watering
 * For the first few weeks (until V8 stage, 2-3 weeks), water only as pots start to get dry to encourage good root growth
