@@ -4,6 +4,7 @@
 - **HudsonAlpha**
 - **[SeqCenter](https://www.seqcenter.com/)** (mostly sequencing, not extraction, but willing to do even 1 sample if want to do troubleshooting or method development. Also has 2-week turnaround guarantee. If 1 week late, 25% off; if >2 weeks late, data is free)
 - [Plasmidsaurus](https://plasmidsaurus.com/)
+- [Genewiz](https://www.genewiz.com/public/resources/sample-submission-guidelines/sanger-sequencing-sample-submission-guidelines)
 
 ### Metagenomics
 
