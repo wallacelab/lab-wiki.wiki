@@ -128,6 +128,7 @@ Some of the worst weeds we deal with are:
 ## Harvest
 
 * [How to Harvest and Store Corn](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108639.abstract) (Cold Spring Harbor Protocols)
+  * Includes advice to stop irrigation ~4 weeks after last pollination to let ears dry down
 
 
 
