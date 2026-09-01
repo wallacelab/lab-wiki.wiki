@@ -129,7 +129,10 @@ Some of the worst weeds we deal with are:
 
 * [How to Harvest and Store Corn](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108639.abstract) (Cold Spring Harbor Protocols)
   * Includes advice to stop irrigation ~4 weeks after last pollination to let ears dry down
-
+* Seed dryer sign-up: Both the CAGT and Iron Horse seed driers require sign-up in advance:
+  * CAGT signup is through the signup link on the [main CAGT page](https://cagt.uga.edu/). Note that as of Aug 2026, the temperature control on this seems broken so use with caution.
+  * Iron Horse signup is on the [J Phil Campbell resource page](https://jpcampbell.caes.uga.edu/resources/sample-dryer-reservation.html). Reservations must be put in _at least_ a day before because a staff member must assign & approve them before we can actually use them. (Best to do several days before.)
+  * We also have a small food dehydrator in the lab for small batches. Be sure to adjust the temperature down (Default is ~160 F; we want 95-100 F)
 
 
 ## Contact information
