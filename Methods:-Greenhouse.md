@@ -6,6 +6,7 @@ This wiki page focuses on growing crops in the greenhouse. We have grown maize, 
 Please remember to be respectful of our neighbors. Only use Wallace lab tables and equipment marked Wallace Lab or JW (Jason Wallace). 
 
 * [Standard greenhouse methods](https://github.com/wallacelab/lab-wiki/wiki/Standard-greenhouse-methods)
+* [Using the R13 Headhouse](https://github.com/wallacelab/lab-wiki/wiki/Using-the-R13-Headhouse) (e.g., for seed processing)
 
 
 ## Maize
