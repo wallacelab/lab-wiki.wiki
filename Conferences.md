@@ -20,3 +20,9 @@ Attending conferences is an important part of sharing scientific results, learni
 
 * **[International Symposium of Grass Microbial Endophytes](https://isgme2025.com/)** - Functionally the Epichloe conference, ISGME gathers together everyone interested in Epichloe and grasslands. This conference is only held every few years, with the most recent in 2025 (New Zealand) and the next for (probably) 2028 or 2029 in South America.
 * **[International Society of Microbial Ecology Symposium](https://isme-microbes.org/isme-symposia/)** - The major international meeting of [ISME](https://isme-microbes.org/), which moves around every year.
+
+## Resources
+
+* Conference networking tips: [Video 1 (5 min)](https://youtu.be/p7A1msKIqfo?si=EsMS9EYJzgr3nmF-), [Video 2 (1 min)](https://youtu.be/_AzcNP__1DY?si=8ZXYJkzvBgf0sXVv)
+  * Top tips: Come with a list of people to talk with, prioritize quality over quantity
+
