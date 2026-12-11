@@ -4,5 +4,8 @@
 
 ## Machine Learning for Omics data
 
+Machine learning is a vast field covering various statistical methods ranging from tree based methods to deep learning based neural networks. Here, are some of the resources for further reference-
+
+
 
 ***
