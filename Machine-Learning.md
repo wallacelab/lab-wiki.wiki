@@ -11,9 +11,9 @@ Machine learning is a vast field covering various statistical methods ranging fr
 * Understanding Deep Learning (by - Simon J D. Prince) (https://udlbook.github.io/udlbook/)
 
 ### Packages and resources-
-* Tree Based Methods-
-** Random Forest R package (https://www.rdocumentation.org/packages/randomForest/versions/4.7-1.2/topics/randomForest)
-** XGBoost R package
+* Tree Based Methods- 
+  ** Random Forest R package (https://www.rdocumentation.org/packages/randomForest/versions/4.7-1.2/topics/randomForest)
+  ** XGBoost R package
 
 
 ***
