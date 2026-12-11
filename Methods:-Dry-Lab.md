@@ -20,6 +20,9 @@ This space brings together curated tools, guidelines, and best practices for dat
 - [[Environment Management]] 🧪⚙️ 
 - [[Statistics]] 📊📐
 - [[Workflow Languages]] 🧩🔗
+    - [R Markdown](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#r-markdown)
+    - [JuPyTer](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#jupyter)
+    - [Snakemake](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#snakemake)
 - [[Machine Learning]] 🤖🧠  
 - [[Data Visualization]] 🎨📈  
 - [[High Performance Computing (Sapelo2)]] 🚀🖥️ 
