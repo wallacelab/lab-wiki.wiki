@@ -27,19 +27,10 @@
 
 "Seed Registration" is the process of shelling (=removing kernels from) the ears and recording the information about the seeds we need, often including storing them for long-term access. 
 
-#### Collecting ears
+* [Collecting corn ears for harvest](https://github.com/wallacelab/lab-wiki/wiki/Collecting-corn-ears-for-harvest)
+* [Drying ears after harvest](https://github.com/wallacelab/lab-wiki/wiki/Drying-ears-after-harvest)
 
-1. Rip the plot tag off the end plant and put it into the bag
-    - **ALWAYS INCLUDE THE PLANT TAG**. Without the tag we don't know where the ear came from, and all that effort through the season goes to waste.
-2. Remove the pollination bag from each ear, rip away the husks, and check for pollination
-    - We usually keep pollinations even if they have a single kernel 
-3. Rip the ear off the plant and put it in the bag
-4. When all ears are harvested, form a loose loop and tie the next of the bag
-    - IMPORTANT: Do not tie the little black string. They are very hard to get undone. Loop and tie the bag itself.
 
-#### Drying ears
-
-TODO - ADD DETAILS
 
 #### Shelling corn
 
