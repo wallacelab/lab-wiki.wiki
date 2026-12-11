@@ -17,7 +17,7 @@ Machine learning is a vast field covering various statistical methods ranging fr
 
 #### Genomic Prediction resources-
 * Bayesian generalized linear regression (BGLR R package) (https://www.rdocumentation.org/packages/BGLR/versions/1.1.4/topics/BGLR)
-* TensorFlow for neural networks ()
+* PyTorch for neural networks (https://pypi.org/project/torch/) (https://docs.pytorch.org/docs/2.15/nn.html#)
 
 
 ***
