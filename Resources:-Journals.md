@@ -1,6 +1,6 @@
 ## Journals to publish in
 
-For reference, each journal's recent impact factor (IF) is included after its title. Impact factors are imperfect measures of how good a journal is, but they do tend to help you rank their relative impact.
+For reference, each journal's recent impact factor (IF) is included after its title (last updated 2026). Impact factors are imperfect measures of how good a journal is, but they do tend to help you rank their relative impact.
 
 Before submitting your paper, be sure you've complied with the [lab checklist for publications](https://github.com/wallacelab/lab-wiki/wiki/Checklist-for-Publications).
 
