@@ -21,13 +21,22 @@ This space brings together curated tools, guidelines, and best practices for dat
 - [[Statistics]] 📊📐
 - [[Workflow Languages]] 🧩🔗
     - [R Markdown](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#r-markdown)
-    - [JuPyTer](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#jupyter)
+    - [Jupyter](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#jupyter)
     - [Snakemake](https://github.com/wallacelab/lab-wiki/wiki/Workflow-Languages#snakemake)
 - [[Machine Learning]] 🤖🧠  
 - [[Data Visualization]] 🎨📈  
 - [[High Performance Computing (Sapelo2)]] 🚀🖥️ 
+    - [HPC Basics](https://github.com/wallacelab/lab-wiki/wiki/High-Performance-Computing-%28Sapelo2%29#sapelo2-high-performance-computing-basics)
+    - [Tools](https://github.com/wallacelab/lab-wiki/wiki/High-Performance-Computing-%28Sapelo2%29#tools)
+    - [Quick Start](https://github.com/wallacelab/lab-wiki/wiki/High-Performance-Computing-%28Sapelo2%29#hpc-quick-start)
+    - [Best Practices](https://github.com/wallacelab/lab-wiki/wiki/High-Performance-Computing-%28Sapelo2%29#notes-on-best-practices)
+    - [Quick Tips](https://github.com/wallacelab/lab-wiki/wiki/High-Performance-Computing-%28Sapelo2%29#quick-tips)
 - [[Bioinformatics]]
+    - [Quantitative Genetics (QTL and GWAS Analyses)](https://github.com/wallacelab/lab-wiki/wiki/Bioinformatics#quantitative-genetics-specifically-qtl--gwas-analyses)
+    - [Comparative Genomics](https://github.com/wallacelab/lab-wiki/wiki/Bioinformatics#comparative-genomics-comparisons-between-genomes)
 - [[Transcriptomics]]
+    - [Differential Gene Expression Analysis](https://github.com/wallacelab/lab-wiki/wiki/Transcriptomics#differential-gene-expression-analysis)
+    - [Gene Coexpression Networks](https://github.com/wallacelab/lab-wiki/wiki/Transcriptomics#gene-coexpression-networks)
 - [[Microbiome & Metagenomics]] 🧬🧪 
 
 
