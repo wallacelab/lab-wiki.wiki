@@ -14,7 +14,7 @@
 * [Planting maize in the field](https://github.com/wallacelab/lab-wiki/wiki/Planting-maize-in-the-field)
 * [Field Preparation and Planting Corn](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108636.abstract) (Cold Spring Harbor Protocols)
 
-## [Phenotyping](https://github.com/wallacelab/lab-wiki/wiki/Phenotyping)
+## Phenotyping
 
 **Every experiment should have its own SOPs (standard operating procedures) explaining exactly how to measure its target phenotypes**. It is also  **VERY IMPORTANT** that things be recorded properly. If something gets mislabeled, it's almost impossible to correct, so make sure it's right.
 
