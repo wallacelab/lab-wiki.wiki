@@ -37,3 +37,6 @@ These standard methods for growing maize are adapted from the Donald Danforth Ce
 * Greenhouse pollination is the same as field pollination (bag shoots, bag tassels when shedding, quickly dump pollen and cover with labeled tassel bag, etc.)
 * Danforth recommends removing the bags from the ears 2 weeks after pollination to reduce fungal growth. If you do this, (1) make sure there are no fresh silks anymore, and (2) staple the bag around the stalk immediately behind the ear.
 * Kernels are mature when [black layer](https://ag.purdue.edu/news/department/agry/kernel-news/2023/11/2023-corn-black-layer.html) forms (usually ~6 weeks after pollination for most field varieties, but ~4 weeks for minimaize)
+
+## Selfing
+* To perform effective selfing, make sure the anther dehiscence has gone through the half the length of tassel. One day before bag the tassel with brown bag, and cut the shoot tip with scissors to see green silk base of about pencil diameter size, cover the cut shoot with red waxy shoot bags. Next day aim to perform the selfing/pollination anywhere between 12:30 pm to 2:00 pm for the highest success.
