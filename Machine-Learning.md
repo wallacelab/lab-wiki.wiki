@@ -17,7 +17,7 @@ Machine learning is a vast field covering various statistical methods ranging fr
 ### Packages and resources-
 #### Tree-Based Methods- 
 * Random Forest R package (https://www.rdocumentation.org/packages/randomForest/versions/4.7-1.2/topics/randomForest)
-* XGBoost R package
+* XGBoost R package (https://xgboost.readthedocs.io/en/latest/parameter.html)
 
 #### Other resources-
 * Bayesian generalized linear regression (BGLR R package) (https://www.rdocumentation.org/packages/BGLR/versions/1.1.4/topics/BGLR)
