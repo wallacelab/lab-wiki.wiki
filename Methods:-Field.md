@@ -53,7 +53,7 @@
 
 ## Pollination
 
-* [How to pollinate corn](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108638.short) (Cold Spring Harbor Protocols)
+* [How to pollinate corn](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108638.short) (Cold Spring Harbor Protocols) (https://github.com/wallacelab/lab-wiki/wiki/Planting-Corn-in-the-Greenhouse)
 * How to pollinate corn videos:
     * [University of Wisconsin](https://www.youtube.com/watch?v=ZjWk9AM30Qo)
     * [University of Missouri](https://www.youtube.com/watch?v=GHHLjmzAxj4) 
