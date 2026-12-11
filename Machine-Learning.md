@@ -15,5 +15,9 @@ Machine learning is a vast field covering various statistical methods ranging fr
 * Random Forest R package (https://www.rdocumentation.org/packages/randomForest/versions/4.7-1.2/topics/randomForest)
 * XGBoost R package
 
+#### Genomic Prediction resources-
+* Bayesian generalized linear regression (BGLR R package) (https://www.rdocumentation.org/packages/BGLR/versions/1.1.4/topics/BGLR)
+* TensorFlow for neural networks ()
+
 
 ***
