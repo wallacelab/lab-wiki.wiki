@@ -26,6 +26,7 @@ These standard methods for growing maize are adapted from the Donald Danforth Ce
 * Fertilize as needed with balanced fertilizer. (How much depends on if you added Osmocote at the beginning. Plants should be a nice dark green. Danforth recommends 15-15-15 at every watering, while another UGA scientist recommended 20-10-20, also at every watering.)
 * At ~3 weeks apply a supplemental iron treatment if needed (it usually is)
     * [Iron stress in corn](https://agrilife.org/texasrowcrops/files/2023/12/Picture2-1.jpg) looks like the leaves yellowing except for dark stripes right on the veins. 
+    * If you are using powdered Iron sulphate, add roughly 1-1.5 tablespoons of powdered Iron sulphate per gallon of water and mix it well and apply immediately preferably to the leaves. The same are the directions for the chelated ones. Make sure the iron deficiency streaks disappear within the 5 weeks after planting to reduce the effect on reproductive stage.
 * Avoid fertilizing on cloudy days because the plants can buggy-whip on the next sunny day due to the fertilizer causing explosive growth 
 * _Note: We do not have good, standard protocols for fertilizer. See the Danforth guides at the beginning for some recommendations_
 
