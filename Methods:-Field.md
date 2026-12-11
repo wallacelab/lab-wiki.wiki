@@ -16,16 +16,14 @@
 
 ## [Phenotyping](https://github.com/wallacelab/lab-wiki/wiki/Phenotyping)
 
+**Every experiment should have its own SOPs (standard operating procedures) explaining exactly how to measure its target phenotypes**. It is also  **VERY IMPORTANT** that things be recorded properly. If something gets mislabeled, it's almost impossible to correct, so make sure it's right.
+
 * [How to Monitor Growth and Identify Developmental Stages of Maize](https://cshprotocols.cshlp.org/content/2026/5/pdb.prot108637.abstract) (Cold Spring Harbor Protocols)
 * [Common Phenotypes to Record](https://github.com/wallacelab/lab-wiki/wiki/Common-Phenotypes-to-Record)
+* [Less Common Phenotypes](https://github.com/wallacelab/lab-wiki/wiki/Less-Common-Phenotypes)
 
-Descriptions of common phenotypes
 
-**Every experiment should have its own SOPs (standard operating procedures) explaining exactly how to measure its target phenotypes**. This page just gives a general overview to get familiar with what we tend to look at.
-
-It is **VERY IMPORTANT** that things be recorded properly. If something gets mislabeled, it's almost impossible to correct, so make sure it's right.
-
-### Seed Registration
+## Seed Registration
 
 "Seed Registration" is the process of shelling (=removing kernels from) the ears and recording the information about the seeds we need, often including storing them for long-term access. 
 
