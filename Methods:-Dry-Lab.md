@@ -5,7 +5,7 @@ This space brings together curated tools, guidelines, and best practices for dat
 
 ## Table of Contents
 
-- [[Project Management]] 🗂️📌  
+- [[Project Management]] 🗂️📌
 - [[Programming Languages]] 🧑‍💻✨  
 - [[Data Transfer]]  📤🔐
 - [[Git and Version Control]] 🔁📦 
