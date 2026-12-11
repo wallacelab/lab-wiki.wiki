@@ -6,7 +6,7 @@ Before jumping into a new workflow language, here are some papers to read:
 ## R Markdown
 - [Introduction to R Markdown](https://rmarkdown.rstudio.com/articles_intro.html)
 
-## JuPyTer
+## Jupyter
 - [Jupyter Notebook Documentation](https://jupyter-notebook.readthedocs.io/en/stable/#)
 - [Setup JupyterLab or Jupyter Notebook for R](https://developers.lseg.com/en/article-catalog/article/setup-jupyter-notebook-r)
 - [Native R kernel for Jupyter](https://github.com/IRkernel/IRkernel)
