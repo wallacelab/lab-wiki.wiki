@@ -1,22 +1,12 @@
-* [Unix/Bash](#Unix/Bash)
-* [R](#R)
-* [Python](#Python)
-* [LaTeX](#LaTeX)
+# Programming Languages
+This page includes resources and introductory materials for some of the most widely used programming languages in biological data sciences.
 
-***
-
-# Unix/Bash
-
+## Unix/Bash
 This is the language of the terminal. You will use this to string together other programs in pipelines or to edit text files quickly.
 
-- [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) _by Heng Li_
-  - Basic commands for Xargs, Find, Awk, Cut, Sort
-
-- [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) from _Stephen Turner_
-  - Lots of good awk and sed commands. Organized well.
-
-- [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) from _Ming Tang_ 
-  - Poorly organized but lots of useful one liners
+- [A Bioinformatician's UNIX Toolbox](http://lh3lh3.users.sourceforge.net/biounix.shtml) by _Heng Li_. Introduction to basic commands including `xargs`, `find`, `awk`, `cut`, `sort`.
+- [Bioinformatics one-liners](https://github.com/stephenturner/oneliners) by _Stephen Turner_. A well-organized shortlist of common commands and one-line tricks, especially for `awk` and `sed`.
+- [Bioinformatics one-liners](https://github.com/crazyhottommy/bioinformatics-one-liners) by _Ming Tang_. This one is more poorly organized than the previous entry, but there are lots of useful one liners.
 
 - [Bash Notes for Professionals](https://drive.google.com/file/d/1EI2vOLD8q3LY1uOf3VIL9f0uQ-fn-7re/view?usp=sharing)
   - Free programming book about BASH
@@ -27,9 +17,7 @@ This is the language of the terminal. You will use this to string together other
 - [Advanced Beginner/Intermediate Shell](https://github.com/ngs-docs/2016-adv-begin-shell-genomics)
   - Exposes you to a bunch of syntax around shell use & scripting
 
-***
-
-# R
+## R
 
 A statistical language to be used on cleaned data. It is great for data visualization.
 
@@ -42,9 +30,7 @@ A statistical language to be used on cleaned data. It is great for data visualiz
 - [R for Data Sciences](https://r4ds.hadley.nz/)
   - Quick how to do data science with R: You’ll learn how to get your data into R, get it into the most useful structure, transform it and visualize.
 
-***
-
-# Python
+## Python
 
 This language is really good at analyzing large data sets. It can also make graphics like R. One of the most used languages in the coding world.
 
@@ -57,15 +43,10 @@ This language is really good at analyzing large data sets. It can also make grap
 - [Software Carpentries: Programming with Python](https://swcarpentry.github.io/python-novice-inflammation/) - The SWC introductory lessons for learning Python.
   - A short python project to introduce you to the language
 
-
-***
-
-# LaTeX
+## LaTeX
 
 This is a programming language alternative to word. You would normally use this when having to work with large documents that can crash word.
 
 -[Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
   - A very basic overview of latex and how to use it.
 
-
-***
