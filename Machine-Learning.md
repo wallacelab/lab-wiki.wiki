@@ -9,6 +9,7 @@ Machine learning is a vast field covering various statistical methods ranging fr
 ### Literature-
 
 * Understanding Deep Learning (by - Simon J D. Prince) (https://udlbook.github.io/udlbook/)
+* Chen, X., & Ishwaran, H. (2012). Random forests for genomic data analysis. Genomics, 99(6), 323–329. https://doi.org/10.1016/j.ygeno.2012.04.003 (https://www.sciencedirect.com/science/article/pii/S0888754312000626?via%3Dihub)
 
 ### Packages and resources-
 #### Tree-Based Methods- 
