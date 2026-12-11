@@ -20,46 +20,6 @@ This space brings together curated tools, guidelines, and best practices for dat
 - [[Microbiome & Metagenomics]] 🧬🧪 
 
 
-# Computational / Bioinformatics Resources
-
-## Table of Contents
-<img src="images/project-management-2738521_1280.jpg" alt="Master Hand Draws your life" width="200" align="right">
-
-* [Project Management](#Project-Management)
-   * [Project Organization](#Project-Organization)
-   * [Naming Files](#Naming-Files)
-   * [Reproducibility](#Reproducibility)
-   * [Data Management](#Data-Management)
-
-<img src="images/Coding_Languages.png" alt="The Code Hidden Behind Your EYES" width="200" align="right">
-
-* [[Project Management]]
-
-* [[Dry Lab : Programming Languages]]
-
-* [Programming Languages](#Programming-Languages)
-   * [Unix/Bash](#unixbash)
-   * [R](#R)
-   * [Python](#Python)
-   * [LaTeX](#LaTeX)
-
-* [Data Transfer](#Data-Transfer)
-* [[Data Transfer]]
-* [Git and Version Control](#Git-and-Version-Control)
-* [[Git and Version Control]]
-* [Environment Management](#Environment-Management)
-* [[Environment Management]]
-* [Statistics](#Statistics)
-* [[Statistics]]
-* [Workflow Languages](#Workflow-Languages)
-  * [Reviews](#Reviews)
-  * [Snakemake](#Snakemake)
-* [[Workflow Languages]]
-* [Machine Learning](#Machine-Learning)
-* [Data Visualization](#Data-Visualization)
-* [High Performance Computing (Sapelo2)](#High-Performance-Computing-(Sapelo2))
-
-
 ***
 # Project Management
 
