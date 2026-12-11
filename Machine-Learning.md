@@ -8,6 +8,6 @@ Machine learning is a vast field covering various statistical methods ranging fr
 
 ### Literature-
 
-* Understanding Deep Learning (by - Simon J D. Prince) [https://udlbook.github.io/udlbook/]
+* Understanding Deep Learning (by - Simon J D. Prince) (https://udlbook.github.io/udlbook/)
 
 ***
