@@ -28,4 +28,4 @@ Find information on professional development, lab-related services, and useful g
 - 💻 [**AI Tools**](https://github.com/wallacelab/lab-wiki/wiki/AI-Tools) - AI tools useful for academia writing, idea generation and coding
 ---
 
-![The Lab](images/Lab_Photo.jpg)
+<img width="800"  alt="Lab Photo 2026" src="https://github.com/user-attachments/assets/9fbf1a4a-6ca5-45a3-a96c-32666bc3dd2a" />
