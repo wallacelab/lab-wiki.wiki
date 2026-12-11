@@ -1,0 +1,1 @@
+We use standard methods to collect corn ears for harvest (in either greenhouses or the field) to keep track of them.
