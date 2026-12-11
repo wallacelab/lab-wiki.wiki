@@ -6,7 +6,15 @@ This space brings together curated tools, guidelines, and best practices for dat
 ## Table of Contents
 
 - [[Project Management]] 🗂️📌
-- [[Programming Languages]] 🧑‍💻✨  
+    - [Project Organization](https://github.com/wallacelab/lab-wiki/wiki/Project-Management#project-organization)
+    - [Naming Files](https://github.com/wallacelab/lab-wiki/wiki/Project-Management#naming-files)
+    - [Reproducibility](https://github.com/wallacelab/lab-wiki/wiki/Project-Management#reproducibility)
+    - [Data Management](https://github.com/wallacelab/lab-wiki/wiki/Project-Management#data-management)
+- [[Programming Languages]] 🧑‍💻✨
+    - [Unix/Bash](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages#unixbash)
+    - [R](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages#r)
+    - [Python](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages#python)
+    - [LaTeX](https://github.com/wallacelab/lab-wiki/wiki/Programming-Languages#latex)
 - [[Data Transfer]]  📤🔐
 - [[Git and Version Control]] 🔁📦 
 - [[Environment Management]] 🧪⚙️ 
