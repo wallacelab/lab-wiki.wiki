@@ -40,3 +40,6 @@ These standard methods for growing maize are adapted from the Donald Danforth Ce
 
 ## Selfing
 * To perform effective selfing/pollination, make sure the anther dehiscence has gone through half the length of the tassel. One day before pollination, bag the tassel with a brown bag, and cut the shoot tip with scissors to see the green silk base of about pencil diameter size, cover the cut shoot with red waxy shoot bags. The next day aim to perform the selfing/pollination anywhere between 12:30 pm and 2:00 pm for the highest success.
+
+## Drying
+* Perform the drying of harvested cobs using the same protocol as for field-harvested ones. If you have few cobs, use the dehydrator in the lab at 95–104 °F for 2-3 days.
