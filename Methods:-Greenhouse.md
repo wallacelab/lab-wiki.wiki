@@ -12,7 +12,7 @@ Please remember to be respectful of our neighbors. Only use Wallace lab tables a
 ## Maize
 
 - [Planting Corn in the Greenhouse](https://github.com/wallacelab/lab-wiki/wiki/Planting-Corn-in-the-Greenhouse)
-- [Selfing directions]
+- [Selfing or Pollination directions](https://github.com/wallacelab/lab-wiki/wiki/Planting-Corn-in-the-Greenhouse)
 - TODO: Growing minimaize in the greenhouse
 
 ## Tall Fescue
